@@ -1,0 +1,95 @@
+{
+  "upstream": "https://github.com/elvarofficial/teardown",
+  "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+  "note": "Curated vendor subset. SKILL.md and README.md are adapted locally; originals are under references.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "gitBlobSha": "ce935de9b08f13fc0ee7135ebe31044e7c2ef733"
+    },
+    {
+      "path": "package-lock.json",
+      "gitBlobSha": "61d09d85a520eb129b62c2c7573e6b4577e0978b"
+    },
+    {
+      "path": "package.json",
+      "gitBlobSha": "40a6b126a76dc64c6cc539acc9d61abc8ecc5c8b"
+    },
+    {
+      "path": "paths.mjs",
+      "gitBlobSha": "265c70e31773573c88ba3adcc74a4d3f28313254"
+    },
+    {
+      "path": "sims/build.mjs",
+      "gitBlobSha": "cf9f635c6a44d99775b46498bbff7c26b68db19b"
+    },
+    {
+      "path": "sims/capture.mjs",
+      "gitBlobSha": "4a6f0eb838e679387ec0eb2b7841dab1842d6f87"
+    },
+    {
+      "path": "sims/cessna-film/main.js",
+      "gitBlobSha": "10c87f8419b015a7a87b4d80f6ce568a55ee1001"
+    },
+    {
+      "path": "sims/cessna-film/timeline.json",
+      "gitBlobSha": "2c07c4667d3b64bfa7c880f6ea07f08f128b346a"
+    },
+    {
+      "path": "sims/cessna-live/main.js",
+      "gitBlobSha": "5d6e34c797339d19d1353ddb9b7eb6e134b287e2"
+    },
+    {
+      "path": "sims/cessna-shared/console.js",
+      "gitBlobSha": "c21884e15647f15f24efba44103e202ea7b2a5e1"
+    },
+    {
+      "path": "sims/cessna-shared/film.js",
+      "gitBlobSha": "51df5206ce93c92f64938066a9fffead8493ffeb"
+    },
+    {
+      "path": "sims/cessna-shared/flight.js",
+      "gitBlobSha": "d5b8a11b0b0b887a9114887d25d75d793c3a7a18"
+    },
+    {
+      "path": "sims/cessna-shared/gear.js",
+      "gitBlobSha": "9f5d3d2b4901ed0acf6c0b0f266c4fe47de80203"
+    },
+    {
+      "path": "sims/cessna-shared/live.js",
+      "gitBlobSha": "06ac5fb5020b4abbfd3dd94f0ced88a9a9c5ee16"
+    },
+    {
+      "path": "sims/cessna-shared/stage.js",
+      "gitBlobSha": "bf6c4e17c7061ea65ef23a6cf24b8888e3d9478d"
+    },
+    {
+      "path": "sims/kit/director.js",
+      "gitBlobSha": "aacf2d90ef83a37f09a146f06fda6af04337fda0"
+    },
+    {
+      "path": "sims/kit/hud.js",
+      "gitBlobSha": "289f0f548f67701b8069e3dab88eafba18b00e34"
+    },
+    {
+      "path": "sims/kit/runtime.js",
+      "gitBlobSha": "db073e16015355a03cd04a126abe4f47baa2ba99"
+    },
+    {
+      "path": "sims/kit/stage3d.js",
+      "gitBlobSha": "09950f2d01cb4e1397aba5c18308461c72a5b615"
+    },
+    {
+      "path": "sims/kit/style.css",
+      "gitBlobSha": "7bf7ca8f3402f8376cb873852d02018ee8a31d01"
+    },
+    {
+      "path": "sims/kit/util.js",
+      "gitBlobSha": "1dbf9d0c6d87c9375d424f4ae24e0b225cfa6e5a"
+    },
+    {
+      "path": "sims/kit/warm.js",
+      "gitBlobSha": "6c54d75f67d0ced18b52db814f0c6fddb81b65f7"
+    }
+  ]
+}

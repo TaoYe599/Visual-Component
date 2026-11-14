@@ -1,0 +1,17 @@
+{
+  "name": "anatomy-visual-component",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual Component local Anatomy 2.5D skill; normal drawing uses no dependencies. These are optional test-only dependencies.",
+  "scripts": {
+    "test": "node scripts/full-regression.mjs",
+    "build:sample": "node examples/dial-indicator/build.mjs --light",
+    "test:component": "node --test ../../components/precision-servo-stage/test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

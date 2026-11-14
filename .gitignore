@@ -1,0 +1,14 @@
+# Local dependencies and transient outputs
+**/node_modules/
+**/.cache/
+**/anatomy-out/
+**/teardown-out/
+**/shots/
+**/tmp/
+**/temp/
+**/.DS_Store
+**/Thumbs.db
+**/*.log
+
+# Keep editable geometry sources, Skill scripts, demos, standalone HTML/SVG,
+# planetary-engine assets and release-quality documents in version control.

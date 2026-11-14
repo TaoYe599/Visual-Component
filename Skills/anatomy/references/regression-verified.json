@@ -1,0 +1,416 @@
+{
+  "generatedAt": "2026-11-14T10:37:33.103Z",
+  "methodology": "Newest recorded individual result from grouped actual Node.js test runs; NOT one uninterrupted 45-suite execution.",
+  "suites": 45,
+  "passedSuites": 45,
+  "failedOrMissing": 0,
+  "tests": 290,
+  "passedTests": 290,
+  "records": [
+    {
+      "file": "audit-affine-bounds.test.mjs",
+      "status": "PASS",
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-cache.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-clearance-envelope.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-empty-clipping.test.mjs",
+      "status": "PASS",
+      "tests": 9,
+      "pass": 9,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-order-convergence.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-path-origin.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-profile.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-projection.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-slide-clearance.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-svg-attributes.test.mjs",
+      "status": "PASS",
+      "tests": 15,
+      "pass": 15,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-taper.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "audit-tube-support.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "capture-current-geometry.test.mjs",
+      "status": "PASS",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "source": "regression-capture--capture_test.json",
+      "observedAt": "2026-11-14T09:42:13.221Z"
+    },
+    {
+      "file": "capture-selector.test.mjs",
+      "status": "PASS",
+      "tests": 18,
+      "pass": 18,
+      "fail": 0,
+      "source": "regression-capture--capture_test.json",
+      "observedAt": "2026-11-14T09:42:13.221Z"
+    },
+    {
+      "file": "capture.test.mjs",
+      "status": "PASS",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "source": "regression-capture--capture_test.json",
+      "observedAt": "2026-11-14T09:42:13.221Z"
+    },
+    {
+      "file": "chrome-startup.test.mjs",
+      "status": "PASS",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "source": "regression-chrome--curve--drive--enter-.json",
+      "observedAt": "2026-11-14T09:56:49.106Z"
+    },
+    {
+      "file": "curve-density.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-chrome--curve--drive--enter-.json",
+      "observedAt": "2026-11-14T09:56:49.106Z"
+    },
+    {
+      "file": "drive-actions.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-chrome--curve--drive--enter-.json",
+      "observedAt": "2026-11-14T09:56:49.106Z"
+    },
+    {
+      "file": "drive-async-until.test.mjs",
+      "status": "PASS",
+      "tests": 9,
+      "pass": 9,
+      "fail": 0,
+      "source": "regression-chrome--curve--drive--enter-.json",
+      "observedAt": "2026-11-14T09:56:49.106Z"
+    },
+    {
+      "file": "drive-page-load.test.mjs",
+      "status": "PASS",
+      "tests": 1,
+      "pass": 1,
+      "fail": 0,
+      "source": "regression-chrome--curve--drive--enter-.json",
+      "observedAt": "2026-11-14T09:56:49.106Z"
+    },
+    {
+      "file": "drive-turn-controller.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-drive-turn-controller.json",
+      "observedAt": "2026-11-14T09:57:01.475Z"
+    },
+    {
+      "file": "drive.test.mjs",
+      "status": "PASS",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "source": "regression-drive_test.json",
+      "observedAt": "2026-11-14T09:57:31.387Z"
+    },
+    {
+      "file": "enter-key.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-enter-key-fidelity-.json",
+      "observedAt": "2026-11-14T09:58:08.191Z"
+    },
+    {
+      "file": "fidelity-cut.test.mjs",
+      "status": "PASS",
+      "tests": 18,
+      "pass": 18,
+      "fail": 0,
+      "source": "regression-enter-key-fidelity-.json",
+      "observedAt": "2026-11-14T09:58:08.191Z"
+    },
+    {
+      "file": "fidelity-tube-coverage.test.mjs",
+      "status": "PASS",
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "source": "regression-enter-key-fidelity-.json",
+      "observedAt": "2026-11-14T09:58:08.191Z"
+    },
+    {
+      "file": "lines-arcs.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-lines-arcs-lines-bezier-lines-round.json",
+      "observedAt": "2026-11-14T09:59:02.876Z"
+    },
+    {
+      "file": "lines-bezier.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-lines-arcs-lines-bezier-lines-round.json",
+      "observedAt": "2026-11-14T09:59:02.876Z"
+    },
+    {
+      "file": "lines-round.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-lines-arcs-lines-bezier-lines-round.json",
+      "observedAt": "2026-11-14T09:59:02.876Z"
+    },
+    {
+      "file": "lines-rounded-rect.test.mjs",
+      "status": "PASS",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "source": "regression-lines-arcs-lines-bezier-lines-round.json",
+      "observedAt": "2026-11-14T09:59:02.876Z"
+    },
+    {
+      "file": "lines.test.mjs",
+      "status": "PASS",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0,
+      "source": "regression-lines_test-navigation--orbit--print--publish-.json",
+      "observedAt": "2026-11-14T09:59:18.454Z"
+    },
+    {
+      "file": "navigation.test.mjs",
+      "status": "PASS",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "source": "regression-navigation_test-orbit-sampling-print-sheet.json",
+      "observedAt": "2026-11-14T10:31:51.491Z"
+    },
+    {
+      "file": "orbit-sampling.test.mjs",
+      "status": "PASS",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "source": "regression-navigation_test-orbit-sampling-print-sheet.json",
+      "observedAt": "2026-11-14T10:31:51.491Z"
+    },
+    {
+      "file": "print-sheet.test.mjs",
+      "status": "PASS",
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "source": "regression-navigation_test-orbit-sampling-print-sheet.json",
+      "observedAt": "2026-11-14T10:31:51.491Z"
+    },
+    {
+      "file": "publish.test.mjs",
+      "status": "PASS",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0,
+      "source": "regression-publish_test-session_test-turn-convex-check.json",
+      "observedAt": "2026-11-14T10:32:03.446Z"
+    },
+    {
+      "file": "react-dots-opacity.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-report.json",
+      "observedAt": "2026-11-14T08:15:46.004Z"
+    },
+    {
+      "file": "react-readout-first-write.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-report.json",
+      "observedAt": "2026-11-14T08:15:46.004Z"
+    },
+    {
+      "file": "react-readout-target.test.mjs",
+      "status": "PASS",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "source": "regression-report.json",
+      "observedAt": "2026-11-14T08:15:46.004Z"
+    },
+    {
+      "file": "react-solid-seamless.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-report.json",
+      "observedAt": "2026-11-14T08:15:46.004Z"
+    },
+    {
+      "file": "react-visibility-target.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-report.json",
+      "observedAt": "2026-11-14T08:15:46.004Z"
+    },
+    {
+      "file": "session.test.mjs",
+      "status": "PASS",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "source": "regression-publish_test-session_test-turn-convex-check.json",
+      "observedAt": "2026-11-14T10:32:03.446Z"
+    },
+    {
+      "file": "turn-audit-samples.test.mjs",
+      "status": "PASS",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0,
+      "source": "regression-audit-.json",
+      "observedAt": "2026-11-14T09:40:51.291Z"
+    },
+    {
+      "file": "turn-convex-check.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-publish_test-session_test-turn-convex-check.json",
+      "observedAt": "2026-11-14T10:32:03.446Z"
+    },
+    {
+      "file": "turn-group-reference.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-turn-group-reference-turn-rounded-polygon-turn-split-owner.json",
+      "observedAt": "2026-11-14T10:32:15.311Z"
+    },
+    {
+      "file": "turn-rounded-polygon.test.mjs",
+      "status": "PASS",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "source": "regression-turn-group-reference-turn-rounded-polygon-turn-split-owner.json",
+      "observedAt": "2026-11-14T10:32:15.311Z"
+    },
+    {
+      "file": "turn-split-owner.test.mjs",
+      "status": "PASS",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "source": "regression-turn-group-reference-turn-rounded-polygon-turn-split-owner.json",
+      "observedAt": "2026-11-14T10:32:15.311Z"
+    }
+  ]
+}

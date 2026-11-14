@@ -1,0 +1,24 @@
+/* Sharper steel-and-graphite contrast for the sample's dark industrial finish. */
+.iso[data-theme="dark"]{
+  --anatomy-page:#10161e;--anatomy-card:#17212b;
+  --anatomy-paper:#26313c;--anatomy-face:#354251;--anatomy-top:#435162;
+  --anatomy-shade-0:#26313c;--anatomy-shade-1:#303e4b;
+  --anatomy-shade-2:#3c4b59;--anatomy-shade-3:#4a5b69;
+  --anatomy-hi:#dbe7f1;--anatomy-mid:#a2b2c2;
+  --anatomy-lo:#8093a3;--anatomy-faint:#607384;
+  --anatomy-text:#b6c3cf;--anatomy-strong:#edf4fa;
+  --anatomy-muted:#8394a5;--anatomy-dot:#d9e5ec;
+  --anatomy-halo:#060e16;--anatomy-red:#ee7076;
+}
+.stage-etch{font:3px/1 ui-monospace,monospace;letter-spacing:.3px;fill:var(--anatomy-mid);pointer-events:none}
+.stage-harness .iso-line{stroke-width:1.6;opacity:.82}
+.stage-control{margin:18px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:12px;align-items:center;font:12px/1.5 ui-monospace,monospace}
+.stage-control label{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.stage-control input{flex:1;min-width:120px;accent-color:var(--anatomy-red);cursor:pointer}
+.stage-control button{background:var(--anatomy-face);color:var(--anatomy-strong);border:1px solid var(--anatomy-muted);padding:7px 12px;border-radius:4px;cursor:pointer}
+.stage-control button:hover{border-color:var(--anatomy-hi)}
+.stage-control output{white-space:nowrap;min-width:76px;color:var(--anatomy-strong)}
+.iso-stage{outline-offset:3px}
+.iso-stage:focus-visible{outline:1px solid var(--anatomy-muted);outline-offset:2px}
+@media(max-width:620px){.stage-control{grid-template-columns:minmax(0,1fr) auto auto}.stage-control label{grid-column:1/-1}.stage-control output{order:1}}
+@media(prefers-reduced-motion:reduce){.iso-stage *{transition:none!important}}

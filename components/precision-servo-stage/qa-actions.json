@@ -1,0 +1,94 @@
+[
+  [
+    "eval",
+    "(()=>{const stage=document.querySelector('.iso-stage'),s=document.querySelector('[data-position-slider]'),r=document.querySelector('[data-readout]');if(!stage||!s||!r||Number(s.value)!==32||!r.textContent.includes('32.0'))throw Error('Initial view or value not 32 mm');window.__qaStart=stage.querySelector('[data-part=\"carriage\"]').getAttribute('transform');return 'Initial position PASS';})()"
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-interaction-initial.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "click",
+    "[data-step-plus]"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('33.0') && document.querySelector('.iso-stage').dataset.phase==='idle'",
+    7000
+  ],
+  [
+    "eval",
+    "(()=>{const stage=document.querySelector('.iso-stage');if(stage.querySelector('[data-part=\"carriage\"]').getAttribute('transform')===window.__qaStart)throw Error('Carriage did not move');if(stage.getAttribute('aria-valuenow')!=='33')throw Error('aria value desynchronised');return 'button + position + geometry + aria PASS';})()"
+  ],
+  [
+    "eval",
+    "(()=>{const slider=document.querySelector('[data-position-slider]');slider.value='70';slider.dispatchEvent(new Event('input',{bubbles:true}));return 'Slider set to 70 mm';})()"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('70.0') && document.querySelector('.iso-stage').dataset.phase==='idle'",
+    7000
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-interaction-70.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "key",
+    "Home",
+    ".iso-stage"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('0.0') && document.querySelector('.iso-stage').dataset.phase==='limit'",
+    9000
+  ],
+  [
+    "eval",
+    "(()=>{const stage=document.querySelector('.iso-stage');if(stage.getAttribute('aria-valuenow')!=='0')throw Error('Home key did not reach zero');return 'HOME limit PASS';})()"
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-interaction-home.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "key",
+    "End",
+    ".iso-stage"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('88.0') && document.querySelector('.iso-stage').dataset.phase==='limit'",
+    9000
+  ],
+  [
+    "eval",
+    "(()=>{const stage=document.querySelector('.iso-stage');if(stage.getAttribute('aria-valuenow')!=='88')throw Error('End key did not reach 88');return 'END limit PASS';})()"
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-interaction-end.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "key",
+    "ArrowLeft",
+    ".iso-stage"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('87.0') && document.querySelector('.iso-stage').dataset.phase==='idle'",
+    3500
+  ],
+  [
+    "eval",
+    "(()=>{const s=document.querySelector('[data-position-slider]');const stage=document.querySelector('.iso-stage');if(Number(s.value)!==87||stage.getAttribute('aria-valuenow')!=='87')throw Error('keyboard / slider / aria mismatch');return 'keyboard 1mm + semantic readout PASS';})()"
+  ]
+]

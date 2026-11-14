@@ -1,0 +1,42 @@
+[
+  [
+    "eval",
+    "(()=>{if(document.documentElement.scrollWidth>innerWidth+1)throw Error('Horizontal overflow');const s=document.querySelector('.iso-stage');if(!s.querySelector('svg'))throw Error('SVG fallback missing');return 'mobile layout and SVG PASS';})()"
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-mobile-1x.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "key",
+    "End",
+    ".iso-stage"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('88.0') && document.querySelector('.iso-stage').dataset.phase==='limit'",
+    2000
+  ],
+  [
+    "shot",
+    "anatomy-out/qa/servo-mobile-end.png",
+    ".iso-plate",
+    1
+  ],
+  [
+    "key",
+    "Home",
+    ".iso-stage"
+  ],
+  [
+    "until",
+    "document.querySelector('[data-live-position]').textContent.includes('0.0') && document.querySelector('.iso-stage').dataset.phase==='limit'",
+    2000
+  ],
+  [
+    "eval",
+    "(()=>{const s=document.querySelector('.iso-stage');if(s.getAttribute('aria-valuenow')!=='0')throw Error('ARIA drift');return 'reduced-motion + keyboard boundaries PASS';})()"
+  ]
+]
