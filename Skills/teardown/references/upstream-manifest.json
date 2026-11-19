@@ -90,6 +90,97 @@
     {
       "path": "sims/kit/warm.js",
       "gitBlobSha": "6c54d75f67d0ced18b52db814f0c6fddb81b65f7"
+    },
+    {
+      "path": "sims/beats.py",
+      "gitBlobSha": "92888aae0cf05e751d6620248e6716ed818817ee"
+    },
+    {
+      "path": "sims/strandbeest-film/main.js",
+      "gitBlobSha": "2f5c920571459229d848ce3470dadf00b1964868"
+    },
+    {
+      "path": "sims/strandbeest-film/timeline.json",
+      "gitBlobSha": "a7efe8308f92012b40ddfde2943233391a1458d2"
+    },
+    {
+      "path": "sims/strandbeest-live/main.js",
+      "gitBlobSha": "048b86975a0e75085e2e5f6fdcf98b8127408c52"
+    },
+    {
+      "path": "sims/strandbeest-shared/beast.js",
+      "gitBlobSha": "61b705cc5d7cf5eab9b92653bc5b26c936e8a09d"
+    },
+    {
+      "path": "sims/strandbeest-shared/console.js",
+      "gitBlobSha": "219c7ccf7e203c566e11ccc185c7638099aa837c"
+    },
+    {
+      "path": "sims/strandbeest-shared/film.js",
+      "gitBlobSha": "91e72c5280b19f1a18440d4c6cc8746ecbdd23a4"
+    },
+    {
+      "path": "sims/strandbeest-shared/jansen.js",
+      "gitBlobSha": "3e510416f4833fbfdf0d22477cec1f5db1044470"
+    },
+    {
+      "path": "sims/strandbeest-shared/live.js",
+      "gitBlobSha": "aee1af12f04a5e7cb0b58af4aa0ad5947f51b7a5"
+    },
+    {
+      "path": "sims/strandbeest-shared/score.py",
+      "gitBlobSha": "c4373463d9ffc3273780add10ac23dc61ca0f78b"
+    },
+    {
+      "path": "sims/strandbeest-shared/stage.js",
+      "gitBlobSha": "ec7edffb38f6db6a33304260570a08aa1d2b3d40"
+    },
+    {
+      "path": "sims/v8-film/main.js",
+      "gitBlobSha": "279b7a58d17f9c46d84c534eaef7ec028dafdd9a"
+    },
+    {
+      "path": "sims/v8-film/timeline.json",
+      "gitBlobSha": "6d761a9732033ee4a0118d0e95fcd1d469a5e471"
+    },
+    {
+      "path": "sims/v8-live/main.js",
+      "gitBlobSha": "b71e50971fe1ce50674d84e2483333b2957380f2"
+    },
+    {
+      "path": "sims/v8-shared/console.js",
+      "gitBlobSha": "242617806eb583413fcf72fadf059d3bd2d00b09"
+    },
+    {
+      "path": "sims/v8-shared/engine.js",
+      "gitBlobSha": "d596eb9376885e9e592d0e76dfa608fda06117b5"
+    },
+    {
+      "path": "sims/v8-shared/film.js",
+      "gitBlobSha": "59c6bad951de0860f4adb396fa1b73022b0b855c"
+    },
+    {
+      "path": "sims/v8-shared/kin.js",
+      "gitBlobSha": "af918c2837f4674f3b9934c63ebd8437ef1097da"
+    },
+    {
+      "path": "sims/v8-shared/live.js",
+      "gitBlobSha": "09ff54b53ffaf2a04e4849fce5482bc1d76c3f6a"
+    },
+    {
+      "path": "sims/v8-shared/score.py",
+      "gitBlobSha": "04d108a56895768c62df9c75afb9c5d554fc2b77"
+    },
+    {
+      "path": "sims/v8-shared/stage.js",
+      "gitBlobSha": "fa9f696d14b00a70ff205cdbee52c71546a4c776"
+    }
+  ],
+  "migrations": [
+    {
+      "date": "2026-11-16",
+      "note": "第二阶段迁移：应用户要求补齐全部三台示例机（v8-*、strandbeest-*）与 sims/beats.py。score.py 的配乐渲染依赖未迁入的 sfx/ 管线，仅为来源留档。",
+      "added": 21
     }
   ]
 }

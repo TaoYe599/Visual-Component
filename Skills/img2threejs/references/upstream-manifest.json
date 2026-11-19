@@ -1,0 +1,1499 @@
+{
+  "upstream": "https://github.com/img2threejs/img2threejs",
+  "commit": "0c0c49bc168e648dbaf9c8c080474de0b3a941b6",
+  "license": "Apache-2.0",
+  "note": "Full vendored copy of upstream at the pinned commit (anatomy-style treatment, no curation exclusions). SKILL.md and README.md are unmodified upstream originals; snapshots for future diffing live under references/. Excluded from vendoring: .git only.",
+  "files": [
+    {
+      "path": ".github/FUNDING.yml",
+      "gitBlobSha": "ba0dfde9d00a00f3c3f6ee77b8a47405f1cc8265"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "gitBlobSha": "d72aa97aa2ef12a4658c51ed1ca9356fd1cd1b6f"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/contribution_intent.yml",
+      "gitBlobSha": "94c4a317eb898681c5bd77986c26905c9abb4c81"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "gitBlobSha": "226028c69960243c2e04acb8d79ae06b40d85437"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "gitBlobSha": "f161653ccd178e71c5b4a63cebe20d53b714614b"
+    },
+    {
+      "path": ".github/release.yml",
+      "gitBlobSha": "510f6fded20abed532ed1b7eeb2beb4ec2a34cac"
+    },
+    {
+      "path": ".github/workflows/beta-release.yml",
+      "gitBlobSha": "4569ddf5d4356586c905a134c6191e9031754b9d"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "gitBlobSha": "eb07f40f085c741b37b75290df2ecb1b65f1e35c"
+    },
+    {
+      "path": ".github/workflows/cli-publish.yml",
+      "gitBlobSha": "29533743a7860b0621eeca23ce5c04f78cda66b3"
+    },
+    {
+      "path": ".github/workflows/docs-quality.yml",
+      "gitBlobSha": "3eb234850bda76a46e4661783809e90bd9a149e5"
+    },
+    {
+      "path": ".github/workflows/issue-triage.yml",
+      "gitBlobSha": "f536f8c64398f900c52e7d9c0071cbc4ac7d6698"
+    },
+    {
+      "path": ".github/workflows/pr-issue-close-policy.yml",
+      "gitBlobSha": "5efbc809c53fa68e506d4d7a8cd71538a3cc45ec"
+    },
+    {
+      "path": ".github/workflows/readme-tables-sync.yml",
+      "gitBlobSha": "d2d4b2e846d85fedb70de22665c69c2a282ac57d"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "gitBlobSha": "13678344749c7612e33031696b15825b4c5e985f"
+    },
+    {
+      "path": ".gitignore",
+      "gitBlobSha": "cbd040928671ed13603042d97680acf0322bf9a5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "gitBlobSha": "1503eb028d3e8acd49e38535b415d803447cda88"
+    },
+    {
+      "path": "CLAUDE.md",
+      "gitBlobSha": "b7398765e0d6dcb691874df2c8497c72b41de5ed"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "gitBlobSha": "593777538a7feafcf11b073ce1341d8fc232778f"
+    },
+    {
+      "path": "LAB-FINDINGS.md",
+      "gitBlobSha": "d7146204a59a16529a9221f36b8d6cb872c416c2"
+    },
+    {
+      "path": "LICENSE",
+      "gitBlobSha": "a40f4c4e482092730e5faab10cf684229413d9a2"
+    },
+    {
+      "path": "README.md",
+      "gitBlobSha": "ee4a6243a423bd85408d74b66950b150e9a16c3c"
+    },
+    {
+      "path": "ROADMAP.md",
+      "gitBlobSha": "5b5cab9ae7331a5246d58970d54895e58c30d225"
+    },
+    {
+      "path": "SKILL.md",
+      "gitBlobSha": "dfec522d39446ea825429c6ad1d4716bb6cd979f"
+    },
+    {
+      "path": "assets/logo.svg",
+      "gitBlobSha": "bba678ffe973d409608d83cef09914bef69bb48e"
+    },
+    {
+      "path": "assets/sponsors/atlas-cloud-logomark-black.svg",
+      "gitBlobSha": "b1d159d05a9423d942bdc10e96ee109a7c05efe7"
+    },
+    {
+      "path": "assets/sponsors/atlas-cloud-logomark-white.svg",
+      "gitBlobSha": "f316e95dfaebd7db46c0af937cf6ce710dbc547e"
+    },
+    {
+      "path": "assets/sponsors/hyper3d-logomark-black.png",
+      "gitBlobSha": "3f69e0919154eb0ac68022fa7b610979db91c0ed"
+    },
+    {
+      "path": "assets/sponsors/hyper3d-logomark-white.png",
+      "gitBlobSha": "1b9b21b88fc81196ad2cd71b873d3f0a2b7bf82d"
+    },
+    {
+      "path": "assets/sponsors/minimax-logomark.svg",
+      "gitBlobSha": "ccdd6223619f69e52bc98a90a52423ce4d737f88"
+    },
+    {
+      "path": "assets/sponsors/tripo-logomark-black.svg",
+      "gitBlobSha": "79bf9f1957fb35cb1fa71ac4a29025e8cff53d17"
+    },
+    {
+      "path": "assets/sponsors/tripo-logomark-white.svg",
+      "gitBlobSha": "34114bd3c4ac17c1e73bce9f05a3ec3129d5ac47"
+    },
+    {
+      "path": "bin/img2threejs.mjs",
+      "gitBlobSha": "b7837b7766a010e70c2a38d8b6e2e93da15cfec9"
+    },
+    {
+      "path": "bin/img2threejs.mjs-test.mjs",
+      "gitBlobSha": "1b32d4ba8abea50c14653e1416955ef5654d8a9a"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "gitBlobSha": "80163bb024929a8bf0e698d7dc6daa99e36d0c8c"
+    },
+    {
+      "path": "docs/EMISSION_TARGET_SOCKET.md",
+      "gitBlobSha": "34989fbae68617b83c2850501932b794c8e28a28"
+    },
+    {
+      "path": "docs/GLB_ANIMATED_CHARACTER_PROMPT.md",
+      "gitBlobSha": "17310f70f271cd8fc3b3ea3c2c5679749b435a23"
+    },
+    {
+      "path": "docs/GLB_CHARACTER_ANIMATION_PROMPT.md",
+      "gitBlobSha": "ade1716d5c94ada12cb4043257ffed8ef5d30493"
+    },
+    {
+      "path": "docs/GLB_CHARACTER_POLISH_PROMPT.md",
+      "gitBlobSha": "4f99c63f62691d2249d4b2a81dd3f23bf46e6f04"
+    },
+    {
+      "path": "docs/GLB_CHARACTER_PROMPT.md",
+      "gitBlobSha": "28502a4a6ab33a75a0a8b9ba05808a0c76eb0109"
+    },
+    {
+      "path": "docs/HAIR_PIPELINE.md",
+      "gitBlobSha": "604d8feb9eb570131a710e488367fe943b69e0f2"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "gitBlobSha": "8e41ea18cf0a8b615c4e707e1b2227b6793d1119"
+    },
+    {
+      "path": "docs/PLUGINS.md",
+      "gitBlobSha": "0edad855138348a0349143d21e437a6867573b4b"
+    },
+    {
+      "path": "docs/RESEARCH_TRELLIS2_TO_IMG2THREEJS.md",
+      "gitBlobSha": "8a41989faa0de4aa7792e1a2ee616ca69949aa58"
+    },
+    {
+      "path": "docs/STAGE_R_BACKLOG.md",
+      "gitBlobSha": "b69d2015373cdeab65340fa94b13c4cabad52d7f"
+    },
+    {
+      "path": "docs/STAGE_R_TEST_PLAN.md",
+      "gitBlobSha": "d182d38353b3e1959da6e0fd60fa62de4b50b3b3"
+    },
+    {
+      "path": "docs/TOKEN_COST.md",
+      "gitBlobSha": "cadf2e18b96016d4a37964c61b7fd2a7fae45951"
+    },
+    {
+      "path": "docs/UPGRADE_PLAN.md",
+      "gitBlobSha": "1cef9beb8d80dbd5de9fba9e48965376067b4eb9"
+    },
+    {
+      "path": "docs/integrations/reference_fidelity_tooling.md",
+      "gitBlobSha": "d914e56eef8a140900db427671b6538746c74492"
+    },
+    {
+      "path": "docs/issue-triage.md",
+      "gitBlobSha": "c55488550955f4806248b0cc85baa42b8d7c0e6d"
+    },
+    {
+      "path": "docs/materials/IMAGE_MATERIAL_ANALYSIS.md",
+      "gitBlobSha": "433a7135e13bedb3bb6ddff44d9bfd210012ce0f"
+    },
+    {
+      "path": "docs/materials/README.md",
+      "gitBlobSha": "c435d5b71cc749f004aa01332c6418a937593f7c"
+    },
+    {
+      "path": "docs/materials/THREEJS_MATERIAL_REFERENCE.md",
+      "gitBlobSha": "1dfe5cd357535c561ab84f6e6c149647be80bff1"
+    },
+    {
+      "path": "docs/materials/material-reference.json",
+      "gitBlobSha": "78f3deb2d1dcc6395bd1b2f81603d045f897ad50"
+    },
+    {
+      "path": "docs/pipelines/character-rigging-animation-1.5.2.md",
+      "gitBlobSha": "376033c1273d19793ff0a633cf03a1c5afba5e03"
+    },
+    {
+      "path": "docs/raw/.keep",
+      "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/raw/img2threejs-skill-dataset.json",
+      "gitBlobSha": "052d047b2ec20cf4b03f69b8ee7dec2ce1580cd6"
+    },
+    {
+      "path": "docs/specs/render-profile.v2.example.json",
+      "gitBlobSha": "352ab3a91cdfe9d538118e3e25b1aacdffe4ed9f"
+    },
+    {
+      "path": "docs/specs/render-profile.v2.schema.json",
+      "gitBlobSha": "29ec9a945af28470475235c1605f5ba3239a08af"
+    },
+    {
+      "path": "docs/specs/vocabulary/README.md",
+      "gitBlobSha": "2d2d91ad8cfa373ec36205d3ac3c839141c2589d"
+    },
+    {
+      "path": "docs/specs/vocabulary/core_3d.jsonl",
+      "gitBlobSha": "d6bf8ac4cda4d75eef2e8e37e8a4be3a131ff5e3"
+    },
+    {
+      "path": "docs/specs/vocabulary/core_3d_reconstruction.jsonl",
+      "gitBlobSha": "de714c92cfb9ccca46df45b077e0a967ae4df6ec"
+    },
+    {
+      "path": "docs/standard-prompts/README.md",
+      "gitBlobSha": "148f83e2cf170e1759b4f34627e6fbed34c16b65"
+    },
+    {
+      "path": "docs/standard-prompts/build.md",
+      "gitBlobSha": "72b973b15459ac51ffb0f817c347bfd87f75361b"
+    },
+    {
+      "path": "docs/standard-prompts/glb-force-measured.md",
+      "gitBlobSha": "3ce314d231c327bff46398794ab4fb8d5c0539a9"
+    },
+    {
+      "path": "docs/standard-prompts/polish.md",
+      "gitBlobSha": "328227f4b2b28da2afd54c944beff3797887adf6"
+    },
+    {
+      "path": "docs/standard-prompts/vfx.md",
+      "gitBlobSha": "724cfbb1859f76279b1422fb4279b57506337789"
+    },
+    {
+      "path": "forge/_shared/artifact_cache.py",
+      "gitBlobSha": "760d660c1ec45c27bb246185fcd01433bccd23a6"
+    },
+    {
+      "path": "forge/_shared/chirality.py",
+      "gitBlobSha": "c1467504dae0800cd666e714eeb109103da1a0e2"
+    },
+    {
+      "path": "forge/_shared/color_metrics.py",
+      "gitBlobSha": "a13dd181e098a133f08cd1f2d38b69f9f33aa077"
+    },
+    {
+      "path": "forge/_shared/domains/__init__.py",
+      "gitBlobSha": "8ce8ad1b504be32e9c344fa255b900f821097ae0"
+    },
+    {
+      "path": "forge/_shared/domains/character.py",
+      "gitBlobSha": "6d4db6b6d4f07da76cc14ea389d4cedb2e0acbd2"
+    },
+    {
+      "path": "forge/_shared/feature_acceptance_policy.py",
+      "gitBlobSha": "f79cd9128222e9d3c4177b8c904cb3854bc14b3d"
+    },
+    {
+      "path": "forge/_shared/glb_container.py",
+      "gitBlobSha": "bc43a5304d9986a984039ef4df42345ccdf38d13"
+    },
+    {
+      "path": "forge/_shared/image_hash.py",
+      "gitBlobSha": "3f54e627b928165fea64fb6226b8a8e515005fbc"
+    },
+    {
+      "path": "forge/_shared/jpeg.py",
+      "gitBlobSha": "9a4d821e10b62b34b3dab9c13a4ac2c07bbd46f2"
+    },
+    {
+      "path": "forge/_shared/material_physics.py",
+      "gitBlobSha": "ddd414e371ed62ac856d279a133a62261898e7ee"
+    },
+    {
+      "path": "forge/_shared/pipeline_routing.py",
+      "gitBlobSha": "6b28145fd34f92422eb4a3f5bb96a3f7c8532192"
+    },
+    {
+      "path": "forge/_shared/scalp_field.py",
+      "gitBlobSha": "64991c79e8a64a966e9b51f7d05a4207a9b03c9d"
+    },
+    {
+      "path": "forge/_shared/sdf_primitives.py",
+      "gitBlobSha": "6ab1df426386d80de398fa13b73c6d0a5e613397"
+    },
+    {
+      "path": "forge/_shared/spec_augmentation.py",
+      "gitBlobSha": "de3b0c81600cca82f79604f9f205d42c879a610c"
+    },
+    {
+      "path": "forge/_shared/spec_search.py",
+      "gitBlobSha": "ba7f3ffa72470db4cc81756f5a8e2c2bfdda7336"
+    },
+    {
+      "path": "forge/_shared/spec_search_profiles.json",
+      "gitBlobSha": "23980d47a3207e97461bb0d67c08ac786f53f06a"
+    },
+    {
+      "path": "forge/_shared/status_banner.py",
+      "gitBlobSha": "a3aaf23edd5fee578161eff53c8f426352e2f8be"
+    },
+    {
+      "path": "forge/_shared/subdivision.py",
+      "gitBlobSha": "565b416633e240f87d6aff5079002545c8914e4d"
+    },
+    {
+      "path": "forge/_shared/targets.py",
+      "gitBlobSha": "dfe5ede1977919d18893ce3c3942a3afd2719245"
+    },
+    {
+      "path": "forge/_shared/vertex_paint.py",
+      "gitBlobSha": "095741f0f44689ea8c9e662d9cc74c8ca7925adb"
+    },
+    {
+      "path": "forge/_shared/workflow_state.py",
+      "gitBlobSha": "7d9d610afc97b971786a7bf393e6222cbd0f257e"
+    },
+    {
+      "path": "forge/materials/__init__.py",
+      "gitBlobSha": "1382d8f326ed4243889fc189c159da5d673c2bb0"
+    },
+    {
+      "path": "forge/materials/compatibility.py",
+      "gitBlobSha": "8fc9255aeabe8ec4f61f1509bb43bf5abe787a96"
+    },
+    {
+      "path": "forge/materials/reference.py",
+      "gitBlobSha": "3ead65cf3725512c654157d208d63dfbab321a1c"
+    },
+    {
+      "path": "forge/next.py",
+      "gitBlobSha": "46a0b377b16409877c8daf5d44d854f440abc72e"
+    },
+    {
+      "path": "forge/report.py",
+      "gitBlobSha": "643c5902edc10763bba8f953b817cf6ad5258e82"
+    },
+    {
+      "path": "forge/requirements.txt",
+      "gitBlobSha": "90cf1bc04da92e997a223f7d48265318a7e85930"
+    },
+    {
+      "path": "forge/stage1_intake/analyze_texture.py",
+      "gitBlobSha": "5d2e9bfe397d0594878c008e3b4e234aafb494d0"
+    },
+    {
+      "path": "forge/stage1_intake/bind_detail_properties.py",
+      "gitBlobSha": "31380cc621e91c91f09708c242be07706a3f0d41"
+    },
+    {
+      "path": "forge/stage1_intake/build_detail_inventory.py",
+      "gitBlobSha": "6b946b8d4ce8f8fdb73bfe4d01e636993d65391b"
+    },
+    {
+      "path": "forge/stage1_intake/camera_fitting_math.py",
+      "gitBlobSha": "e1c29d5c69a12a385ec648197f8166fe323a8fda"
+    },
+    {
+      "path": "forge/stage1_intake/camera_fitting_solver.py",
+      "gitBlobSha": "380b335a142ed81f03c18ce6dad83cd64df39244"
+    },
+    {
+      "path": "forge/stage1_intake/camera_fitting_types.py",
+      "gitBlobSha": "349a7be5e0ab8f9d7f03951fc899d9bc13e33e7f"
+    },
+    {
+      "path": "forge/stage1_intake/camera_image_helpers.py",
+      "gitBlobSha": "7f1538e51e3633afe380f258152a027a96b7e226"
+    },
+    {
+      "path": "forge/stage1_intake/check_intake_correctness.py",
+      "gitBlobSha": "371c79b6d784408b4caed4b9357447126da0c65f"
+    },
+    {
+      "path": "forge/stage1_intake/check_reference_admission.py",
+      "gitBlobSha": "e5b6d726affb0d3c457f990e7aa9dd3ad053f3ed"
+    },
+    {
+      "path": "forge/stage1_intake/delight_albedo.py",
+      "gitBlobSha": "0867f9bcac7096868afa40f4e5d26e6231203e70"
+    },
+    {
+      "path": "forge/stage1_intake/detect_reference_effects.py",
+      "gitBlobSha": "8d7a5d95a38dd19f2ea417ec9d74a35a0fc75d6d"
+    },
+    {
+      "path": "forge/stage1_intake/extract_gradient_stops.py",
+      "gitBlobSha": "bd0eaf422f5929ffcc0f6ee50354e058ef7cd960"
+    },
+    {
+      "path": "forge/stage1_intake/extract_hair_evidence.py",
+      "gitBlobSha": "9ec1e11e1c72019eb5b077b5d170769d4963d44e"
+    },
+    {
+      "path": "forge/stage1_intake/extract_landmarks.py",
+      "gitBlobSha": "53203a140ecace9dea8f4419be438d035d561ef8"
+    },
+    {
+      "path": "forge/stage1_intake/extract_part_color_recipe.py",
+      "gitBlobSha": "419c57c7aba6d70fa547bb89455cd2038ee2e734"
+    },
+    {
+      "path": "forge/stage1_intake/extract_pbr_evidence.py",
+      "gitBlobSha": "e9afdc0f0753ac6e6be0a3b8b61ba3ba815ca7f6"
+    },
+    {
+      "path": "forge/stage1_intake/label_glb_nodes.py",
+      "gitBlobSha": "31bfe4a9e5124afa0503097c024f6f076199e0ff"
+    },
+    {
+      "path": "forge/stage1_intake/material_region_analysis.py",
+      "gitBlobSha": "0f5afb6eae19c5a0f431a51b10d3b42d678fbaa4"
+    },
+    {
+      "path": "forge/stage1_intake/probe_glb.py",
+      "gitBlobSha": "8f7541bef02ff653fa95e846cb7f6afede11e3a2"
+    },
+    {
+      "path": "forge/stage1_intake/probe_image.py",
+      "gitBlobSha": "a823a59a5b3200322d0e7795ea0301144a3e1b0d"
+    },
+    {
+      "path": "forge/stage1_intake/run_vision_adapter.py",
+      "gitBlobSha": "cfcdbaf8d41a4dd5a399e6fc47178cbe2f4da1d4"
+    },
+    {
+      "path": "forge/stage1_intake/search_specs.py",
+      "gitBlobSha": "747d63a2b1fa647fbe20fa115950e17a814b977b"
+    },
+    {
+      "path": "forge/stage1_intake/semantic_decomposition.py",
+      "gitBlobSha": "b7ea4c4885be3e3e83e8cf739123bb06eafcafc2"
+    },
+    {
+      "path": "forge/stage1_intake/solve_camera_pose.py",
+      "gitBlobSha": "11fe3773492845df4bfa8da6a8c8f67382aa49e9"
+    },
+    {
+      "path": "forge/stage2_spec/apply_material_analysis.py",
+      "gitBlobSha": "2da546339b25b0e0e40b4fe65a597ca865b2f643"
+    },
+    {
+      "path": "forge/stage2_spec/derive_geometry.py",
+      "gitBlobSha": "fefa1e991b3c687089f22e5ec9e464fdecf7e22e"
+    },
+    {
+      "path": "forge/stage2_spec/hair_profile.py",
+      "gitBlobSha": "cd9374ca8e471a6a850cb8c8538b45b5a07911dc"
+    },
+    {
+      "path": "forge/stage2_spec/humanoid_proportions.py",
+      "gitBlobSha": "f79ae2f4a4da19cae728ef93d1297c3985ce702a"
+    },
+    {
+      "path": "forge/stage2_spec/new_pre_spec_assessment.py",
+      "gitBlobSha": "358cf029e0ae19a250dd541715ba00c5b763b777"
+    },
+    {
+      "path": "forge/stage2_spec/new_sculpt_spec.py",
+      "gitBlobSha": "c0e44608800ecae2e7ec7cc512910dab26bbb86f"
+    },
+    {
+      "path": "forge/stage2_spec/validate_sculpt_spec.py",
+      "gitBlobSha": "a22843559c7dfc444f2098ddc4ec5a4926b90fb9"
+    },
+    {
+      "path": "forge/stage3_build/bake_projected_texture.py",
+      "gitBlobSha": "1194b9f93610ee4303b254bd9ca53b5f57559ef5"
+    },
+    {
+      "path": "forge/stage3_build/decimate.py",
+      "gitBlobSha": "3e5823aaf35a6d27e87bd85ee1199284099e217b"
+    },
+    {
+      "path": "forge/stage3_build/emit_target.py",
+      "gitBlobSha": "76c3f89680fbde5f58daea36e6c5379d77c04160"
+    },
+    {
+      "path": "forge/stage3_build/generate_threejs_factory.py",
+      "gitBlobSha": "1b2f1229b86b3c3023acfa8697ff197e692d3734"
+    },
+    {
+      "path": "forge/stage3_build/module_cache.py",
+      "gitBlobSha": "578ea917379acbf914b133b144bca26a5c4c21fd"
+    },
+    {
+      "path": "forge/stage3_build/morph_targets.py",
+      "gitBlobSha": "9cc6e1e116853cc3c85b49d288a36cf7729b0039"
+    },
+    {
+      "path": "forge/stage3_build/orchestrate_passes.py",
+      "gitBlobSha": "e02b9716d159d189823b043fd4c1bc73f990bf4c"
+    },
+    {
+      "path": "forge/stage3_build/run_gates.py",
+      "gitBlobSha": "7f2db27b20af7a41314c67f1fa56338867f11e5c"
+    },
+    {
+      "path": "forge/stage3_build/uv_unwrap.py",
+      "gitBlobSha": "e3cb2b01605b5c4cdee3cf372e5c7f458af40bf1"
+    },
+    {
+      "path": "forge/stage3_build/visual_hull.py",
+      "gitBlobSha": "4a5c56bf38d1ce3dbc16fc0ae1ec0c864e1a7e3a"
+    },
+    {
+      "path": "forge/stage4_review/_fit_divine_eye.py",
+      "gitBlobSha": "93b2f3df6732bf8583034bde536a29f9640d01d8"
+    },
+    {
+      "path": "forge/stage4_review/append_review.py",
+      "gitBlobSha": "879c5625532dcfa6ebe048889c3f4d68aa3963e7"
+    },
+    {
+      "path": "forge/stage4_review/attachment_anchor.py",
+      "gitBlobSha": "755cafa02f1daa82a5dbe5e6bc8c59bf3566c091"
+    },
+    {
+      "path": "forge/stage4_review/calibrate_eye.py",
+      "gitBlobSha": "9b46f92df748de72c6406d4d497a4585d005fbf2"
+    },
+    {
+      "path": "forge/stage4_review/check_part_coverage.py",
+      "gitBlobSha": "950b10503bf3c36ba9ed5cf6ed8de1181849384e"
+    },
+    {
+      "path": "forge/stage4_review/compare_region_passes.py",
+      "gitBlobSha": "9f44d6b90752fbe7f226df22402301998cea146c"
+    },
+    {
+      "path": "forge/stage4_review/correction_loop.py",
+      "gitBlobSha": "22df69a85867cf2ba53201408ac72c72b9bd0a9d"
+    },
+    {
+      "path": "forge/stage4_review/diagnose_render.py",
+      "gitBlobSha": "b2104994136df51c108b5df47eafdc52821b1561"
+    },
+    {
+      "path": "forge/stage4_review/diagnose_render_multi_angle.py",
+      "gitBlobSha": "1efb4ab77465c799721267a42e4ef982c1009900"
+    },
+    {
+      "path": "forge/stage4_review/divine_eye.py",
+      "gitBlobSha": "16c5459ff0a124d5016226f1ee5f975addfa4b16"
+    },
+    {
+      "path": "forge/stage4_review/fit_params.py",
+      "gitBlobSha": "9f06ad9f99390f092dfbc7fbfcb977c33fb40561"
+    },
+    {
+      "path": "forge/stage4_review/geometry_integrity.py",
+      "gitBlobSha": "31e4ffe6ebed5d77708b8922b766bd109b18ae8a"
+    },
+    {
+      "path": "forge/stage4_review/hair_gate.py",
+      "gitBlobSha": "7dc5ba7928046c98e7c65022c86036ec5f4240ff"
+    },
+    {
+      "path": "forge/stage4_review/interior_difference.py",
+      "gitBlobSha": "a3aafdabd27c04f99e41edf061bd1647d2ae482c"
+    },
+    {
+      "path": "forge/stage4_review/joint_loops.py",
+      "gitBlobSha": "d17cab1c99effdfb667b9c24a200adb91c1b8400"
+    },
+    {
+      "path": "forge/stage4_review/make_comparison_sheet.py",
+      "gitBlobSha": "e95177d4a63f84e89241f58ea74788efe9be134e"
+    },
+    {
+      "path": "forge/stage4_review/material_comparator.py",
+      "gitBlobSha": "a472cbd8cf1febebb8c15cb46692f70914549a06"
+    },
+    {
+      "path": "forge/stage4_review/material_feedback.py",
+      "gitBlobSha": "f7e5719295e1aeb1dbd02c1c54ac25d840c0a93b"
+    },
+    {
+      "path": "forge/stage4_review/material_gate.py",
+      "gitBlobSha": "2aa951e212ca1c803c199f17851ef67153145ede"
+    },
+    {
+      "path": "forge/stage4_review/material_views.py",
+      "gitBlobSha": "db4318580d71e48e45599672f2e193fc9f699867"
+    },
+    {
+      "path": "forge/stage4_review/mesh_reference_compare.py",
+      "gitBlobSha": "ff715e7ea5e1d143afc14578a1cd4fc89cb8d1fa"
+    },
+    {
+      "path": "forge/stage4_review/multi_pass.py",
+      "gitBlobSha": "edaffa48a4e54cf5d0d9b0455e406c7a568a3da3"
+    },
+    {
+      "path": "forge/stage4_review/objectness.py",
+      "gitBlobSha": "38f154f859ea5fbc8fb5c02dc2182d487ec3d3a4"
+    },
+    {
+      "path": "forge/stage4_review/pairwise_penetration.py",
+      "gitBlobSha": "8c9ac5cf4e4397ece849ecb1c4f6ad13afab282a"
+    },
+    {
+      "path": "forge/stage4_review/per_feature.py",
+      "gitBlobSha": "668ce030bc62021b340c18782d55d8b034829282"
+    },
+    {
+      "path": "forge/stage4_review/render_bridge.py",
+      "gitBlobSha": "09bcc9ab62585c2d0056b14686c2a0868258d060"
+    },
+    {
+      "path": "forge/stage4_review/scalp_exposure.py",
+      "gitBlobSha": "d3f3917553ef10404572364a813ffdb91a30037d"
+    },
+    {
+      "path": "forge/stage4_review/self_intersection.py",
+      "gitBlobSha": "d0eecfbacf534bb71ef11b401938de5a4e8de896"
+    },
+    {
+      "path": "forge/stage4_review/swept_arc_gate.py",
+      "gitBlobSha": "168f7d744e8dbbc76bb281ec1a2a627e0a72f38f"
+    },
+    {
+      "path": "forge/stage4_review/turntable_gate.py",
+      "gitBlobSha": "28a4dcf155d512a6fc929926d2432eeb81e3291e"
+    },
+    {
+      "path": "forge/stage4_review/validate_render_profile.py",
+      "gitBlobSha": "24071e3814da6a820e96e25b7930eb1fdbc27511"
+    },
+    {
+      "path": "forge/stage4_review/vertex_region_gate.py",
+      "gitBlobSha": "518d01b53e87dbde21a885da78fe45c58147a694"
+    },
+    {
+      "path": "forge/stage4_review/vlm_gate.py",
+      "gitBlobSha": "4e681449772db402fe1e33de39a99fe3ef113f87"
+    },
+    {
+      "path": "forge/stage5_rig/CONTRACT_1.5.2.md",
+      "gitBlobSha": "659b41632669c34c6692b8f4f2cc9edf00ceff66"
+    },
+    {
+      "path": "forge/stage5_rig/NOTES.md",
+      "gitBlobSha": "16b5c61c3e56da31dd8a167af4370970049df8cc"
+    },
+    {
+      "path": "forge/stage5_rig/__init__.py",
+      "gitBlobSha": "2404a91f596957b1148b2842dbc4e8c5ec667ac9"
+    },
+    {
+      "path": "forge/stage5_rig/action_design.py",
+      "gitBlobSha": "0b94aed930914f32f5fcec9f3be3829d0a76b813"
+    },
+    {
+      "path": "forge/stage5_rig/clip_features.py",
+      "gitBlobSha": "5b7097f6ae0ca8d30893f6349335b104734352dc"
+    },
+    {
+      "path": "forge/stage5_rig/emit_animation_runtime.py",
+      "gitBlobSha": "1e5ed5a5585fba722c2758c171ce2fc933e575e3"
+    },
+    {
+      "path": "forge/stage5_rig/emit_rig.py",
+      "gitBlobSha": "5b04dec02ee193b23098a9037b3fcbb591dc8e08"
+    },
+    {
+      "path": "forge/stage5_rig/geodesic_skinning.py",
+      "gitBlobSha": "29ee90e43524fc1e599e0bb565145ede2ddff337"
+    },
+    {
+      "path": "forge/stage5_rig/glb_rig_reference.py",
+      "gitBlobSha": "5a8292b2d28d25b5262e2bd99dcd7e10d49115fa"
+    },
+    {
+      "path": "forge/stage5_rig/mesh_parity.py",
+      "gitBlobSha": "20b2c39c70684441a3caedcaddcc2c0882110d97"
+    },
+    {
+      "path": "forge/stage5_rig/rig_gates.py",
+      "gitBlobSha": "1149e1371acfb8ecdb837e0b33f07b22f083616d"
+    },
+    {
+      "path": "forge/stage5_rig/rig_spec.py",
+      "gitBlobSha": "3602547e684d7d1b176508baee57bdc6200948b9"
+    },
+    {
+      "path": "forge/stage5_rig/skin_conditioning.py",
+      "gitBlobSha": "51eedf7034c1cee7c9447d0a9f41c54337aa2646"
+    },
+    {
+      "path": "forge/stage5_rig/validate_rig_payload.py",
+      "gitBlobSha": "0f25abc9fb3e17132ab2b04270e3a083e6af265b"
+    },
+    {
+      "path": "forge/state.py",
+      "gitBlobSha": "6021e42c526f81b4c719783e4fc8e50604adf032"
+    },
+    {
+      "path": "forge/tests/fixtures/implicit_character_torso_limb.json",
+      "gitBlobSha": "44099c4763865abb9b99707c3ed37a1c2defdb3e"
+    },
+    {
+      "path": "forge/tests/fixtures/knife_review_scene.json",
+      "gitBlobSha": "67edd9ef1cbd98d80c826ffd3d353a274fa17a83"
+    },
+    {
+      "path": "forge/tests/fixtures/reference_target_conformance_spec.json",
+      "gitBlobSha": "c7c710a40f8511f8e4b51ca8b89751c157ff9f96"
+    },
+    {
+      "path": "forge/tests/fixtures/reference_target_oracle.ts",
+      "gitBlobSha": "85512b903d05a9cfcf63965771f93a448c3ae908"
+    },
+    {
+      "path": "forge/tests/fixtures/stand_proud_hair_on_head.json",
+      "gitBlobSha": "d02bda6dcf063fc22cd1d4ff9a358c3232254401"
+    },
+    {
+      "path": "forge/tests/fixtures/subdivision_cage.json",
+      "gitBlobSha": "9217c252e1b3fffbb116e5660839c4db7f520cf4"
+    },
+    {
+      "path": "forge/tests/fixtures/visual_hull_two_views.json",
+      "gitBlobSha": "aba73dad89b7f5be2d3e648f01687467d9cdbaa1"
+    },
+    {
+      "path": "forge/tests/oracle_support.py",
+      "gitBlobSha": "6a8128ab63bd3f3c9967fac80c62c8f16c18574f"
+    },
+    {
+      "path": "forge/tests/showcase_test_support.py",
+      "gitBlobSha": "cd4669f8e80dd9bdb496dec7a4c90efa2a0f5fb2"
+    },
+    {
+      "path": "forge/tests/test_action_design.py",
+      "gitBlobSha": "b495c12490763d28c209ac5a60c0bad63cf56ab2"
+    },
+    {
+      "path": "forge/tests/test_albedo_color_space.py",
+      "gitBlobSha": "9d7e096bc387c4b17d18523b797287e0bbaabd33"
+    },
+    {
+      "path": "forge/tests/test_analyze_texture.py",
+      "gitBlobSha": "e7ba06ece13407990b2008786b2400b80e3aff31"
+    },
+    {
+      "path": "forge/tests/test_attachment_anchor.py",
+      "gitBlobSha": "21402f38fe15d9dd1d04a15a4057d536be2fcef9"
+    },
+    {
+      "path": "forge/tests/test_attachment_does_not_override_primitive.py",
+      "gitBlobSha": "38eb8088df088d9606ec8f3c6e62fa1223525365"
+    },
+    {
+      "path": "forge/tests/test_calibrate_eye.py",
+      "gitBlobSha": "db23aea9f693c0c41ae15c2ff0f66d377abf4d09"
+    },
+    {
+      "path": "forge/tests/test_camera_fitting.py",
+      "gitBlobSha": "d97a97cf153fb8cea2a3fc0c00f8a406d7feaf2f"
+    },
+    {
+      "path": "forge/tests/test_camera_fitting_cli.py",
+      "gitBlobSha": "0304a0e649f05e925db3709eb7cbdf8239a8025e"
+    },
+    {
+      "path": "forge/tests/test_camera_fitting_safety.py",
+      "gitBlobSha": "dc02f31842d3324a69ff87debab48f60a448f066"
+    },
+    {
+      "path": "forge/tests/test_character_rig_derivation.py",
+      "gitBlobSha": "d848366f941a44cf0b7012e59afcdb01477e3bcd"
+    },
+    {
+      "path": "forge/tests/test_chirality.py",
+      "gitBlobSha": "3a85af2c0221ff0d82d3eb492f16b7401472d5ad"
+    },
+    {
+      "path": "forge/tests/test_clip_features.py",
+      "gitBlobSha": "4c2ef8ffc8dc179e691b3b93fc2334682eed5cf8"
+    },
+    {
+      "path": "forge/tests/test_color_metrics.py",
+      "gitBlobSha": "46d8fbfe713a9487601e9c8c4312dcf630dd75ed"
+    },
+    {
+      "path": "forge/tests/test_color_recipe.py",
+      "gitBlobSha": "3d34ddd31d2f987d3be5977e16838068cb1b5c99"
+    },
+    {
+      "path": "forge/tests/test_correction_loop.py",
+      "gitBlobSha": "844d1b1ecdd8e0818f523ce30661a067df1582e0"
+    },
+    {
+      "path": "forge/tests/test_decimation_wiring.py",
+      "gitBlobSha": "d89b1f95bac09418def480650a426cd4b5439399"
+    },
+    {
+      "path": "forge/tests/test_divine_eye.py",
+      "gitBlobSha": "04894422849a01b680cfeea9b4c61acd7f381abc"
+    },
+    {
+      "path": "forge/tests/test_domain_registry.py",
+      "gitBlobSha": "b296a63592cb51f48bd1413b7aacc530a3f121a3"
+    },
+    {
+      "path": "forge/tests/test_domain_spec_contract.py",
+      "gitBlobSha": "59bb54ce7c4fabff0a45c4c9c808c603ba8aa280"
+    },
+    {
+      "path": "forge/tests/test_emit_animation_runtime.py",
+      "gitBlobSha": "1418df6b56eb170f9c7d1bc9a559ddcb12777d88"
+    },
+    {
+      "path": "forge/tests/test_emit_animation_runtime_tsc_smoke.py",
+      "gitBlobSha": "81b81b93d190f73900802261599826523e1f36d7"
+    },
+    {
+      "path": "forge/tests/test_emit_target.py",
+      "gitBlobSha": "25dad8701b0c06c623b2ae5ce05eeea1a46f1a6c"
+    },
+    {
+      "path": "forge/tests/test_fit_params.py",
+      "gitBlobSha": "f5f2eeae822ebfa58a77bbd7c1362ad65dc8429c"
+    },
+    {
+      "path": "forge/tests/test_geodesic_skinning.py",
+      "gitBlobSha": "bbe25a402a1f9754151144f532a4fac359988e2f"
+    },
+    {
+      "path": "forge/tests/test_geometry_derivation.py",
+      "gitBlobSha": "2e17ffbb6e7465242fae85a61c72aa5278cd4265"
+    },
+    {
+      "path": "forge/tests/test_glb_reference.py",
+      "gitBlobSha": "ac97a9ab69b87fe78b4cf17a123eeb96e6232433"
+    },
+    {
+      "path": "forge/tests/test_glb_rig_reference.py",
+      "gitBlobSha": "b447e13bcee95de365f3756f4a8b34493cf83d05"
+    },
+    {
+      "path": "forge/tests/test_gradient_stops.py",
+      "gitBlobSha": "4058caf964fe9e4d0feebd64902caae71150d05b"
+    },
+    {
+      "path": "forge/tests/test_hair_evidence.py",
+      "gitBlobSha": "c1c1c857ebf1f89e94ed5b76028752efd35c0ed3"
+    },
+    {
+      "path": "forge/tests/test_hair_gate.py",
+      "gitBlobSha": "5a48775c67660818286a03921fabb1aad96c01a3"
+    },
+    {
+      "path": "forge/tests/test_hair_material.py",
+      "gitBlobSha": "39e24b44f4c03b5f180eaa330027c3341a1b41bf"
+    },
+    {
+      "path": "forge/tests/test_hair_profile.py",
+      "gitBlobSha": "a9cb721550bf45f6c0658c866934ec5b925c41b6"
+    },
+    {
+      "path": "forge/tests/test_hierarchy_scale.py",
+      "gitBlobSha": "d3307c9d2690461019631e4b6544d44f3bcca195"
+    },
+    {
+      "path": "forge/tests/test_hue_zone_parity.py",
+      "gitBlobSha": "ad6683a2735d3be3db1db4df0bdb81549feb2b0c"
+    },
+    {
+      "path": "forge/tests/test_humanoid_proportions.py",
+      "gitBlobSha": "ce5dc6a7694ae3572b261e031387cf2fb981bcc9"
+    },
+    {
+      "path": "forge/tests/test_humanoid_silhouette_profile.py",
+      "gitBlobSha": "ea43e9285d8abe5be0f7002b9139369cd7729ad1"
+    },
+    {
+      "path": "forge/tests/test_intake_binding.py",
+      "gitBlobSha": "b91c266425e92e694536e2fd5bf8d126f90090c0"
+    },
+    {
+      "path": "forge/tests/test_interior_difference.py",
+      "gitBlobSha": "35e47ee912ee96b49a999e1665be6bc559f1b474"
+    },
+    {
+      "path": "forge/tests/test_issue_triage.py",
+      "gitBlobSha": "d5d43cbd522cb9ec8710325f81980dfffa695c7c"
+    },
+    {
+      "path": "forge/tests/test_joint_admission_gate.py",
+      "gitBlobSha": "3d75249881f10197e04d729265c349fd747010ad"
+    },
+    {
+      "path": "forge/tests/test_joint_loops.py",
+      "gitBlobSha": "01d7b2e4a1cfccf54fb4bb368caa733b5c74b54f"
+    },
+    {
+      "path": "forge/tests/test_jpeg.py",
+      "gitBlobSha": "d72eb67b8f37f5e1980e7854e2caecb1ca2e8207"
+    },
+    {
+      "path": "forge/tests/test_label_glb_nodes.py",
+      "gitBlobSha": "4b3d0bbbf4a5a402f79600413e598af0add7e2f8"
+    },
+    {
+      "path": "forge/tests/test_material_physics.py",
+      "gitBlobSha": "366d30d4e369e73220e84705fcdeeb45cfe3ee2d"
+    },
+    {
+      "path": "forge/tests/test_material_pipeline.py",
+      "gitBlobSha": "f3e2b020a5c2038fbba373683ef03589a532b403"
+    },
+    {
+      "path": "forge/tests/test_material_reference.py",
+      "gitBlobSha": "d332722159f216ff178e9ac41a63659aec37a1eb"
+    },
+    {
+      "path": "forge/tests/test_mesh_parity.py",
+      "gitBlobSha": "345873542df13c70a6edd848687deb1f3c5cdf52"
+    },
+    {
+      "path": "forge/tests/test_module_cache.py",
+      "gitBlobSha": "d62c3275b9112aa457817e7587fcb01780bebdd0"
+    },
+    {
+      "path": "forge/tests/test_multi_angle.py",
+      "gitBlobSha": "93dc4b8cbf8138fce24c28f4f23e97ef3dfc07d1"
+    },
+    {
+      "path": "forge/tests/test_objectness.py",
+      "gitBlobSha": "27db8e9318137319ca9ad45b105ba73df8dc0e69"
+    },
+    {
+      "path": "forge/tests/test_optional_vision_tooling.py",
+      "gitBlobSha": "151e5c2dc0689180d2962c290ca7220bf104d703"
+    },
+    {
+      "path": "forge/tests/test_part_collision_morphs_lod.py",
+      "gitBlobSha": "8cc8cbd64e92d3dbd84c9d8544c5eca356cb3a71"
+    },
+    {
+      "path": "forge/tests/test_pass_identifier_authority.py",
+      "gitBlobSha": "1e7efdfe9f54764d69b89fd121d8a1cdba6f4d5c"
+    },
+    {
+      "path": "forge/tests/test_per_feature.py",
+      "gitBlobSha": "8870d336baebcb3399261110956ee1dc1ed87a48"
+    },
+    {
+      "path": "forge/tests/test_pipeline.py",
+      "gitBlobSha": "f1e472cde959a5de7fac558f529a8b08825fc00d"
+    },
+    {
+      "path": "forge/tests/test_pipeline_routing.py",
+      "gitBlobSha": "28ae05b58dd14c0c41cb6a28d16729c7309dbd67"
+    },
+    {
+      "path": "forge/tests/test_primitive_watertightness.py",
+      "gitBlobSha": "8c121ff81d1c004751cc008821bb6c724c0a4def"
+    },
+    {
+      "path": "forge/tests/test_recessed_and_open_shell_topology.py",
+      "gitBlobSha": "6d289a5ceeaffc345eedb864d18b0f642954ceb1"
+    },
+    {
+      "path": "forge/tests/test_reference_admission.py",
+      "gitBlobSha": "55ff0c68d003f9aa7fe0642b5eee8e4e652d901c"
+    },
+    {
+      "path": "forge/tests/test_reference_effects.py",
+      "gitBlobSha": "479073e88569e5848a8e5b630c010eb23cbeeae7"
+    },
+    {
+      "path": "forge/tests/test_region_and_arc_gates.py",
+      "gitBlobSha": "f603ee1aed737227cc7d37c322f9f32f801f3ea7"
+    },
+    {
+      "path": "forge/tests/test_release_metadata.py",
+      "gitBlobSha": "9beef15cae9b28b2d8cefc8e01ca673d72a77708"
+    },
+    {
+      "path": "forge/tests/test_render_bridge.py",
+      "gitBlobSha": "2726b40109019a57388d8567fe4f2d44003591df"
+    },
+    {
+      "path": "forge/tests/test_render_profile.py",
+      "gitBlobSha": "1961c5a283558925f733b4a31cdb7780e2c6776a"
+    },
+    {
+      "path": "forge/tests/test_repetition_system_scale.py",
+      "gitBlobSha": "83ba5e161898999e79a1572db798e11ffe0ffcf6"
+    },
+    {
+      "path": "forge/tests/test_rig_gates.py",
+      "gitBlobSha": "f78a860a00d12e790b7821e479f3a12d835bbb38"
+    },
+    {
+      "path": "forge/tests/test_rig_hierarchy_emission.py",
+      "gitBlobSha": "0cf6842198ee0ad5ad726d6fd39c8fa4546df03a"
+    },
+    {
+      "path": "forge/tests/test_rig_milestone0.py",
+      "gitBlobSha": "0d3b3e1b2ebe04e67e398e7e93ff7e098989ec80"
+    },
+    {
+      "path": "forge/tests/test_rig_workflow_steps.py",
+      "gitBlobSha": "3ba6d37383d97865286d9005113225ff8f7438b9"
+    },
+    {
+      "path": "forge/tests/test_rigid_hair_binding.py",
+      "gitBlobSha": "d430586485ee11490f65504877ee4fef10e6444c"
+    },
+    {
+      "path": "forge/tests/test_run_gates.py",
+      "gitBlobSha": "b1c6163ef81b119054123d0a10f9f10174561901"
+    },
+    {
+      "path": "forge/tests/test_scalp_exposure.py",
+      "gitBlobSha": "30b6bdfc30c260796671a6058bfd0fa59ed87d78"
+    },
+    {
+      "path": "forge/tests/test_scalp_field.py",
+      "gitBlobSha": "1b3f3ac5e497cb2d96ca8b14fc6ca14869d7682d"
+    },
+    {
+      "path": "forge/tests/test_sculpt_echo_failure_matrix.py",
+      "gitBlobSha": "797ac19f39766d455c0a6fe7b8bfd949ccc2c839"
+    },
+    {
+      "path": "forge/tests/test_sculpt_echo_roundtrip.py",
+      "gitBlobSha": "6e9db18892665342a77754873a4129c69687ae63"
+    },
+    {
+      "path": "forge/tests/test_sdf_primitives.py",
+      "gitBlobSha": "6e1c5f59ec2c480da8018c4483dd6d4ece622c73"
+    },
+    {
+      "path": "forge/tests/test_search_specs.py",
+      "gitBlobSha": "32476b53ef266757da9159f539d28bba8b64d3b3"
+    },
+    {
+      "path": "forge/tests/test_self_intersection.py",
+      "gitBlobSha": "c213f0ebda5d7405206f7a7d427c870476075d27"
+    },
+    {
+      "path": "forge/tests/test_showcase_tsc_smoke.py",
+      "gitBlobSha": "dff86008e85a482f693d45a6f856ec86530dc4b2"
+    },
+    {
+      "path": "forge/tests/test_skin_conditioning.py",
+      "gitBlobSha": "95450847bb7970f650cbe16fcb2d35f66f52734e"
+    },
+    {
+      "path": "forge/tests/test_specular_wash.py",
+      "gitBlobSha": "53732a337f0afa2cce504e8ac580542f4db96dd5"
+    },
+    {
+      "path": "forge/tests/test_stand_proud.py",
+      "gitBlobSha": "73944f440fca52186ea27262493ccdbfea07bc90"
+    },
+    {
+      "path": "forge/tests/test_stand_proud_emission.py",
+      "gitBlobSha": "d689925091952dbb0fc9c55dbce6228b22daba48"
+    },
+    {
+      "path": "forge/tests/test_structure_gates.py",
+      "gitBlobSha": "407d98a74a21bc99b48e07ad3cd304ad9d3170f3"
+    },
+    {
+      "path": "forge/tests/test_subdivision.py",
+      "gitBlobSha": "7c2f935a97e6558eb1955101e07c54b89ff66c51"
+    },
+    {
+      "path": "forge/tests/test_suite_integrity.py",
+      "gitBlobSha": "87ba904ea0dcb48f9d3495471c8cf85f78d922d7"
+    },
+    {
+      "path": "forge/tests/test_tapered_sweep.py",
+      "gitBlobSha": "e44eb667b02c507fce41f1186f774b3aea8c201d"
+    },
+    {
+      "path": "forge/tests/test_target_reference_conformance.py",
+      "gitBlobSha": "96b877f32beb350e77f3357fb580472eb2ddca3c"
+    },
+    {
+      "path": "forge/tests/test_targets.py",
+      "gitBlobSha": "cbb1f20f4f20c524c047b46ec30238821f155f3d"
+    },
+    {
+      "path": "forge/tests/test_tessellation_tiers.py",
+      "gitBlobSha": "9ca6f8d750e975054970901cc962f6149c588195"
+    },
+    {
+      "path": "forge/tests/test_textureless_material.py",
+      "gitBlobSha": "a4a97930010af155e2bcaa2dace84f60d9b895b7"
+    },
+    {
+      "path": "forge/tests/test_tier1_diagnostics.py",
+      "gitBlobSha": "7d3a0f4faeb309cdd2526e9a21af5762a134c02d"
+    },
+    {
+      "path": "forge/tests/test_turntable_gate.py",
+      "gitBlobSha": "3a9999cae89c0466cb2feccc72ef320eff6988be"
+    },
+    {
+      "path": "forge/tests/test_uv_unwrap.py",
+      "gitBlobSha": "60802bbbf718e92b8a846b7e75805d8a11ee8ad0"
+    },
+    {
+      "path": "forge/tests/test_validate_rig_payload.py",
+      "gitBlobSha": "9341ddb40680e4eebcf1389c10f6452440ec72ef"
+    },
+    {
+      "path": "forge/tests/test_vertex_paint.py",
+      "gitBlobSha": "4b969888fdd073a5fb9a608d3475c629ecbe82c9"
+    },
+    {
+      "path": "forge/tests/test_visual_hull.py",
+      "gitBlobSha": "2f7b184107b986f354e6e44328afaf06a2fb3819"
+    },
+    {
+      "path": "forge/tests/test_visual_hull_carve.py",
+      "gitBlobSha": "2894ea805cfdc7f48dd9d216240f2db52a6d610b"
+    },
+    {
+      "path": "forge/tests/test_vlm_gate.py",
+      "gitBlobSha": "bd3765310d0671b25c5be0a10a352140b1a60e2a"
+    },
+    {
+      "path": "forge/tests/test_workflow_state.py",
+      "gitBlobSha": "df274714882bd54fe5a97c336b1cdb7768534055"
+    },
+    {
+      "path": "forge/tests/test_ws6_docs.py",
+      "gitBlobSha": "6bff6d83987b2f860f8ebca80f17a0cd2fcd7ff5"
+    },
+    {
+      "path": "grimoire/build/analysis_by_synthesis_fitting.md",
+      "gitBlobSha": "983d5dc19430968571883f6a7119847a5a28bc15"
+    },
+    {
+      "path": "grimoire/build/geometry_patterns.md",
+      "gitBlobSha": "90e268f25451ad978d8fd879928d67dab8793bbf"
+    },
+    {
+      "path": "grimoire/build/implicit_sdf_modeling.md",
+      "gitBlobSha": "0f9c9f8055ca4f930f89d76e2e525a6f1c3a6bef"
+    },
+    {
+      "path": "grimoire/build/python_threejs_render_bridge.md",
+      "gitBlobSha": "33edef656cae1bfa7d4e4af1bb39b185b4317a47"
+    },
+    {
+      "path": "grimoire/build/subdivision_surfaces.md",
+      "gitBlobSha": "12ebba1cb4878b652dab1596b674862a0743edbf"
+    },
+    {
+      "path": "grimoire/build/threejs_skin_and_cloth_materials.md",
+      "gitBlobSha": "b60a6ce8d0624b8ba237cf78c040d10ec6e1316e"
+    },
+    {
+      "path": "grimoire/build/threejs_texture_reference.md",
+      "gitBlobSha": "36e8771be62241089fcfb5fb8f57a0e8669f015d"
+    },
+    {
+      "path": "grimoire/build/visual_hull_reconstruction.md",
+      "gitBlobSha": "6547c4b9c817bf5b01ee621af3550882c4903c58"
+    },
+    {
+      "path": "grimoire/character/head_construction.md",
+      "gitBlobSha": "7dd8ac1c89190e70824c04ec5fe121becfd8d130"
+    },
+    {
+      "path": "grimoire/character/likeness_maximization.md",
+      "gitBlobSha": "271080b281a1e3991568ddbdee8a9f4576101ec7"
+    },
+    {
+      "path": "grimoire/character/reconstruction.md",
+      "gitBlobSha": "335c3d634be4952b6d8291c6f8414fe83b6140bc"
+    },
+    {
+      "path": "grimoire/character/structure_decomposition.md",
+      "gitBlobSha": "697fcb61130fbcd432f66403a3a82a0755d6447b"
+    },
+    {
+      "path": "grimoire/character/stylized_hair_threejs.md",
+      "gitBlobSha": "2f2cbeb1f4374ff89ad940a5c87027f3d92cc808"
+    },
+    {
+      "path": "grimoire/character/threejs_hair_parameter_contract.json",
+      "gitBlobSha": "192f6f7f0499853ae372b639efc381070fc30a99"
+    },
+    {
+      "path": "grimoire/feedback/render_capture.md",
+      "gitBlobSha": "8b782de38915095459abdd6107f881537ee48d1c"
+    },
+    {
+      "path": "grimoire/feedback/shading_realism.md",
+      "gitBlobSha": "57f7a00630a22afafaf11d8c9219dd9707083abd"
+    },
+    {
+      "path": "grimoire/glossary/3d_vocabulary.md",
+      "gitBlobSha": "ed63ff3cf3eab4099bbcde04c5a82e1b52955d4e"
+    },
+    {
+      "path": "grimoire/intake/detail_inventory.md",
+      "gitBlobSha": "de2f800e687fe019e6f18366ae27b33544d351de"
+    },
+    {
+      "path": "grimoire/intake/image_analysis.md",
+      "gitBlobSha": "5fde9a1861861a712873e982713598471b21ddcd"
+    },
+    {
+      "path": "grimoire/intake/local_spec_search.md",
+      "gitBlobSha": "3a8e044c53e2c496c7c595ba067f799c64e7203d"
+    },
+    {
+      "path": "grimoire/intake/quality_contract.md",
+      "gitBlobSha": "d9ebbb15bd88546f6295b5029568da11c2f7eb32"
+    },
+    {
+      "path": "grimoire/intake/surface_topology.md",
+      "gitBlobSha": "9a26de1ba386bcd950f0683e21b6560aa455abe5"
+    },
+    {
+      "path": "grimoire/intake/validation_rubric.md",
+      "gitBlobSha": "767ca43ba9f7782bb2ddfa824ae3abc6a6bcf1bc"
+    },
+    {
+      "path": "grimoire/readiness/action_rigging.md",
+      "gitBlobSha": "28cb4df0f315858993e130b7e85a622a6a77541d"
+    },
+    {
+      "path": "grimoire/readiness/animation_contract.md",
+      "gitBlobSha": "6ad2778a211b71548b0228fe469d6918e24e3e50"
+    },
+    {
+      "path": "grimoire/readiness/joint_attachment.md",
+      "gitBlobSha": "8c386f8f799db22385ad79081d98dc4de532b0a9"
+    },
+    {
+      "path": "grimoire/readiness/procedural_rigging_contract.md",
+      "gitBlobSha": "b6fe3162e6fbbf0cedb8eaba242ba241c6ae6447"
+    },
+    {
+      "path": "grimoire/readiness/standard_character_pipeline.md",
+      "gitBlobSha": "d48fd60d4e8a52c99c8d4f76ac3baa714321f88d"
+    },
+    {
+      "path": "grimoire/review/divine_eye_microscope.md",
+      "gitBlobSha": "75731ef1ee375b16e80af3b5032d486f811d8ff7"
+    },
+    {
+      "path": "grimoire/review/gates_reference.md",
+      "gitBlobSha": "6fd5138043cd1e1e1021d127b2f61f3f2d8d1f31"
+    },
+    {
+      "path": "grimoire/review/self_correction.md",
+      "gitBlobSha": "1a05ccd47c42badd3c417214dcdd959f06ee00f7"
+    },
+    {
+      "path": "grimoire/scripts.md",
+      "gitBlobSha": "cc4f2b08cdb8669e00df24dffcf81a92bd93443d"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/.python-version",
+      "gitBlobSha": "2c0733315e415bfb5e5b353f9996ecd964d395b2"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/PIPELINE.md",
+      "gitBlobSha": "f252f5dbf3888670d305a88c1bc638b72e685a37"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/README.md",
+      "gitBlobSha": "295209834001fbcd8f70a54abf314905038d1066"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/build-character.sh",
+      "gitBlobSha": "fc4a8df96aa72b0b1708215f7ff769bc71004a7d"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/configs/example.env",
+      "gitBlobSha": "4c11417e9000486e57c535a8ec466b2485bb111b"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/configs/girl-character-section-regions.json",
+      "gitBlobSha": "d2d4df287cdecba830841bed912a8412ce260110"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/configs/girl-character-spokes.json",
+      "gitBlobSha": "069316285698aa0c232346c56051e1cb3a34d698"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/configs/girl-character.env",
+      "gitBlobSha": "132dca716635bc119333843f04b6912099ccf6fb"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/.gitignore",
+      "gitBlobSha": "c2658d7d1b31848c3b71960543cb0368e56cd4c7"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/capture-character.mjs",
+      "gitBlobSha": "e391d5642c111224b55d3cf930605b87f4e1aef0"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/compare_views.mjs",
+      "gitBlobSha": "f3aeab55a24e49d01dc663d595f718f4b656a313"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/emit_surface_module.mjs",
+      "gitBlobSha": "54178d58932fbb9232439290485a68fc38dc30ef"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/encode_surfaces.mjs",
+      "gitBlobSha": "fb10b75444019813b6e540b9d78949d270113a69"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/package-lock.json",
+      "gitBlobSha": "54987671d8e1d770e16e0297a85ae5678537db9f"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/package.json",
+      "gitBlobSha": "4a65d3b53dff5b42c42397316d356fd193cce2fb"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/verify_cells.mjs",
+      "gitBlobSha": "47d7a09d4a4acf454577052f0115bc4ee5d5b2e3"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/node/verify_roundtrip.mjs",
+      "gitBlobSha": "a4c1a2b328bcbec2168e81084ad42923e92b841a"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/pyproject.toml",
+      "gitBlobSha": "7ababb1e10731aa51e612c607968d5478137f2c1"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/bake_atlas_uvs.py",
+      "gitBlobSha": "2dd7e0771e007a220f66135eca3e0b4a4a7bbf76"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/build_cross_sections.py",
+      "gitBlobSha": "e3f0f4048d7cdb4eae586fb5ca205a95de7b9554"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/build_head_surface.py",
+      "gitBlobSha": "7897c42233c85e0325f39177f323ff6d5b4bb829"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/export_sdf_surfaces.py",
+      "gitBlobSha": "6dc97df451872d3610e4dbc061a5e8da5defbb1e"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/measure_density_convergence.py",
+      "gitBlobSha": "7a418def178627f89e91c2d301928debbcd0f07a"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/python/slice_node.py",
+      "gitBlobSha": "0e93677be69aceb56069ecc5844aa4eed0ce34bf"
+    },
+    {
+      "path": "integrations/glb_character_pipeline/uv.lock",
+      "gitBlobSha": "ffeaa7cd1fa8afc212da0b62b279858e3889a5a7"
+    },
+    {
+      "path": "integrations/mesh3d/generate_reference_mesh.py",
+      "gitBlobSha": "86c16844f0257997d60e1b981fadd7e326715fbe"
+    },
+    {
+      "path": "integrations/vision/.python-version",
+      "gitBlobSha": "2c0733315e415bfb5e5b353f9996ecd964d395b2"
+    },
+    {
+      "path": "integrations/vision/README.md",
+      "gitBlobSha": "1e3a0c8ec8d4fead866499ab7466bd0d42e0ceeb"
+    },
+    {
+      "path": "integrations/vision/pyproject.toml",
+      "gitBlobSha": "47c6ac00e14f9fa05f279ec5aa8d2da08ccbd39f"
+    },
+    {
+      "path": "integrations/vision/reference_vision.py",
+      "gitBlobSha": "99d8c5b886f8622a3b25e19fa72220b9759f728b"
+    },
+    {
+      "path": "integrations/vision/uv.lock",
+      "gitBlobSha": "6ace17fca5938a0460fb0d3c57720091cb8e1e6f"
+    },
+    {
+      "path": "package.json",
+      "gitBlobSha": "5cf8b86481270da555909f513b29320c818b62d6"
+    },
+    {
+      "path": "scripts/capture_threejs_playwright.py",
+      "gitBlobSha": "cc7dadc4feb3a3182d49bcd97a4d7864662c46f3"
+    },
+    {
+      "path": "scripts/character_audit.sh",
+      "gitBlobSha": "dfbb14ad96a691642dcb89dfde203719e7eb1cbc"
+    },
+    {
+      "path": "scripts/ci/link-baseline.txt",
+      "gitBlobSha": "77a510577b76cf8212c479263f4d3856cfb724c8"
+    },
+    {
+      "path": "scripts/ci/md_links.py",
+      "gitBlobSha": "1a1657695822fdd936eacf38ba5332a3561ee6e0"
+    },
+    {
+      "path": "scripts/ci/md_tables.py",
+      "gitBlobSha": "ece7401f3577229a114a64172a82c891caca81c2"
+    },
+    {
+      "path": "scripts/ci/mdcommon.py",
+      "gitBlobSha": "c4976810aa770d9af07d99a4936d0731b18b5ba1"
+    },
+    {
+      "path": "scripts/ci/plugin_table.py",
+      "gitBlobSha": "4af32489482fe74bf9d81d2eb36537d18ddb7703"
+    },
+    {
+      "path": "scripts/ci/pr_scope.py",
+      "gitBlobSha": "6857cf1de3c8d27bc45dfda55e247bcea32d1704"
+    },
+    {
+      "path": "scripts/ci/showcase_table.py",
+      "gitBlobSha": "b02970b5f2fc53faa97c1e73270504f314ec263d"
+    },
+    {
+      "path": "scripts/ci/skill-budget.json",
+      "gitBlobSha": "24909110f094952c97353f7bf84ff3e6c7efccd0"
+    },
+    {
+      "path": "scripts/ci/skill_budget.py",
+      "gitBlobSha": "03291eab4ff4b5b1221c528fe49ddc311cf78dbd"
+    },
+    {
+      "path": "scripts/ci/tests/test_ci_scripts.py",
+      "gitBlobSha": "351557638f5a148dcea49839de39ac37321ef7e4"
+    },
+    {
+      "path": "scripts/issue_triage.py",
+      "gitBlobSha": "020a7a115d1109e0b6306ea2dcce1b0ce0ed3f18"
+    },
+    {
+      "path": "scripts/release_metadata.py",
+      "gitBlobSha": "55e0bb815293b882b90f6fa60d6978bdab1e4727"
+    },
+    {
+      "path": "skills/generic-extract-skill.md",
+      "gitBlobSha": "470ea588a5e8fe509d06743162f5c3cb580b4e29"
+    }
+  ],
+  "migrations": [
+    {
+      "date": "2026-11-16",
+      "note": "首次迁入：整仓复制上游 commit 0c0c49b（371 个文件，含 forge/ 管线、grimoire/ 评分基准、integrations/、bin/、docs/、assets/、.github/），仅排除 .git。SKILL.md 与 README.md 保持上游原样，未做本地适配。",
+      "added": 371
+    }
+  ]
+}

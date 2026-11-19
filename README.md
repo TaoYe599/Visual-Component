@@ -8,8 +8,12 @@
 - `Skills/anatomy/references/visual-component-integration.md`：高精细、参数、状态、可选端口、来源记录、对抗审查及交付要求。
 - `Skills/anatomy/references/upstream-SKILL.md`：上游原版 Skill，供后续升级对照。
 - `Skills/teardown/SKILL.md`：正式 3D Skill，本轮不修改。
+- `Skills/img2threejs/SKILL.md`：图像→程序化 Three.js 建模 Skill（参考图重建为代码构建的、带质量门与分阶段流水线的 Three.js 模型）。上游 v2.0.1 整仓迁入、未做本地适配；上游快照与逐文件 blob SHA 见 `Skills/img2threejs/references/`。
+- `Skills/threejs-skills/`：three.js r186 / R3F 9.8 / drei 10.7 / gltf-transform 4.5 的 13 个知识型 Skill 集合（API 速查 + 常见过时模式清单）。上游整仓迁入、未做本地适配；provenance 见 `Skills/threejs-skills/references/upstream-manifest.json`。适用范围：teardown 与一般 three 组件（teardown 即 three 0.186.1）；**不适用于 img2threejs**——其管线刻意锁定 three@0.169.0 并自带实测材质常量，勿用 r186 口径改写其模板。
 - `components/planetary-engine/`：既有 3D 行星发动机作品，本轮不修改。
+- `components/coffee-machine/`：Teardown 3D 互动组件——德龙 Dedica EC685 泵压意式咖啡机：101 项注册零件（含每颗螺丝）、**自动导览（虚拟光标全自动演示：萃取/打奶/液路/拆解，可接管可恢复）**、演示序列操作栏（播放/进度/倍速）、液路状态原理图卡、液路透视模式、WebAudio 合成音效、深色/白模双主题；真值与推断标注、复现命令与验收记录见其 `README.md`。
 - `components/precision-servo-stage/`：新建的 Anatomy 原生 2.5D 高精细验收组件，包含参数模型、可编辑 SVG、离线 HTML、交互与几何审计；复现命令参见其 `README.md`。
+- `components/oil-refinery/`：Teardown 3D 互动组件——石油炼化全流程厂区（2026-11-16）：9 装置区 + 公用工程 **54 个可点击单元**（储运/电脱盐/常减压/FCC/加氢/重整/焦化/Claus 硫回收/调和），单元级拆解动画（塔盘展开、两器旋风分离器、催化剂床层、炉管火嘴、浮盘等）、34 条介质流线 + 开车序列、2D 全厂原理图卡、9 节拍自动巡览、WebAudio 全合成声景、黄昏/日景双主题；开发前以 `DESIGN.md` + 总平面/UI 效果图确定知识与视觉口径，参数为典型设计值（教学演示用）。复现与 QA 见其 `README.md`。
 
 Anatomy 原生方案替代旧的 `visual-component-generator`，不再维护旧的 `*.component.mjs` 兼容渲染器。原 2.5D 中可复用的参数化、局部空间、版本、状态、端口与结构质量思想已融入本地规范。
 
@@ -31,4 +35,4 @@ Anatomy 原生回归已分组实测 **45 个测试文件、290 项测试全部 P
 
 ## 来源与许可证
 
-Anatomy：[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)，当前导入上游版本 `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`，MIT 许可。Teardown：[elvarofficial/teardown](https://github.com/elvarofficial/teardown)，保持原独立工作流。
+Anatomy：[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)，当前导入上游版本 `1482e8469b0a9e0d8cc18ea2740a01423d29ae80`，MIT 许可。Teardown：[elvarofficial/teardown](https://github.com/elvarofficial/teardown)，保持原独立工作流。img2threejs：[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)，当前导入上游版本 `0c0c49bc168e648dbaf9c8c080474de0b3a941b6`（v2.0.1），Apache-2.0 许可，provenance 见 `Skills/img2threejs/references/upstream-manifest.json`。threejs-skills：[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)，当前导入上游版本 `0e181866f095b5f06d005133876e926515390d95`（2026-10-19），MIT 许可，provenance 见 `Skills/threejs-skills/references/upstream-manifest.json`。

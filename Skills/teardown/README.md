@@ -6,11 +6,15 @@
 
 - `SKILL.md`：适用于当前目录的 3D 生成流程，原版指令在 `references/upstream-SKILL.md`。
 - `sims/kit/`：上游运行时、3D 场景、HUD、导演和着色器预热。
-- `sims/cessna-live/`、`sims/cessna-film/`、`sims/cessna-shared/`：一套真实参数驱动的起落架示例，包含交互版和逐帧捕获版。
+- **上游全部三台示例机**（2026-11-16 应用户要求补齐，迁移记录见 `references/upstream-manifest.json`）：
+  - `sims/cessna-live/`、`sims/cessna-film/`、`sims/cessna-shared/`：Cessna 337 起落架收放机构。
+  - `sims/v8-live/`、`sims/v8-film/`、`sims/v8-shared/`：V8 四冲程内燃机（曲柄滑块、气门正时、示功图）。
+  - `sims/strandbeest-live/`、`sims/strandbeest-film/`、`sims/strandbeest-shared/`：Strandbeest 风力漫步者（Jansen 连杆、风驱传动）。
+- `sims/beats.py`：上游音乐节拍工具（依赖 ffmpeg）。
 - `sims/build.mjs`、`sims/capture.mjs`、`package.json`、`package-lock.json`、`paths.mjs`：构建及帧截图必需工具。
 - `LICENSE`：上游 MIT 许可证。原版 README 保留在 `references/upstream-README.md`。
 
-**未复制**展示 GIF、其他两套机械例程、音效素材和 Python 音频流水线。原版文档中指向这些文件的命令不适用于这个精简集。
+**未复制**展示 GIF 与 `sfx/` 音频流水线（`run_sfx.py`）——各 `score.py` 仅为来源留档，配乐渲染命令不适用于本集成。
 
 ## 使用
 
@@ -18,6 +22,8 @@
 cd 'D:\Project\Visual Component\Skills\teardown'
 npm ci
 node sims/build.mjs cessna-live
+node sims/build.mjs v8-live
+node sims/build.mjs strandbeest-live
 node sims/build.mjs cessna-film
 
 # 使用系统中已安装的 Chrome（无需重复下载 Chromium）

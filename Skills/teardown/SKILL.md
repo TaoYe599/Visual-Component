@@ -5,7 +5,7 @@ description: 使用 Three.js 构建可离线运行的 3D 机械设备交互仿�
 
 # Teardown · 3D 仿真 Skill（精简集成版）
 
-这是对 [elvarofficial/teardown](https://github.com/elvarofficial/teardown) 的**精简集成**，不是整仓镜像。上游原始指令保留在 `references/upstream-SKILL.md`，许可证见 `LICENSE`。没有迁入展示 GIF、音效和全部示例；保留一套起落架交互示例、Three.js 仿真工具包、构建与帧捕获脚本。不要把原始指令中未迁入的样例或音频命令当成当前可执行能力。
+这是对 [elvarofficial/teardown](https://github.com/elvarofficial/teardown) 的**精简集成**，不是整仓镜像。上游原始指令保留在 `references/upstream-SKILL.md`，许可证见 `LICENSE`。已迁入**全部三台示例机**（V8 四冲程、Cessna 337 起落架、Strandbeest 漫步者）的 `-shared/-live/-film` 全套源码与 `sims/beats.py`（迁移记录见 `references/upstream-manifest.json` 的 `migrations`）。仍未迁入：`docs/` 展示 GIF、`sfx/` 配乐渲染管线（`run_sfx.py`，因此各 `score.py` 仅为来源留档，不可直接运行）。不要把原始指令中未迁入的 sfx 命令当成当前可执行能力。
 
 ## 适用范围与原则
 
@@ -23,10 +23,12 @@ description: 使用 Three.js 构建可离线运行的 3D 机械设备交互仿�
 ```powershell
 npm ci
 node sims/build.mjs cessna-live
+node sims/build.mjs v8-live
+node sims/build.mjs strandbeest-live
 node sims/build.mjs cessna-film
 ```
 
-`teardown-out/dist/cessna-live.html` 是可交互的离线页面；`cessna-film.html` 才是逐帧捕获入口。**不要将 `cessna-live` 直接传给 `sims/capture.mjs`**，因为交互版没有暴露帧捕获要求的 `window.SIM.render(t)`。
+`teardown-out/dist/<name>.html` 是可交互的离线页面（另有 `v8-film`、`strandbeest-film` 两个逐帧捕获入口）。**不要将 `-live` 页面直接传给 `sims/capture.mjs`**，因为交互版没有暴露帧捕获要求的 `window.SIM.render(t)`。
 
 本机已有 Chrome 时，可以指定浏览器路径，不必重复下载 Chromium。Windows 示例：
 
@@ -50,8 +52,8 @@ node sims/capture.mjs cessna-film --still 3 --size 1600x900 --dpr 1 --out teardo
 ## 目录与边界
 
 - `sims/kit/`：上游通用运行时、3D 场景、HUD、导演、着色器预热。
-- `sims/cessna-shared/`、`sims/cessna-live/` 与 `sims/cessna-film/`：一套共享机械模型，对应交互入口和逐帧截图/视频入口。
-- `sims/build.mjs`：打包单文件离线 HTML，`sims/capture.mjs`：帧截图及视频。
+- `sims/cessna-shared/`、`sims/v8-shared/`、`sims/strandbeest-shared/` 及各自 `-live`/`-film`：三台上游完整示例机——起落架收放、V8 四冲程内燃机（曲柄滑块/气门正时/示功图）、Strandbeest 风力漫步者（Jansen 连杆），共享同一套 kit 与构建/捕获管线。
+- `sims/build.mjs`：打包单文件离线 HTML，`sims/capture.mjs`：帧截图及视频，`sims/beats.py`：上游音乐节拍工具（依赖 ffmpeg，供配乐剪辑参考）。
 - `references/upstream-SKILL.md`：完整上游方法与更多案例的说明，不意味着资源均已同步。
 - 未包含音效引擎、更多完整样例或演示 GIF。确有需要时再单独引入，不增加当前基础依赖。
 

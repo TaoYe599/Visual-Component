@@ -1,0 +1,75 @@
+{
+  "upstream": "https://github.com/CloudAI-X/threejs-skills",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "license": "MIT",
+  "note": "Full vendored copy of upstream at the pinned commit (anatomy-style treatment). A collection of 13 knowledge skills (skills/*/SKILL.md) targeting three.js r186 / R3F 9.8 / drei 10.7 / gltf-transform 4.5; upstream has no root SKILL.md, so the collection is kept under skills/ unchanged. README snapshot for future diffing lives under references/. Excluded from vendoring: .git only.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "gitBlobSha": "a8252c8e6798c6867144edbfb5bbd8df80743d00"
+    },
+    {
+      "path": "README.md",
+      "gitBlobSha": "a20a35bbb9c4d2cff145b55df2f8fc15d0d550c9"
+    },
+    {
+      "path": "skills/threejs-animation/SKILL.md",
+      "gitBlobSha": "88fed204523e82cebf2953b9c14944001d43cc31"
+    },
+    {
+      "path": "skills/threejs-asset-pipeline/SKILL.md",
+      "gitBlobSha": "9515e85dac0dd16a3d8fac9b00263af8c217517f"
+    },
+    {
+      "path": "skills/threejs-fundamentals/SKILL.md",
+      "gitBlobSha": "85c223750c222dc91edd2c08383a6b3f7e7b85fe"
+    },
+    {
+      "path": "skills/threejs-geometry/SKILL.md",
+      "gitBlobSha": "7c1f17b11aa345f94face1ec7033c45b560dc8b2"
+    },
+    {
+      "path": "skills/threejs-interaction/SKILL.md",
+      "gitBlobSha": "bdd56b384eb0df0cc883057dd456136ec2c5d768"
+    },
+    {
+      "path": "skills/threejs-lighting/SKILL.md",
+      "gitBlobSha": "49370e6e1c9a73096e3089c78246b826fb572cdf"
+    },
+    {
+      "path": "skills/threejs-loaders/SKILL.md",
+      "gitBlobSha": "ce7100526666340c37a3996e5e3ab3ff7cb7893e"
+    },
+    {
+      "path": "skills/threejs-materials/SKILL.md",
+      "gitBlobSha": "550a83cd4febc2ee458962deb0da4d67da3b9d13"
+    },
+    {
+      "path": "skills/threejs-performance/SKILL.md",
+      "gitBlobSha": "fcc6a5f992030449736b2a83702a4f79229e9ff2"
+    },
+    {
+      "path": "skills/threejs-postprocessing/SKILL.md",
+      "gitBlobSha": "9e45adb56a967090d3a83a13e1e6b8b2a824cd28"
+    },
+    {
+      "path": "skills/threejs-react-three-fiber/SKILL.md",
+      "gitBlobSha": "75fdf7ec3a2e67bbe7541863790058d68e20d5cd"
+    },
+    {
+      "path": "skills/threejs-shaders/SKILL.md",
+      "gitBlobSha": "6659866c82ce64cf8b3d8d739aef4b1e25556d1c"
+    },
+    {
+      "path": "skills/threejs-textures/SKILL.md",
+      "gitBlobSha": "dd12ee9f94300c6674bae586288e5d7c030b8ef0"
+    }
+  ],
+  "migrations": [
+    {
+      "date": "2026-11-16",
+      "note": "首次迁入：整仓复制上游 commit 0e18186（14 个文件：13 个 threejs-* 知识 Skill + LICENSE + README），仅排除 .git。无本地适配。版本口径：与 teardown 的 three 0.186.1 匹配；img2threejs 锁定 three@0.169.0，二者并存时以各自管线为准，勿用本集合的 r186 建议改写 img2threejs 的 0.169 模板与材质常量。",
+      "added": 15
+    }
+  ]
+}

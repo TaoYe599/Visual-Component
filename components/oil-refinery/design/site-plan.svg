@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920" font-family="'JetBrains Mono',Consolas,monospace">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="context-stroke"/></marker>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161b24"/><stop offset="1" stop-color="#10141b"/></linearGradient>
+  </defs>
+  <rect width="1280" height="920" fill="url(#sky)"/>
+  <text x="40" y="44" fill="#f0a437" font-size="22" font-weight="700" letter-spacing="2">石油炼化全流程 · 厂区总平面布局（效果图 · 开发布点依据）</text>
+  <text x="40" y="66" fill="#8a93a2" font-size="12">原油 → 汽油/柴油 · 8 装置区 + 公用工程 · 物料流向自西向东 · 示意比例非工程比例</text>
+
+  <rect x="60" y="88" width="1160" height="700" fill="#171c24" stroke="#2c3442" stroke-width="1.5" rx="6"/>
+
+  <!-- north utility belt -->
+  <rect x="500" y="100" width="510" height="52" fill="#1b212b" stroke="#3a4352" stroke-dasharray="5 4" rx="8"/>
+  <text x="514" y="122" fill="#f0a437" font-size="13" font-weight="700">公用工程带（北）</text>
+  <rect x="512" y="128" width="180" height="16" fill="#242c38" stroke="#5a6478" rx="4"/><text x="520" y="141" fill="#aeb6c2" font-size="9">全厂管廊（桁架廊桥）</text>
+  <rect x="702" y="126" width="90" height="20" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="712" y="141" fill="#cfd6df" font-size="10">控制室</text>
+  <rect x="802" y="126" width="70" height="20" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="812" y="141" fill="#cfd6df" font-size="10">变配电</text>
+  <rect x="882" y="126" width="80" height="20" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="894" y="141" fill="#cfd6df" font-size="10">循环水场</text>
+  <rect x="972" y="126" width="30" height="20" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="977" y="141" fill="#cfd6df" font-size="9">空分</text>
+  <!-- flare NE -->
+  <path d="M1143,152 L1150,110 L1157,152 Z" fill="#2a3240" stroke="#8a93a2"/>
+  <circle cx="1150" cy="106" r="7" fill="#ff8a3d"/><circle cx="1150" cy="106" r="3" fill="#ffd23f"/>
+  <text x="1128" y="98" fill="#ff9a55" font-size="10">火炬 60m</text>
+
+  <!-- roads -->
+  <rect x="60" y="740" width="1160" height="26" fill="#232830"/><line x1="60" y1="753" x2="1220" y2="753" stroke="#3d4757" stroke-dasharray="14 10"/>
+  <rect x="640" y="88" width="26" height="652" fill="#232830"/><line x1="653" y1="88" x2="653" y2="740" stroke="#3d4757" stroke-dasharray="14 10"/>
+
+  <!-- 01 crude tank farm -->
+  <rect x="90" y="180" width="200" height="300" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="104" y="202" fill="#f0a437" font-size="13" font-weight="700">01 原油储运区</text>
+  <circle cx="190" cy="262" r="58" fill="#20262f" stroke="#6b7686" stroke-width="2"/><line x1="136" y1="250" x2="244" y2="250" stroke="#6b7686"/>
+  <text x="190" y="270" fill="#cfd6df" font-size="11" text-anchor="middle">T-101 外浮顶</text>
+  <text x="190" y="284" fill="#8a93a2" font-size="9" text-anchor="middle">5×10⁴ m³ Ø60m</text>
+  <circle cx="190" cy="398" r="58" fill="#20262f" stroke="#6b7686" stroke-width="2"/><line x1="136" y1="386" x2="244" y2="386" stroke="#6b7686"/>
+  <text x="190" y="406" fill="#cfd6df" font-size="11" text-anchor="middle">T-102 外浮顶</text>
+  <circle cx="262" cy="318" r="11" fill="#2a3240" stroke="#6b7686"/>
+  <text x="262" y="302" fill="#cfd6df" font-size="9" text-anchor="middle">P-101</text>
+
+  <!-- 02 desalting -->
+  <rect x="300" y="190" width="120" height="140" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="310" y="210" fill="#f0a437" font-size="12" font-weight="700">02 预处理区</text>
+  <rect x="312" y="236" width="98" height="30" fill="#2a3240" stroke="#6b7686" rx="15"/><line x1="320" y1="251" x2="402" y2="251" stroke="#6b7686" stroke-dasharray="3 3"/>
+  <text x="361" y="282" fill="#cfd6df" font-size="10" text-anchor="middle">C-101 电脱盐罐</text>
+  <rect x="312" y="294" width="42" height="22" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="333" y="309" fill="#cfd6df" font-size="9" text-anchor="middle">E-101</text>
+  <rect x="364" y="294" width="42" height="22" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="385" y="309" fill="#cfd6df" font-size="9" text-anchor="middle">E-102</text>
+
+  <!-- 03 ADU/VDU -->
+  <rect x="420" y="160" width="240" height="276" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="434" y="182" fill="#f0a437" font-size="13" font-weight="700">03 常减压蒸馏区</text>
+  <rect x="444" y="196" width="52" height="52" fill="#2a3240" stroke="#6b7686"/><path d="M454,240 l6,-11 l6,11 z" fill="#ff8a3d"/>
+  <text x="470" y="264" fill="#cfd6df" font-size="10" text-anchor="middle">F-101 常压炉</text>
+  <circle cx="556" cy="240" r="34" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><circle cx="556" cy="240" r="2.5" fill="#cfd6df"/>
+  <text x="556" y="290" fill="#cfd6df" font-size="11" text-anchor="middle">C-201 常压塔</text>
+  <text x="556" y="304" fill="#8a93a2" font-size="9" text-anchor="middle">Ø6.8×44m · 48层塔盘</text>
+  <rect x="612" y="196" width="44" height="24" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="634" y="212" fill="#cfd6df" font-size="8" text-anchor="middle">E-201 空冷</text>
+  <rect x="612" y="228" width="44" height="24" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="634" y="244" fill="#cfd6df" font-size="8" text-anchor="middle">V-201 回流罐</text>
+  <rect x="606" y="300" width="46" height="46" fill="#2a3240" stroke="#6b7686"/><path d="M616,338 l5,-10 l5,10 z" fill="#ff8a3d"/>
+  <text x="629" y="362" fill="#cfd6df" font-size="10" text-anchor="middle">F-102 减压炉</text>
+  <circle cx="516" cy="368" r="30" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><circle cx="516" cy="368" r="2.5" fill="#cfd6df"/>
+  <text x="516" y="414" fill="#cfd6df" font-size="11" text-anchor="middle">C-202 减压塔</text>
+  <text x="516" y="428" fill="#8a93a2" font-size="9" text-anchor="middle">Ø8.6×30m 填料 · 3-5kPa</text>
+
+  <!-- 04 FCC -->
+  <rect x="700" y="200" width="240" height="270" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="714" y="222" fill="#f0a437" font-size="13" font-weight="700">04 催化裂化 FCC</text>
+  <circle cx="764" cy="286" r="34" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/>
+  <text x="764" y="284" fill="#cfd6df" font-size="10" text-anchor="middle">反应器</text>
+  <text x="764" y="297" fill="#8a93a2" font-size="8" text-anchor="middle">R-301 沉降器</text>
+  <rect x="806" y="274" width="20" height="26" fill="#3a4352"/>
+  <text x="816" y="268" fill="#8a93a2" font-size="8" text-anchor="middle">提升管</text>
+  <circle cx="856" cy="286" r="36" fill="#2a3240" stroke="#ff9a55" stroke-width="2"/><circle cx="856" cy="286" r="8" fill="#ff8a3d" opacity="0.8"/>
+  <text x="856" y="288" fill="#cfd6df" font-size="10" text-anchor="middle">再生器</text>
+  <text x="856" y="301" fill="#8a93a2" font-size="8" text-anchor="middle">R-302</text>
+  <text x="808" y="340" fill="#8a93a2" font-size="9" text-anchor="middle">490-530°C 裂化 · 650-720°C 烧焦</text>
+  <circle cx="772" cy="424" r="26" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="772" y="428" fill="#cfd6df" font-size="9" text-anchor="middle">C-303</text>
+  <circle cx="858" cy="424" r="23" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="858" y="428" fill="#cfd6df" font-size="9" text-anchor="middle">C-304</text>
+  <text x="772" y="462" fill="#8a93a2" font-size="9" text-anchor="middle">分馏塔</text>
+  <text x="858" y="462" fill="#8a93a2" font-size="9" text-anchor="middle">稳定塔</text>
+  <rect x="904" y="222" width="22" height="22" fill="#2a3240" stroke="#6b7686"/><text x="915" y="258" fill="#cfd6df" font-size="9" text-anchor="middle">主风机</text>
+
+  <!-- reserved expansion -->
+  <rect x="360" y="520" width="260" height="120" fill="none" stroke="#2c3442" stroke-dasharray="6 6" rx="10"/>
+  <text x="490" y="584" fill="#3d4757" font-size="11" text-anchor="middle">预留扩建 / 检修场地</text>
+
+  <!-- 05 hydrotreating -->
+  <rect x="90" y="500" width="230" height="180" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="104" y="522" fill="#f0a437" font-size="13" font-weight="700">05 加氢精制区</text>
+  <circle cx="150" cy="572" r="30" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><circle cx="150" cy="572" r="22" fill="none" stroke="#6b7686" stroke-dasharray="4 3"/><text x="150" y="576" fill="#cfd6df" font-size="9" text-anchor="middle">R-401</text>
+  <text x="150" y="618" fill="#8a93a2" font-size="9" text-anchor="middle">三层催化剂床 · 6-8MPa</text>
+  <rect x="212" y="552" width="40" height="40" fill="#2a3240" stroke="#6b7686"/><path d="M222,584 l5,-10 l5,10 z" fill="#ff8a3d"/><text x="232" y="608" fill="#cfd6df" font-size="9" text-anchor="middle">F-401</text>
+  <rect x="264" y="548" width="36" height="24" fill="#2a3240" stroke="#6b7686" rx="12"/><text x="282" y="564" fill="#cfd6df" font-size="9" text-anchor="middle">V-401</text>
+  <rect x="264" y="580" width="36" height="24" fill="#2a3240" stroke="#6b7686" rx="12"/><text x="282" y="596" fill="#cfd6df" font-size="9" text-anchor="middle">V-402</text>
+  <text x="276" y="618" fill="#8a93a2" font-size="8" text-anchor="middle">高分/低分</text>
+  <text x="276" y="630" fill="#8a93a2" font-size="8" text-anchor="middle">K-401 循环氢</text>
+
+  <!-- 06 reforming (east) -->
+  <rect x="960" y="200" width="180" height="260" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="974" y="222" fill="#f0a437" font-size="13" font-weight="700">06 催化重整区</text>
+  <circle cx="1000" cy="270" r="20" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="1000" y="274" fill="#cfd6df" font-size="9" text-anchor="middle">R-501</text>
+  <rect x="1026" y="260" width="18" height="18" fill="#2a3240" stroke="#6b7686"/><path d="M1031,274 l3,-6 l3,6 z" fill="#ff8a3d"/>
+  <circle cx="1062" cy="270" r="20" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="1062" y="274" fill="#cfd6df" font-size="9" text-anchor="middle">R-502</text>
+  <rect x="1088" y="260" width="18" height="18" fill="#2a3240" stroke="#6b7686"/><path d="M1093,274 l3,-6 l3,6 z" fill="#ff8a3d"/>
+  <circle cx="1124" cy="270" r="20" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="1124" y="274" fill="#cfd6df" font-size="9" text-anchor="middle">R-503</text>
+  <text x="1050" y="312" fill="#8a93a2" font-size="9" text-anchor="middle">三反三炉串联 · Pt-Re</text>
+  <text x="1050" y="326" fill="#8a93a2" font-size="8" text-anchor="middle">490-525°C · 产氢 3-4wt%</text>
+  <rect x="984" y="356" width="132" height="24" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="1050" y="372" fill="#cfd6df" font-size="9" text-anchor="middle">V-501 分离 · C-501 脱戊烷</text>
+  <text x="1050" y="410" fill="#d9c37a" font-size="9" text-anchor="middle">重整汽油 RON&gt;100 → 调和</text>
+  <text x="1050" y="428" fill="#8fd0ff" font-size="9" text-anchor="middle">副产 H₂ → 全厂氢网</text>
+
+  <!-- 07 coking -->
+  <rect x="700" y="500" width="220" height="140" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="714" y="522" fill="#f0a437" font-size="13" font-weight="700">07 延迟焦化区</text>
+  <circle cx="770" cy="568" r="26" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="770" y="572" fill="#cfd6df" font-size="10" text-anchor="middle">C-601</text>
+  <circle cx="846" cy="568" r="26" fill="#2a3240" stroke="#8a93a2" stroke-width="2"/><text x="846" y="572" fill="#cfd6df" font-size="10" text-anchor="middle">C-602</text>
+  <text x="795" y="622" fill="#8a93a2" font-size="8" text-anchor="middle">焦炭塔双塔轮换 24h · F-601 500°C</text>
+
+  <!-- 08 sulfur recovery -->
+  <rect x="960" y="500" width="220" height="140" fill="#1a2029" stroke="#3a4352" rx="10"/>
+  <text x="974" y="522" fill="#f0a437" font-size="13" font-weight="700">08 硫回收 Claus</text>
+  <rect x="984" y="544" width="96" height="44" fill="#2a3240" stroke="#6b7686"/><text x="1032" y="570" fill="#cfd6df" font-size="9" text-anchor="middle">燃烧室+反应器</text>
+  <rect x="1096" y="544" width="68" height="44" fill="#2a3240" stroke="#6b7686"/><text x="1130" y="570" fill="#cfd6df" font-size="9" text-anchor="middle">硫磺成型</text>
+  <text x="1050" y="614" fill="#8a93a2" font-size="9" text-anchor="middle">2H₂S+SO₂ → 3S↓+2H₂O</text>
+  <text x="1050" y="628" fill="#8a93a2" font-size="8" text-anchor="middle">回收率 94-97%（+SCOT &gt;99.9%）</text>
+
+  <!-- 09 product strip -->
+  <rect x="60" y="800" width="880" height="86" fill="#171c24" stroke="#2c3442" rx="6"/>
+  <text x="80" y="822" fill="#f0a437" font-size="13" font-weight="700">09 成品调和罐区 + 装车台（南沿主干道 · 出厂侧）</text>
+  <circle cx="130" cy="858" r="26" fill="#20262f" stroke="#ff9a55" stroke-width="2"/><text x="130" y="862" fill="#cfd6df" font-size="9" text-anchor="middle">T-701 汽油</text>
+  <circle cx="220" cy="858" r="26" fill="#20262f" stroke="#ff9a55" stroke-width="2"/><text x="220" y="862" fill="#cfd6df" font-size="9" text-anchor="middle">T-702 汽油</text>
+  <circle cx="310" cy="858" r="26" fill="#20262f" stroke="#c98a3a" stroke-width="2"/><text x="310" y="862" fill="#cfd6df" font-size="9" text-anchor="middle">T-703 柴油</text>
+  <circle cx="400" cy="858" r="26" fill="#20262f" stroke="#c98a3a" stroke-width="2"/><text x="400" y="862" fill="#cfd6df" font-size="9" text-anchor="middle">T-704 柴油</text>
+  <rect x="450" y="840" width="150" height="32" fill="#2a3240" stroke="#6b7686" rx="4"/><text x="525" y="860" fill="#cfd6df" font-size="10" text-anchor="middle">装车台 鹤管×6</text>
+  <text x="620" y="856" fill="#8a93a2" font-size="9">在线调和 · RON 92/95/98</text>
+  <text x="620" y="870" fill="#8a93a2" font-size="9">十六烷值≥51 · 硫&lt;10ppm（国VI）</text>
+  <g fill="none" stroke="#ff8a3d" stroke-width="3" marker-end="url(#ah)"><path d="M612,858 L668,858"/></g>
+  <text x="674" y="862" fill="#ff8a3d" font-size="10">国VI 出厂 →</text>
+
+  <!-- flow arrows -->
+  <g fill="none" stroke-width="3" marker-end="url(#ah)">
+    <path d="M64,262 L128,262" stroke="#8a7550" stroke-dasharray="7 5"/>
+    <path d="M248,262 L296,262" stroke="#8a7550" stroke-dasharray="7 5"/>
+    <path d="M408,244 L440,214" stroke="#8a7550" stroke-dasharray="7 5"/>
+    <path d="M496,224 L520,232" stroke="#8a7550" stroke-dasharray="7 5"/>
+    <path d="M590,214 L610,210" stroke="#d9c37a" stroke-dasharray="7 5"/>
+    <path d="M656,240 L676,240 L676,180 L1000,180 L1000,238" stroke="#d9c37a" stroke-dasharray="7 5"/>
+    <path d="M550,276 L524,336" stroke="#8a7550" stroke-dasharray="7 5"/>
+    <path d="M546,364 L728,290" stroke="#8a6a48" stroke-dasharray="7 5"/>
+    <path d="M516,398 L560,436 L640,436 L640,536 L700,536" stroke="#5a4028" stroke-dasharray="7 5"/>
+    <path d="M522,254 L472,300 L456,308 L456,470 L280,470 L280,494" stroke="#c98a3a" stroke-dasharray="7 5"/>
+    <path d="M160,684 L160,760 L250,760 L250,826" stroke="#c98a3a" stroke-dasharray="7 5"/>
+    <path d="M858,448 L858,478 L660,478 L660,745 L430,745 L430,826" stroke="#ff8a3d" stroke-dasharray="7 5"/>
+    <path d="M805,644 L805,745 L668,745" stroke="#ff8a3d" stroke-dasharray="7 5"/>
+    <path d="M960,320 L950,320 L950,486 L288,486 L288,540" stroke="#8fd0ff" stroke-dasharray="7 5"/>
+    <path d="M300,592 L340,592 L340,688 L940,688 L940,600 L958,600" stroke="#c8d84a" stroke-dasharray="7 5"/>
+    <path d="M960,420 L944,420 L944,735 L240,735 L240,826" stroke="#d9c37a" stroke-dasharray="7 5"/>
+    <path d="M1120,500 L1120,482 L1170,482 L1170,168 L1156,156" stroke="#b0b4b8" stroke-dasharray="7 5"/>
+  </g>
+  <g font-size="10">
+    <text x="66" y="248" fill="#8a7550">原油进厂</text>
+    <text x="790" y="172" fill="#d9c37a">石脑油 → 重整</text>
+    <text x="600" y="322" fill="#8a6a48">VGO → FCC</text>
+    <text x="560" y="428" fill="#5a4028">渣油 → 焦化</text>
+    <text x="330" y="462" fill="#c98a3a">直馏柴油 → 加氢</text>
+    <text x="168" y="724" fill="#c98a3a">精制柴油</text>
+    <text x="736" y="470" fill="#ff8a3d">裂化汽油/柴油 → 调和</text>
+    <text x="712" y="738" fill="#ff8a3d">焦化馏分 → 调和</text>
+    <text x="560" y="478" fill="#8fd0ff">H₂ 氢网（重整产氢 → 加氢/FCC）</text>
+    <text x="480" y="680" fill="#c8d84a">酸性气 H₂S → 硫回收</text>
+    <text x="700" y="728" fill="#d9c37a">重整汽油 → 调和</text>
+    <text x="1124" y="470" fill="#b0b4b8">尾气</text>
+  </g>
+
+  <!-- compass + legend -->
+  <g transform="translate(1186,868)">
+    <circle r="20" fill="#1a2029" stroke="#3a4352"/><path d="M0,-13 L5,8 L0,3 L-5,8 Z" fill="#f0a437"/><text y="17" fill="#8a93a2" font-size="9" text-anchor="middle">N</text>
+  </g>
+  <rect x="948" y="660" width="272" height="140" fill="#141920" stroke="#2c3442" rx="8"/>
+  <text x="962" y="682" fill="#f0a437" font-size="12" font-weight="700">介质图例</text>
+  <g font-size="10" fill="#cfd6df">
+    <rect x="962" y="692" width="18" height="8" fill="#8a7550"/><text x="986" y="700">原油</text>
+    <rect x="962" y="706" width="18" height="8" fill="#d9c37a"/><text x="986" y="714">石脑油/重整汽油</text>
+    <rect x="962" y="720" width="18" height="8" fill="#ff8a3d"/><text x="986" y="728">汽油/裂化馏分</text>
+    <rect x="962" y="734" width="18" height="8" fill="#c98a3a"/><text x="986" y="742">柴油</text>
+    <rect x="1090" y="692" width="18" height="8" fill="#8fd0ff"/><text x="1114" y="700">氢气 H₂</text>
+    <rect x="1090" y="706" width="18" height="8" fill="#c8d84a"/><text x="1114" y="714">酸性气 H₂S</text>
+    <rect x="1090" y="720" width="18" height="8" fill="#5a4028"/><text x="1114" y="728">VGO/渣油</text>
+    <rect x="1090" y="734" width="18" height="8" fill="#ffd23f"/><text x="1114" y="742">硫磺</text>
+  </g>
+  <text x="962" y="762" fill="#8a93a2" font-size="9">虚线箭头 = 物料流向（3D 中为流动动画）</text>
+  <text x="962" y="776" fill="#8a93a2" font-size="9">塔=圆+心点 · 炉=方+火苗 · 罐=圆+浮弦</text>
+  <text x="962" y="790" fill="#5a6478" font-size="8">管线交叉为图面示意，3D 中分层敷设于管廊</text>
+  <text x="40" y="908" fill="#5a6478" font-size="11">DESIGN v1 · components/oil-refinery · 3D 按真实比例建模：罐 Ø60m×20m · 常压塔高 44m · 减压塔高 30m · 两器高 35m · 火炬高 60m</text>
+</svg>
