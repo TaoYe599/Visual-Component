@@ -1,0 +1,154 @@
+{
+  "passed": 29,
+  "total": 29,
+  "report": [
+    {
+      "name": "initial load",
+      "pass": true,
+      "evidence": "5 FPS"
+    },
+    {
+      "name": "21 modeled units",
+      "pass": true,
+      "evidence": "21"
+    },
+    {
+      "name": "9 process stages",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "world label selection",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "canvas equipment picking",
+      "pass": true,
+      "evidence": "REFORM-501"
+    },
+    {
+      "name": "drag orbit",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "wheel zoom",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "directory search and selection",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "process detail",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "trace route",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "part list",
+      "pass": true,
+      "evidence": "6"
+    },
+    {
+      "name": "part explosion",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "x-ray mode",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "process stage filter",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "auto orbit",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "flow visibility toggle",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "load slider telemetry",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "speed slider",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "day theme",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "mass balance panel",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "references modal",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "HTN guided tour",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "HTN next step",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "HTN step content",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "mobile navigation drawer",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "mobile device detail",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "offline file load",
+      "pass": true,
+      "evidence": ""
+    },
+    {
+      "name": "offline external requests",
+      "pass": true,
+      "evidence": "file:///E:/Projects/Visual-Component/components/industrial-refinery-3d/index.html\ndata:image/webp;base64,UklGRrjkCQBXRUJQVlA4WAoAAAAgAAAA/wYA/wMASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5"
+    },
+    {
+      "name": "WebGL fallback artwork",
+      "pass": true,
+      "evidence": ""
+    }
+  ],
+  "runtimeErrors": [],
+  "externalRequests": [],
+  "tourTitle": "原油接收与均质"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "parts": 264,
+  "checks": [
+    "full vehicle starts with original materials and every component present",
+    "entering cockpit retains the entire vehicle and its transforms while fading seats and body",
+    "module transparency slider controls retained geometry",
+    "raycast passes through transparent seats and body without unintended detachment",
+    "single-part study retains the selected assembly and makes all other components transparent",
+    "switching selected assembly updates transparency without changing its installation position",
+    "surrounding-component transparency is adjustable independently",
+    "Escape restores the active cockpit module while keeping seats and shell transparent",
+    "returning to the vehicle restores paint, depth, shadows and unchanged geometry",
+    "switching inspection preserves manually opened doors and raised roof",
+    "white-model theme retains transparent shell and readable interior",
+    "individual detachment and show-all still restore complete opaque vehicle",
+    "mobile inspection and return controls are accessible without overflow"
+  ],
+  "errors": [],
+  "externalRequests": []
+}

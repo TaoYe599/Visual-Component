@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "offline": true,
+  "renderer": true,
+  "parts": 152,
+  "fasteners": 78,
+  "errors": [],
+  "externalRequests": [],
+  "fallback": {
+    "readable": true,
+    "unsupportedControlsDisabled": true,
+    "labelsHidden": true,
+    "errors": []
+  }
+}

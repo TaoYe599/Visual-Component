@@ -1,0 +1,14 @@
+import path from 'node:path';
+import {createRequire} from 'node:module';
+const DEPS = 'E:/Projects/Visual-Component/Skills/teardown/node_modules';
+const {chromium} = createRequire(path.join(DEPS,'x.js'))('playwright');
+const browser = await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe', args:['--use-angle=d3d11','--ignore-gpu-blocklist','--enable-gpu-rasterization']});
+const page = await browser.newPage({viewport:{width:1440,height:900}});
+page.on('console', m => console.log('CONSOLE', m.type(), m.text()));
+page.on('pageerror', e => console.log('PAGEERROR', e.message));
+await page.goto('file:///E:/Projects/Visual-Component/components/jacaranda-days/jacaranda-days.html', {waitUntil:'load'});
+await page.waitForTimeout(12000);
+console.log('APP', await page.evaluate(() => !!(window.__APP)));
+console.log('BOOT', await page.evaluate(() => document.querySelector('.boot')?.innerText));
+await page.screenshot({path:'E:/Projects/Visual-Component/components/jacaranda-days/shots/debug.png'});
+await browser.close();

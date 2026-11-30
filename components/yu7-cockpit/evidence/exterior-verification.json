@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "parts": 264,
+  "fasteners": 90,
+  "checks": [
+    "offline complete car loads with four wheels and unique component identities",
+    "all four tires touch the same ground plane with a three-metre axle spacing",
+    "curved door skins remain on their original hinges while opening",
+    "enter cabin preserves the complete body as transparent context",
+    "original electronic component detachment, isolation and show-all still work",
+    "reset restores closed complete car without transform drift",
+    "transparent-shell control includes the new exterior surfaces",
+    "exterior and interior components both participate in exploded view",
+    "white-model theme retains complete vehicle silhouette",
+    "mobile vehicle and cabin switch works without overflow"
+  ],
+  "errors": [],
+  "externalRequests": []
+}

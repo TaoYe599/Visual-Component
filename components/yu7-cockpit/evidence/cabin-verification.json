@@ -1,0 +1,8071 @@
+{
+  "date": "2026-11-30",
+  "parts": 264,
+  "fasteners": 90,
+  "checks": [
+    "complete cabin visible on first load; unique component IDs",
+    "A pillars lean rearward; sill/hinge/A/B/C/roof members form a connected node graph",
+    "five-seat packaging, seat-to-floor support and head clearance; all 25 speakers mounted on parent assemblies",
+    "four doors rotate about fixed hinge axes; fit includes open doors",
+    "roof glass and headliner lift together, leaving structural rails in place",
+    "reset restores full, closed assembly and exact base positions",
+    "full-cabin exploded view stays in frame",
+    "individual A pillar detach and return",
+    "show-all restores every component after isolation",
+    "mobile controls accessible with full assembly and open cabin fitting"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "geometry": {
+    "data": {
+      "floorY": 0.18,
+      "frontZ": -0.42,
+      "rearZ": 2.88,
+      "seatCenters": [
+        [
+          -0.46,
+          0.53,
+          0.79
+        ],
+        [
+          0.46,
+          0.53,
+          0.79
+        ],
+        [
+          0,
+          0.54,
+          1.94
+        ]
+      ],
+      "nodes": {
+        "sillFL": [
+          -0.88,
+          0.24,
+          -0.35
+        ],
+        "sillBL": [
+          -0.88,
+          0.24,
+          1.22
+        ],
+        "sillCL": [
+          -0.88,
+          0.24,
+          2.58
+        ],
+        "cowlL": [
+          -0.85,
+          1.095,
+          -0.36
+        ],
+        "aTopL": [
+          -0.75,
+          1.58,
+          0.33
+        ],
+        "bTopL": [
+          -0.78,
+          1.6,
+          1.22
+        ],
+        "cTopL": [
+          -0.73,
+          1.52,
+          2.28
+        ],
+        "rearBeltL": [
+          -0.82,
+          0.98,
+          2.84
+        ],
+        "sillFR": [
+          0.88,
+          0.24,
+          -0.35
+        ],
+        "sillBR": [
+          0.88,
+          0.24,
+          1.22
+        ],
+        "sillCR": [
+          0.88,
+          0.24,
+          2.58
+        ],
+        "cowlR": [
+          0.85,
+          1.095,
+          -0.36
+        ],
+        "aTopR": [
+          0.75,
+          1.58,
+          0.33
+        ],
+        "bTopR": [
+          0.78,
+          1.6,
+          1.22
+        ],
+        "cTopR": [
+          0.73,
+          1.52,
+          2.28
+        ],
+        "rearBeltR": [
+          0.82,
+          0.98,
+          2.84
+        ]
+      },
+      "members": [
+        {
+          "id": "sillL",
+          "nodes": [
+            "sillFL",
+            "sillBL",
+            "sillCL"
+          ],
+          "points": [
+            [
+              -0.88,
+              0.24,
+              -0.35
+            ],
+            [
+              -0.88,
+              0.24,
+              1.22
+            ],
+            [
+              -0.88,
+              0.24,
+              2.58
+            ]
+          ],
+          "width": 0.12,
+          "depth": 0.13
+        },
+        {
+          "id": "hingePillarL",
+          "nodes": [
+            "sillFL",
+            "cowlL"
+          ],
+          "points": [
+            [
+              -0.88,
+              0.24,
+              -0.35
+            ],
+            [
+              -0.85,
+              1.095,
+              -0.36
+            ]
+          ],
+          "width": 0.1,
+          "depth": 0.1
+        },
+        {
+          "id": "pillarAL",
+          "nodes": [
+            "cowlL",
+            "aTopL"
+          ],
+          "points": [
+            [
+              -0.85,
+              1.095,
+              -0.36
+            ],
+            [
+              -0.75,
+              1.58,
+              0.33
+            ]
+          ],
+          "width": 0.075,
+          "depth": 0.082
+        },
+        {
+          "id": "pillarBL",
+          "nodes": [
+            "sillBL",
+            "bTopL"
+          ],
+          "points": [
+            [
+              -0.88,
+              0.24,
+              1.22
+            ],
+            [
+              -0.78,
+              1.6,
+              1.22
+            ]
+          ],
+          "width": 0.085,
+          "depth": 0.1
+        },
+        {
+          "id": "pillarCL",
+          "nodes": [
+            "sillCL",
+            "cTopL"
+          ],
+          "points": [
+            [
+              -0.88,
+              0.24,
+              2.58
+            ],
+            [
+              -0.73,
+              1.52,
+              2.28
+            ]
+          ],
+          "width": 0.13,
+          "depth": 0.12
+        },
+        {
+          "id": "roofRailL",
+          "nodes": [
+            "aTopL",
+            "bTopL",
+            "cTopL"
+          ],
+          "points": [
+            [
+              -0.75,
+              1.58,
+              0.33
+            ],
+            [
+              -0.78,
+              1.6,
+              1.22
+            ],
+            [
+              -0.73,
+              1.52,
+              2.28
+            ]
+          ],
+          "width": 0.085,
+          "depth": 0.065
+        },
+        {
+          "id": "sillR",
+          "nodes": [
+            "sillFR",
+            "sillBR",
+            "sillCR"
+          ],
+          "points": [
+            [
+              0.88,
+              0.24,
+              -0.35
+            ],
+            [
+              0.88,
+              0.24,
+              1.22
+            ],
+            [
+              0.88,
+              0.24,
+              2.58
+            ]
+          ],
+          "width": 0.12,
+          "depth": 0.13
+        },
+        {
+          "id": "hingePillarR",
+          "nodes": [
+            "sillFR",
+            "cowlR"
+          ],
+          "points": [
+            [
+              0.88,
+              0.24,
+              -0.35
+            ],
+            [
+              0.85,
+              1.095,
+              -0.36
+            ]
+          ],
+          "width": 0.1,
+          "depth": 0.1
+        },
+        {
+          "id": "pillarAR",
+          "nodes": [
+            "cowlR",
+            "aTopR"
+          ],
+          "points": [
+            [
+              0.85,
+              1.095,
+              -0.36
+            ],
+            [
+              0.75,
+              1.58,
+              0.33
+            ]
+          ],
+          "width": 0.075,
+          "depth": 0.082
+        },
+        {
+          "id": "pillarBR",
+          "nodes": [
+            "sillBR",
+            "bTopR"
+          ],
+          "points": [
+            [
+              0.88,
+              0.24,
+              1.22
+            ],
+            [
+              0.78,
+              1.6,
+              1.22
+            ]
+          ],
+          "width": 0.085,
+          "depth": 0.1
+        },
+        {
+          "id": "pillarCR",
+          "nodes": [
+            "sillCR",
+            "cTopR"
+          ],
+          "points": [
+            [
+              0.88,
+              0.24,
+              2.58
+            ],
+            [
+              0.73,
+              1.52,
+              2.28
+            ]
+          ],
+          "width": 0.13,
+          "depth": 0.12
+        },
+        {
+          "id": "roofRailR",
+          "nodes": [
+            "aTopR",
+            "bTopR",
+            "cTopR"
+          ],
+          "points": [
+            [
+              0.75,
+              1.58,
+              0.33
+            ],
+            [
+              0.78,
+              1.6,
+              1.22
+            ],
+            [
+              0.73,
+              1.52,
+              2.28
+            ]
+          ],
+          "width": 0.085,
+          "depth": 0.065
+        },
+        {
+          "id": "cowl",
+          "nodes": [
+            "cowlL",
+            "cowlR"
+          ],
+          "points": [
+            [
+              -0.85,
+              1.095,
+              -0.36
+            ],
+            [
+              0.85,
+              1.095,
+              -0.36
+            ]
+          ],
+          "width": 0.1,
+          "depth": 0.08
+        },
+        {
+          "id": "headerFront",
+          "nodes": [
+            "aTopL",
+            "aTopR"
+          ],
+          "points": [
+            [
+              -0.75,
+              1.58,
+              0.33
+            ],
+            [
+              0.75,
+              1.58,
+              0.33
+            ]
+          ],
+          "width": 0.1,
+          "depth": 0.065
+        },
+        {
+          "id": "headerMiddle",
+          "nodes": [
+            "bTopL",
+            "bTopR"
+          ],
+          "points": [
+            [
+              -0.78,
+              1.6,
+              1.22
+            ],
+            [
+              0.78,
+              1.6,
+              1.22
+            ]
+          ],
+          "width": 0.075,
+          "depth": 0.055
+        },
+        {
+          "id": "headerRear",
+          "nodes": [
+            "cTopL",
+            "cTopR"
+          ],
+          "points": [
+            [
+              -0.73,
+              1.52,
+              2.28
+            ],
+            [
+              0.73,
+              1.52,
+              2.28
+            ]
+          ],
+          "width": 0.1,
+          "depth": 0.065
+        }
+      ],
+      "speakerMounts": [
+        {
+          "id": "sp0",
+          "parent": "dash",
+          "pos": [
+            -0.74,
+            1.136,
+            -0.23
+          ]
+        },
+        {
+          "id": "sp1",
+          "parent": "dash",
+          "pos": [
+            -0.62,
+            1.166,
+            -0.18
+          ]
+        },
+        {
+          "id": "sp2",
+          "parent": "doorL",
+          "pos": [
+            0.084,
+            0.25,
+            0.27
+          ]
+        },
+        {
+          "id": "sp3",
+          "parent": "doorL",
+          "pos": [
+            0.084,
+            0.56,
+            0.17
+          ]
+        },
+        {
+          "id": "sp4",
+          "parent": "doorRearL",
+          "pos": [
+            0.084,
+            0.25,
+            0.27
+          ]
+        },
+        {
+          "id": "sp5",
+          "parent": "doorRearL",
+          "pos": [
+            0.084,
+            0.56,
+            0.17
+          ]
+        },
+        {
+          "id": "sp6",
+          "parent": "seatLHead",
+          "pos": [
+            -0.095,
+            0.005,
+            -0.054
+          ]
+        },
+        {
+          "id": "sp7",
+          "parent": "seatLHead",
+          "pos": [
+            0.095,
+            0.005,
+            -0.054
+          ]
+        },
+        {
+          "id": "sp8",
+          "parent": "headliner",
+          "pos": [
+            -0.66,
+            1.541,
+            0.72
+          ]
+        },
+        {
+          "id": "sp9",
+          "parent": "headliner",
+          "pos": [
+            -0.66,
+            1.495,
+            1.94
+          ]
+        },
+        {
+          "id": "sp10",
+          "parent": "quarterL",
+          "pos": [
+            -0.664,
+            0.67,
+            2.4
+          ]
+        },
+        {
+          "id": "sp11",
+          "parent": "quarterL",
+          "pos": [
+            -0.664,
+            0.67,
+            2.7
+          ]
+        },
+        {
+          "id": "sp12",
+          "parent": "dash",
+          "pos": [
+            0.74,
+            1.136,
+            -0.23
+          ]
+        },
+        {
+          "id": "sp13",
+          "parent": "dash",
+          "pos": [
+            0.62,
+            1.166,
+            -0.18
+          ]
+        },
+        {
+          "id": "sp14",
+          "parent": "doorR",
+          "pos": [
+            -0.084,
+            0.25,
+            0.27
+          ]
+        },
+        {
+          "id": "sp15",
+          "parent": "doorR",
+          "pos": [
+            -0.084,
+            0.56,
+            0.17
+          ]
+        },
+        {
+          "id": "sp16",
+          "parent": "doorRearR",
+          "pos": [
+            -0.084,
+            0.25,
+            0.27
+          ]
+        },
+        {
+          "id": "sp17",
+          "parent": "doorRearR",
+          "pos": [
+            -0.084,
+            0.56,
+            0.17
+          ]
+        },
+        {
+          "id": "sp18",
+          "parent": "seatRHead",
+          "pos": [
+            -0.095,
+            0.005,
+            -0.054
+          ]
+        },
+        {
+          "id": "sp19",
+          "parent": "seatRHead",
+          "pos": [
+            0.095,
+            0.005,
+            -0.054
+          ]
+        },
+        {
+          "id": "sp20",
+          "parent": "headliner",
+          "pos": [
+            0.66,
+            1.541,
+            0.72
+          ]
+        },
+        {
+          "id": "sp21",
+          "parent": "headliner",
+          "pos": [
+            0.66,
+            1.495,
+            1.94
+          ]
+        },
+        {
+          "id": "sp22",
+          "parent": "quarterR",
+          "pos": [
+            0.664,
+            0.67,
+            2.4
+          ]
+        },
+        {
+          "id": "sp23",
+          "parent": "quarterR",
+          "pos": [
+            0.664,
+            0.67,
+            2.7
+          ]
+        },
+        {
+          "id": "sp24",
+          "parent": "dash",
+          "pos": [
+            0,
+            1.182,
+            -0.17
+          ]
+        }
+      ],
+      "seats": 5,
+      "doors": 4,
+      "description": "两排五座乘员舱；结构尺寸与截面为概念重建，不作原厂或强度数据。"
+    },
+    "body": {
+      "sillL": {
+        "id": "sillL",
+        "nodes": [
+          "sillFL",
+          "sillBL",
+          "sillCL"
+        ],
+        "points": [
+          [
+            -0.88,
+            0.24,
+            -0.35
+          ],
+          [
+            -0.88,
+            0.24,
+            1.22
+          ],
+          [
+            -0.88,
+            0.24,
+            2.58
+          ]
+        ],
+        "width": 0.12,
+        "depth": 0.13
+      },
+      "hingePillarL": {
+        "id": "hingePillarL",
+        "nodes": [
+          "sillFL",
+          "cowlL"
+        ],
+        "points": [
+          [
+            -0.88,
+            0.24,
+            -0.35
+          ],
+          [
+            -0.85,
+            1.095,
+            -0.36
+          ]
+        ],
+        "width": 0.1,
+        "depth": 0.1
+      },
+      "pillarAL": {
+        "id": "pillarAL",
+        "nodes": [
+          "cowlL",
+          "aTopL"
+        ],
+        "points": [
+          [
+            -0.85,
+            1.095,
+            -0.36
+          ],
+          [
+            -0.75,
+            1.58,
+            0.33
+          ]
+        ],
+        "width": 0.075,
+        "depth": 0.082
+      },
+      "pillarBL": {
+        "id": "pillarBL",
+        "nodes": [
+          "sillBL",
+          "bTopL"
+        ],
+        "points": [
+          [
+            -0.88,
+            0.24,
+            1.22
+          ],
+          [
+            -0.78,
+            1.6,
+            1.22
+          ]
+        ],
+        "width": 0.085,
+        "depth": 0.1
+      },
+      "pillarCL": {
+        "id": "pillarCL",
+        "nodes": [
+          "sillCL",
+          "cTopL"
+        ],
+        "points": [
+          [
+            -0.88,
+            0.24,
+            2.58
+          ],
+          [
+            -0.73,
+            1.52,
+            2.28
+          ]
+        ],
+        "width": 0.13,
+        "depth": 0.12
+      },
+      "roofRailL": {
+        "id": "roofRailL",
+        "nodes": [
+          "aTopL",
+          "bTopL",
+          "cTopL"
+        ],
+        "points": [
+          [
+            -0.75,
+            1.58,
+            0.33
+          ],
+          [
+            -0.78,
+            1.6,
+            1.22
+          ],
+          [
+            -0.73,
+            1.52,
+            2.28
+          ]
+        ],
+        "width": 0.085,
+        "depth": 0.065
+      },
+      "sillR": {
+        "id": "sillR",
+        "nodes": [
+          "sillFR",
+          "sillBR",
+          "sillCR"
+        ],
+        "points": [
+          [
+            0.88,
+            0.24,
+            -0.35
+          ],
+          [
+            0.88,
+            0.24,
+            1.22
+          ],
+          [
+            0.88,
+            0.24,
+            2.58
+          ]
+        ],
+        "width": 0.12,
+        "depth": 0.13
+      },
+      "hingePillarR": {
+        "id": "hingePillarR",
+        "nodes": [
+          "sillFR",
+          "cowlR"
+        ],
+        "points": [
+          [
+            0.88,
+            0.24,
+            -0.35
+          ],
+          [
+            0.85,
+            1.095,
+            -0.36
+          ]
+        ],
+        "width": 0.1,
+        "depth": 0.1
+      },
+      "pillarAR": {
+        "id": "pillarAR",
+        "nodes": [
+          "cowlR",
+          "aTopR"
+        ],
+        "points": [
+          [
+            0.85,
+            1.095,
+            -0.36
+          ],
+          [
+            0.75,
+            1.58,
+            0.33
+          ]
+        ],
+        "width": 0.075,
+        "depth": 0.082
+      },
+      "pillarBR": {
+        "id": "pillarBR",
+        "nodes": [
+          "sillBR",
+          "bTopR"
+        ],
+        "points": [
+          [
+            0.88,
+            0.24,
+            1.22
+          ],
+          [
+            0.78,
+            1.6,
+            1.22
+          ]
+        ],
+        "width": 0.085,
+        "depth": 0.1
+      },
+      "pillarCR": {
+        "id": "pillarCR",
+        "nodes": [
+          "sillCR",
+          "cTopR"
+        ],
+        "points": [
+          [
+            0.88,
+            0.24,
+            2.58
+          ],
+          [
+            0.73,
+            1.52,
+            2.28
+          ]
+        ],
+        "width": 0.13,
+        "depth": 0.12
+      },
+      "roofRailR": {
+        "id": "roofRailR",
+        "nodes": [
+          "aTopR",
+          "bTopR",
+          "cTopR"
+        ],
+        "points": [
+          [
+            0.75,
+            1.58,
+            0.33
+          ],
+          [
+            0.78,
+            1.6,
+            1.22
+          ],
+          [
+            0.73,
+            1.52,
+            2.28
+          ]
+        ],
+        "width": 0.085,
+        "depth": 0.065
+      },
+      "cowl": {
+        "id": "cowl",
+        "nodes": [
+          "cowlL",
+          "cowlR"
+        ],
+        "points": [
+          [
+            -0.85,
+            1.095,
+            -0.36
+          ],
+          [
+            0.85,
+            1.095,
+            -0.36
+          ]
+        ],
+        "width": 0.1,
+        "depth": 0.08
+      },
+      "headerFront": {
+        "id": "headerFront",
+        "nodes": [
+          "aTopL",
+          "aTopR"
+        ],
+        "points": [
+          [
+            -0.75,
+            1.58,
+            0.33
+          ],
+          [
+            0.75,
+            1.58,
+            0.33
+          ]
+        ],
+        "width": 0.1,
+        "depth": 0.065
+      },
+      "headerMiddle": {
+        "id": "headerMiddle",
+        "nodes": [
+          "bTopL",
+          "bTopR"
+        ],
+        "points": [
+          [
+            -0.78,
+            1.6,
+            1.22
+          ],
+          [
+            0.78,
+            1.6,
+            1.22
+          ]
+        ],
+        "width": 0.075,
+        "depth": 0.055
+      },
+      "headerRear": {
+        "id": "headerRear",
+        "nodes": [
+          "cTopL",
+          "cTopR"
+        ],
+        "points": [
+          [
+            -0.73,
+            1.52,
+            2.28
+          ],
+          [
+            0.73,
+            1.52,
+            2.28
+          ]
+        ],
+        "width": 0.1,
+        "depth": 0.065
+      }
+    },
+    "byId": {
+      "dash": {
+        "id": "dash",
+        "name": "环抱式仪表台上盖",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F001": {
+        "id": "F001",
+        "name": "环抱式仪表台上盖 · 螺丝 1",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.73,
+          1.025,
+          0.09
+        ],
+        "position": [
+          -0.73,
+          1.025,
+          0.09
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F002": {
+        "id": "F002",
+        "name": "环抱式仪表台上盖 · 螺丝 2",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.73,
+          1.025,
+          0.09
+        ],
+        "position": [
+          0.73,
+          1.025,
+          0.09
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F003": {
+        "id": "F003",
+        "name": "环抱式仪表台上盖 · 螺丝 3",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.25,
+          1.06,
+          0.1
+        ],
+        "position": [
+          -0.25,
+          1.06,
+          0.1
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F004": {
+        "id": "F004",
+        "name": "环抱式仪表台上盖 · 螺丝 4",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.25,
+          1.06,
+          0.1
+        ],
+        "position": [
+          0.25,
+          1.06,
+          0.1
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beam": {
+        "id": "beam",
+        "name": "座舱承载横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.87,
+          -0.13
+        ],
+        "position": [
+          0,
+          0.87,
+          -0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F005": {
+        "id": "F005",
+        "name": "座舱承载横梁 · 螺丝 1",
+        "parent": "beam",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.68,
+          -0.1,
+          0.047
+        ],
+        "position": [
+          -0.68,
+          -0.1,
+          0.047
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F006": {
+        "id": "F006",
+        "name": "座舱承载横梁 · 螺丝 2",
+        "parent": "beam",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.35,
+          -0.1,
+          0.047
+        ],
+        "position": [
+          -0.35,
+          -0.1,
+          0.047
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F007": {
+        "id": "F007",
+        "name": "座舱承载横梁 · 螺丝 3",
+        "parent": "beam",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.3,
+          -0.1,
+          0.047
+        ],
+        "position": [
+          0.3,
+          -0.1,
+          0.047
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F008": {
+        "id": "F008",
+        "name": "座舱承载横梁 · 螺丝 4",
+        "parent": "beam",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.68,
+          -0.1,
+          0.047
+        ],
+        "position": [
+          0.68,
+          -0.1,
+          0.047
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sky": {
+        "id": "sky",
+        "name": "HyperVision 天际显示反射区",
+        "parent": "frame",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.177,
+          -0.233
+        ],
+        "position": [
+          0,
+          1.177,
+          -0.233
+        ],
+        "quaternion": [
+          0.4609486015819829,
+          0,
+          0,
+          0.8874268345613707
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "projector0": {
+        "id": "projector0",
+        "name": "左侧 Mini LED 光学模组",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.36,
+          1.1,
+          -0.24
+        ],
+        "position": [
+          -0.36,
+          1.1,
+          -0.24
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F009": {
+        "id": "F009",
+        "name": "左侧 Mini LED 光学模组 · 螺丝 1",
+        "parent": "projector0",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F010": {
+        "id": "F010",
+        "name": "左侧 Mini LED 光学模组 · 螺丝 2",
+        "parent": "projector0",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F011": {
+        "id": "F011",
+        "name": "左侧 Mini LED 光学模组 · 螺丝 3",
+        "parent": "projector0",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F012": {
+        "id": "F012",
+        "name": "左侧 Mini LED 光学模组 · 螺丝 4",
+        "parent": "projector0",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "projector1": {
+        "id": "projector1",
+        "name": "中央 Mini LED 光学模组",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.1,
+          -0.24
+        ],
+        "position": [
+          0,
+          1.1,
+          -0.24
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F013": {
+        "id": "F013",
+        "name": "中央 Mini LED 光学模组 · 螺丝 1",
+        "parent": "projector1",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F014": {
+        "id": "F014",
+        "name": "中央 Mini LED 光学模组 · 螺丝 2",
+        "parent": "projector1",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F015": {
+        "id": "F015",
+        "name": "中央 Mini LED 光学模组 · 螺丝 3",
+        "parent": "projector1",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F016": {
+        "id": "F016",
+        "name": "中央 Mini LED 光学模组 · 螺丝 4",
+        "parent": "projector1",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "projector2": {
+        "id": "projector2",
+        "name": "右侧 Mini LED 光学模组",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.36,
+          1.1,
+          -0.24
+        ],
+        "position": [
+          0.36,
+          1.1,
+          -0.24
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F017": {
+        "id": "F017",
+        "name": "右侧 Mini LED 光学模组 · 螺丝 1",
+        "parent": "projector2",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F018": {
+        "id": "F018",
+        "name": "右侧 Mini LED 光学模组 · 螺丝 2",
+        "parent": "projector2",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          -0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F019": {
+        "id": "F019",
+        "name": "右侧 Mini LED 光学模组 · 螺丝 3",
+        "parent": "projector2",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          -0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F020": {
+        "id": "F020",
+        "name": "右侧 Mini LED 光学模组 · 螺丝 4",
+        "parent": "projector2",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "position": [
+          0.143,
+          0.027,
+          0.041
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "screen": {
+        "id": "screen",
+        "name": "悬浮式中控屏总成",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.02,
+          1.03,
+          0.28
+        ],
+        "position": [
+          0.02,
+          1.03,
+          0.28
+        ],
+        "quaternion": [
+          -0.059964006479444595,
+          0,
+          0,
+          0.9982005399352042
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "touch": {
+        "id": "touch",
+        "name": "触控盖板与黑色边框",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0.023
+        ],
+        "position": [
+          0,
+          0,
+          0.023
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "lcd": {
+        "id": "lcd",
+        "name": "中控显示模组",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0.019
+        ],
+        "position": [
+          0,
+          0,
+          0.019
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "screenpcb": {
+        "id": "screenpcb",
+        "name": "中控屏驱动板 / FPC",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          -0.013
+        ],
+        "position": [
+          0,
+          0,
+          -0.013
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F021": {
+        "id": "F021",
+        "name": "悬浮式中控屏总成 · 螺丝 1",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.1645,
+          -0.099,
+          -0.018
+        ],
+        "position": [
+          -0.1645,
+          -0.099,
+          -0.018
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F022": {
+        "id": "F022",
+        "name": "悬浮式中控屏总成 · 螺丝 2",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.1645,
+          -0.099,
+          -0.018
+        ],
+        "position": [
+          0.1645,
+          -0.099,
+          -0.018
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F023": {
+        "id": "F023",
+        "name": "悬浮式中控屏总成 · 螺丝 3",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.1645,
+          0.099,
+          -0.018
+        ],
+        "position": [
+          -0.1645,
+          0.099,
+          -0.018
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F024": {
+        "id": "F024",
+        "name": "悬浮式中控屏总成 · 螺丝 4",
+        "parent": "screen",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.1645,
+          0.099,
+          -0.018
+        ],
+        "position": [
+          0.1645,
+          0.099,
+          -0.018
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "wheel": {
+        "id": "wheel",
+        "name": "多功能方向盘",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.48,
+          0.94,
+          0.45
+        ],
+        "position": [
+          -0.48,
+          0.94,
+          0.45
+        ],
+        "quaternion": [
+          -0.10977830083717481,
+          0,
+          0,
+          0.9939560979566968
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "airbag": {
+        "id": "airbag",
+        "name": "方向盘气囊盖",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.015,
+          0.028
+        ],
+        "position": [
+          0,
+          -0.015,
+          0.028
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelL": {
+        "id": "wheelL",
+        "name": "左侧多功能按键",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.1,
+          -0.01,
+          0.024
+        ],
+        "position": [
+          -0.1,
+          -0.01,
+          0.024
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelR": {
+        "id": "wheelR",
+        "name": "右侧多功能按键",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.1,
+          -0.01,
+          0.024
+        ],
+        "position": [
+          0.1,
+          -0.01,
+          0.024
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F025": {
+        "id": "F025",
+        "name": "多功能方向盘 · 螺丝 1",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.0575,
+          -0.038,
+          -0.019
+        ],
+        "position": [
+          -0.0575,
+          -0.038,
+          -0.019
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F026": {
+        "id": "F026",
+        "name": "多功能方向盘 · 螺丝 2",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.0575,
+          -0.038,
+          -0.019
+        ],
+        "position": [
+          0.0575,
+          -0.038,
+          -0.019
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F027": {
+        "id": "F027",
+        "name": "多功能方向盘 · 螺丝 3",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.0575,
+          0.038,
+          -0.019
+        ],
+        "position": [
+          -0.0575,
+          0.038,
+          -0.019
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F028": {
+        "id": "F028",
+        "name": "多功能方向盘 · 螺丝 4",
+        "parent": "wheel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.0575,
+          0.038,
+          -0.019
+        ],
+        "position": [
+          0.0575,
+          0.038,
+          -0.019
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "column": {
+        "id": "column",
+        "name": "转向柱与怀挡机构",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.48,
+          0.85,
+          0.2
+        ],
+        "position": [
+          -0.48,
+          0.85,
+          0.2
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "computer": {
+        "id": "computer",
+        "name": "四合一中央计算模块",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.4,
+          0.75,
+          -0.16
+        ],
+        "position": [
+          0.4,
+          0.75,
+          -0.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "lid": {
+        "id": "lid",
+        "name": "计算模块散热上盖",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.057,
+          0
+        ],
+        "position": [
+          0,
+          0.057,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F029": {
+        "id": "F029",
+        "name": "计算模块散热上盖 · 螺丝 1",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.151,
+          0.009,
+          -0.116
+        ],
+        "position": [
+          -0.151,
+          0.009,
+          -0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F030": {
+        "id": "F030",
+        "name": "计算模块散热上盖 · 螺丝 2",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.009,
+          -0.116
+        ],
+        "position": [
+          0,
+          0.009,
+          -0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F031": {
+        "id": "F031",
+        "name": "计算模块散热上盖 · 螺丝 3",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.151,
+          0.009,
+          -0.116
+        ],
+        "position": [
+          0.151,
+          0.009,
+          -0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F032": {
+        "id": "F032",
+        "name": "计算模块散热上盖 · 螺丝 4",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.151,
+          0.009,
+          0.116
+        ],
+        "position": [
+          -0.151,
+          0.009,
+          0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F033": {
+        "id": "F033",
+        "name": "计算模块散热上盖 · 螺丝 5",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.009,
+          0.116
+        ],
+        "position": [
+          0,
+          0.009,
+          0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F034": {
+        "id": "F034",
+        "name": "计算模块散热上盖 · 螺丝 6",
+        "parent": "lid",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.151,
+          0.009,
+          0.116
+        ],
+        "position": [
+          0.151,
+          0.009,
+          0.116
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "dcd": {
+        "id": "dcd",
+        "name": "DCD 座舱域主板",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.018,
+          0
+        ],
+        "position": [
+          0,
+          0.018,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "soc": {
+        "id": "soc",
+        "name": "座舱 SoC 封装",
+        "parent": "dcd",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.025,
+          0.024,
+          -0.025
+        ],
+        "position": [
+          -0.025,
+          0.024,
+          -0.025
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F035": {
+        "id": "F035",
+        "name": "DCD 座舱域主板 · 螺丝 1",
+        "parent": "dcd",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.135,
+          0.005,
+          -0.1
+        ],
+        "position": [
+          -0.135,
+          0.005,
+          -0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F036": {
+        "id": "F036",
+        "name": "DCD 座舱域主板 · 螺丝 2",
+        "parent": "dcd",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.135,
+          0.005,
+          -0.1
+        ],
+        "position": [
+          0.135,
+          0.005,
+          -0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F037": {
+        "id": "F037",
+        "name": "DCD 座舱域主板 · 螺丝 3",
+        "parent": "dcd",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.135,
+          0.005,
+          0.1
+        ],
+        "position": [
+          -0.135,
+          0.005,
+          0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F038": {
+        "id": "F038",
+        "name": "DCD 座舱域主板 · 螺丝 4",
+        "parent": "dcd",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.135,
+          0.005,
+          0.1
+        ],
+        "position": [
+          0.135,
+          0.005,
+          0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "add": {
+        "id": "add",
+        "name": "ADD 辅助驾驶域板",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.012,
+          0
+        ],
+        "position": [
+          0,
+          -0.012,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F039": {
+        "id": "F039",
+        "name": "ADD 辅助驾驶域板 · 螺丝 1",
+        "parent": "add",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.13,
+          0.005,
+          -0.09
+        ],
+        "position": [
+          -0.13,
+          0.005,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F040": {
+        "id": "F040",
+        "name": "ADD 辅助驾驶域板 · 螺丝 2",
+        "parent": "add",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.13,
+          0.005,
+          -0.09
+        ],
+        "position": [
+          0.13,
+          0.005,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F041": {
+        "id": "F041",
+        "name": "ADD 辅助驾驶域板 · 螺丝 3",
+        "parent": "add",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.13,
+          0.005,
+          0.09
+        ],
+        "position": [
+          -0.13,
+          0.005,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F042": {
+        "id": "F042",
+        "name": "ADD 辅助驾驶域板 · 螺丝 4",
+        "parent": "add",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.13,
+          0.005,
+          0.09
+        ],
+        "position": [
+          0.13,
+          0.005,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "gateway": {
+        "id": "gateway",
+        "name": "VCCD / CAN 网关功能区",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.07,
+          -0.032,
+          0.03
+        ],
+        "position": [
+          -0.07,
+          -0.032,
+          0.03
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "tbox": {
+        "id": "tbox",
+        "name": "T-Box 通信分区",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.088,
+          -0.031,
+          -0.032
+        ],
+        "position": [
+          0.088,
+          -0.031,
+          -0.032
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "coldplate": {
+        "id": "coldplate",
+        "name": "中央计算液冷底板",
+        "parent": "computer",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.067,
+          0
+        ],
+        "position": [
+          0,
+          -0.067,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "harness": {
+        "id": "harness",
+        "name": "座舱主线束与配电连接",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "antenna": {
+        "id": "antenna",
+        "name": "车联网 / GNSS 天线",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.68,
+          1.14,
+          -0.22
+        ],
+        "position": [
+          0.68,
+          1.14,
+          -0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "dms": {
+        "id": "dms",
+        "name": "驾驶员监测摄像头",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.48,
+          1.095,
+          0.15
+        ],
+        "position": [
+          -0.48,
+          1.095,
+          0.15
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "roof": {
+        "id": "roof",
+        "name": "顶置语音 / 阅读灯模组",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.515,
+          0.4
+        ],
+        "position": [
+          0,
+          1.515,
+          0.4
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "hvac": {
+        "id": "hvac",
+        "name": "空调箱与风门壳体",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.67,
+          -0.2
+        ],
+        "position": [
+          0,
+          0.67,
+          -0.2
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "blower": {
+        "id": "blower",
+        "name": "空调离心鼓风机",
+        "parent": "hvac",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.23,
+          -0.015,
+          0.01
+        ],
+        "position": [
+          -0.23,
+          -0.015,
+          0.01
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "evaporator": {
+        "id": "evaporator",
+        "name": "空调换热芯体",
+        "parent": "hvac",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0.08
+        ],
+        "position": [
+          0,
+          0,
+          0.08
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "ventL": {
+        "id": "ventL",
+        "name": "左侧隐藏式出风口",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.56,
+          1.01,
+          0.1
+        ],
+        "position": [
+          -0.56,
+          1.01,
+          0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "ventR": {
+        "id": "ventR",
+        "name": "右侧隐藏式出风口",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.56,
+          1.01,
+          0.1
+        ],
+        "position": [
+          0.56,
+          1.01,
+          0.1
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "console": {
+        "id": "console",
+        "name": "悬浮式中央扶手台",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.44,
+          0.69
+        ],
+        "position": [
+          0,
+          0.44,
+          0.69
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "chargeL": {
+        "id": "chargeL",
+        "name": "左无线充电模组",
+        "parent": "console",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.077,
+          0.17,
+          -0.18
+        ],
+        "position": [
+          -0.077,
+          0.17,
+          -0.18
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F043": {
+        "id": "F043",
+        "name": "左无线充电模组 · 螺丝 1",
+        "parent": "chargeL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.055,
+          0.008,
+          -0.09
+        ],
+        "position": [
+          -0.055,
+          0.008,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F044": {
+        "id": "F044",
+        "name": "左无线充电模组 · 螺丝 2",
+        "parent": "chargeL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.055,
+          0.008,
+          -0.09
+        ],
+        "position": [
+          0.055,
+          0.008,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F045": {
+        "id": "F045",
+        "name": "左无线充电模组 · 螺丝 3",
+        "parent": "chargeL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.055,
+          0.008,
+          0.09
+        ],
+        "position": [
+          -0.055,
+          0.008,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F046": {
+        "id": "F046",
+        "name": "左无线充电模组 · 螺丝 4",
+        "parent": "chargeL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.055,
+          0.008,
+          0.09
+        ],
+        "position": [
+          0.055,
+          0.008,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "chargeR": {
+        "id": "chargeR",
+        "name": "右无线充电模组",
+        "parent": "console",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.077,
+          0.17,
+          -0.18
+        ],
+        "position": [
+          0.077,
+          0.17,
+          -0.18
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F047": {
+        "id": "F047",
+        "name": "右无线充电模组 · 螺丝 1",
+        "parent": "chargeR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.055,
+          0.008,
+          -0.09
+        ],
+        "position": [
+          -0.055,
+          0.008,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F048": {
+        "id": "F048",
+        "name": "右无线充电模组 · 螺丝 2",
+        "parent": "chargeR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.055,
+          0.008,
+          -0.09
+        ],
+        "position": [
+          0.055,
+          0.008,
+          -0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F049": {
+        "id": "F049",
+        "name": "右无线充电模组 · 螺丝 3",
+        "parent": "chargeR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.055,
+          0.008,
+          0.09
+        ],
+        "position": [
+          -0.055,
+          0.008,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F050": {
+        "id": "F050",
+        "name": "右无线充电模组 · 螺丝 4",
+        "parent": "chargeR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.055,
+          0.008,
+          0.09
+        ],
+        "position": [
+          0.055,
+          0.008,
+          0.09
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rear": {
+        "id": "rear",
+        "name": "后排移动控制屏",
+        "parent": "console",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.1,
+          0.352
+        ],
+        "position": [
+          0,
+          0.1,
+          0.352
+        ],
+        "quaternion": [
+          -0.059964006479444595,
+          0,
+          0,
+          0.9982005399352042
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F051": {
+        "id": "F051",
+        "name": "后排移动控制屏 · 螺丝 1",
+        "parent": "rear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.07,
+          -0.0355,
+          -0.009
+        ],
+        "position": [
+          -0.07,
+          -0.0355,
+          -0.009
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F052": {
+        "id": "F052",
+        "name": "后排移动控制屏 · 螺丝 2",
+        "parent": "rear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.07,
+          -0.0355,
+          -0.009
+        ],
+        "position": [
+          0.07,
+          -0.0355,
+          -0.009
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F053": {
+        "id": "F053",
+        "name": "后排移动控制屏 · 螺丝 3",
+        "parent": "rear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.07,
+          0.0355,
+          -0.009
+        ],
+        "position": [
+          -0.07,
+          0.0355,
+          -0.009
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F054": {
+        "id": "F054",
+        "name": "后排移动控制屏 · 螺丝 4",
+        "parent": "rear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.07,
+          0.0355,
+          -0.009
+        ],
+        "position": [
+          0.07,
+          0.0355,
+          -0.009
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "usb": {
+        "id": "usb",
+        "name": "USB-C 与低压接口板",
+        "parent": "console",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.02,
+          0.34
+        ],
+        "position": [
+          0,
+          -0.02,
+          0.34
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "amp": {
+        "id": "amp",
+        "name": "多通道音频功放",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.48,
+          0.5,
+          -0.12
+        ],
+        "position": [
+          -0.48,
+          0.5,
+          -0.12
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F055": {
+        "id": "F055",
+        "name": "多通道音频功放 · 螺丝 1",
+        "parent": "amp",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.085,
+          0.02,
+          -0.057
+        ],
+        "position": [
+          -0.085,
+          0.02,
+          -0.057
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F056": {
+        "id": "F056",
+        "name": "多通道音频功放 · 螺丝 2",
+        "parent": "amp",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.085,
+          0.02,
+          -0.057
+        ],
+        "position": [
+          0.085,
+          0.02,
+          -0.057
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F057": {
+        "id": "F057",
+        "name": "多通道音频功放 · 螺丝 3",
+        "parent": "amp",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.085,
+          0.02,
+          0.057
+        ],
+        "position": [
+          -0.085,
+          0.02,
+          0.057
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F058": {
+        "id": "F058",
+        "name": "多通道音频功放 · 螺丝 4",
+        "parent": "amp",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.085,
+          0.02,
+          0.057
+        ],
+        "position": [
+          0.085,
+          0.02,
+          0.057
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pedals": {
+        "id": "pedals",
+        "name": "踏板与驾驶侧支架",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.49,
+          0.32,
+          -0.03
+        ],
+        "position": [
+          -0.49,
+          0.32,
+          -0.03
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "glovebox": {
+        "id": "glovebox",
+        "name": "副驾手套箱与下饰板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.48,
+          0.8,
+          0.01
+        ],
+        "position": [
+          0.48,
+          0.8,
+          0.01
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F059": {
+        "id": "F059",
+        "name": "副驾手套箱与下饰板 · 螺丝 1",
+        "parent": "glovebox",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.28,
+          -0.09,
+          0.127
+        ],
+        "position": [
+          -0.28,
+          -0.09,
+          0.127
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F060": {
+        "id": "F060",
+        "name": "副驾手套箱与下饰板 · 螺丝 2",
+        "parent": "glovebox",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.28,
+          -0.09,
+          0.127
+        ],
+        "position": [
+          0.28,
+          -0.09,
+          0.127
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F061": {
+        "id": "F061",
+        "name": "副驾手套箱与下饰板 · 螺丝 3",
+        "parent": "glovebox",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.28,
+          0.09,
+          0.127
+        ],
+        "position": [
+          -0.28,
+          0.09,
+          0.127
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F062": {
+        "id": "F062",
+        "name": "副驾手套箱与下饰板 · 螺丝 4",
+        "parent": "glovebox",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.28,
+          0.09,
+          0.127
+        ],
+        "position": [
+          0.28,
+          0.09,
+          0.127
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "kneepanel": {
+        "id": "kneepanel",
+        "name": "主驾膝部饰板与检修盖",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.48,
+          0.75,
+          0.015
+        ],
+        "position": [
+          -0.48,
+          0.75,
+          0.015
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F063": {
+        "id": "F063",
+        "name": "主驾膝部饰板与检修盖 · 螺丝 1",
+        "parent": "kneepanel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.24,
+          -0.07,
+          0.117
+        ],
+        "position": [
+          -0.24,
+          -0.07,
+          0.117
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F064": {
+        "id": "F064",
+        "name": "主驾膝部饰板与检修盖 · 螺丝 2",
+        "parent": "kneepanel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.24,
+          -0.07,
+          0.117
+        ],
+        "position": [
+          0.24,
+          -0.07,
+          0.117
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F065": {
+        "id": "F065",
+        "name": "主驾膝部饰板与检修盖 · 螺丝 3",
+        "parent": "kneepanel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.24,
+          0.07,
+          0.117
+        ],
+        "position": [
+          -0.24,
+          0.07,
+          0.117
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F066": {
+        "id": "F066",
+        "name": "主驾膝部饰板与检修盖 · 螺丝 4",
+        "parent": "kneepanel",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.24,
+          0.07,
+          0.117
+        ],
+        "position": [
+          0.24,
+          0.07,
+          0.117
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "floor": {
+        "id": "floor",
+        "name": "完整乘员舱地板与地毯",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sillL": {
+        "id": "sillL",
+        "name": "左侧门槛纵梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "hingePillarL": {
+        "id": "hingePillarL",
+        "name": "左前围侧柱 / 铰链座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarAL": {
+        "id": "pillarAL",
+        "name": "左侧 A 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarBL": {
+        "id": "pillarBL",
+        "name": "左侧 B 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarCL": {
+        "id": "pillarCL",
+        "name": "左侧 C 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "roofRailL": {
+        "id": "roofRailL",
+        "name": "左侧车顶纵梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sillTrimL": {
+        "id": "sillTrimL",
+        "name": "左侧迎宾踏板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.84,
+          0.314,
+          1.08
+        ],
+        "position": [
+          -0.84,
+          0.314,
+          1.08
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sillR": {
+        "id": "sillR",
+        "name": "右侧门槛纵梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "hingePillarR": {
+        "id": "hingePillarR",
+        "name": "右前围侧柱 / 铰链座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarAR": {
+        "id": "pillarAR",
+        "name": "右侧 A 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarBR": {
+        "id": "pillarBR",
+        "name": "右侧 B 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarCR": {
+        "id": "pillarCR",
+        "name": "右侧 C 柱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "roofRailR": {
+        "id": "roofRailR",
+        "name": "右侧车顶纵梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sillTrimR": {
+        "id": "sillTrimR",
+        "name": "右侧迎宾踏板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.84,
+          0.314,
+          1.08
+        ],
+        "position": [
+          0.84,
+          0.314,
+          1.08
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "cowl": {
+        "id": "cowl",
+        "name": "前风挡下横梁 / 前围上沿",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "headerFront": {
+        "id": "headerFront",
+        "name": "前顶横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "headerMiddle": {
+        "id": "headerMiddle",
+        "name": "B 柱车顶横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "headerRear": {
+        "id": "headerRear",
+        "name": "后顶横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "crossFront": {
+        "id": "crossFront",
+        "name": "前排座椅地板横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.16,
+          0.48
+        ],
+        "position": [
+          0,
+          0.16,
+          0.48
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "crossRear": {
+        "id": "crossRear",
+        "name": "后排座椅地板横梁",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.16,
+          1.96
+        ],
+        "position": [
+          0,
+          0.16,
+          1.96
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "bulkhead": {
+        "id": "bulkhead",
+        "name": "前围隔板与脚坑隔音层",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "frame": {
+        "id": "frame",
+        "name": "前风挡玻璃与黑色陶瓷边带",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "headliner": {
+        "id": "headliner",
+        "name": "车顶内衬与侧沿饰板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "glassRoofF": {
+        "id": "glassRoofF",
+        "name": "前排全景天幕玻璃",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "glassRoofR": {
+        "id": "glassRoofR",
+        "name": "后排全景天幕玻璃",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "mirror": {
+        "id": "mirror",
+        "name": "车内后视镜与风挡支座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.405,
+          0.265
+        ],
+        "position": [
+          0,
+          1.405,
+          0.265
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "visorL": {
+        "id": "visorL",
+        "name": "主驾遮阳板",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.41,
+          1.514,
+          0.42
+        ],
+        "position": [
+          -0.41,
+          1.514,
+          0.42
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "grabL78": {
+        "id": "grabL78",
+        "name": "左前顶棚拉手",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.675,
+          1.515,
+          0.78
+        ],
+        "position": [
+          -0.675,
+          1.515,
+          0.78
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "grabL186": {
+        "id": "grabL186",
+        "name": "左后顶棚拉手",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.675,
+          1.515,
+          1.86
+        ],
+        "position": [
+          -0.675,
+          1.515,
+          1.86
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "visorR": {
+        "id": "visorR",
+        "name": "副驾遮阳板",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.41,
+          1.514,
+          0.42
+        ],
+        "position": [
+          0.41,
+          1.514,
+          0.42
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "grabR78": {
+        "id": "grabR78",
+        "name": "右前顶棚拉手",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.675,
+          1.515,
+          0.78
+        ],
+        "position": [
+          0.675,
+          1.515,
+          0.78
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "grabR186": {
+        "id": "grabR186",
+        "name": "右后顶棚拉手",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.675,
+          1.515,
+          1.86
+        ],
+        "position": [
+          0.675,
+          1.515,
+          1.86
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorL": {
+        "id": "doorL",
+        "name": "左前门壳与铰链总成",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.885,
+          0.25,
+          -0.3
+        ],
+        "position": [
+          -0.885,
+          0.25,
+          -0.3
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": "door",
+        "hinge": [
+          -0.885,
+          0.25,
+          -0.3
+        ]
+      },
+      "doorLTrim": {
+        "id": "doorLTrim",
+        "name": "左前门内饰与储物格",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorLGlass": {
+        "id": "doorLGlass",
+        "name": "左前无框侧窗玻璃",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorLLift": {
+        "id": "doorLLift",
+        "name": "左前玻璃升降器与电机",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorLLatch": {
+        "id": "doorLLatch",
+        "name": "左前门锁与锁扣",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.56,
+          1.42
+        ],
+        "position": [
+          0,
+          0.56,
+          1.42
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F067": {
+        "id": "F067",
+        "name": "左前门内饰与储物格 · 螺丝 1",
+        "parent": "doorLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.19,
+          0.13
+        ],
+        "position": [
+          0.069,
+          0.19,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F068": {
+        "id": "F068",
+        "name": "左前门内饰与储物格 · 螺丝 2",
+        "parent": "doorLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.19,
+          1.3
+        ],
+        "position": [
+          0.069,
+          0.19,
+          1.3
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F069": {
+        "id": "F069",
+        "name": "左前门内饰与储物格 · 螺丝 3",
+        "parent": "doorLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.62,
+          1.3199999999999998
+        ],
+        "position": [
+          0.069,
+          0.62,
+          1.3199999999999998
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearL": {
+        "id": "doorRearL",
+        "name": "左后门壳与铰链总成",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.885,
+          0.25,
+          1.28
+        ],
+        "position": [
+          -0.885,
+          0.25,
+          1.28
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": "door",
+        "hinge": [
+          -0.885,
+          0.25,
+          1.28
+        ]
+      },
+      "doorRearLTrim": {
+        "id": "doorRearLTrim",
+        "name": "左后门内饰与储物格",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearLGlass": {
+        "id": "doorRearLGlass",
+        "name": "左后无框侧窗玻璃",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearLLift": {
+        "id": "doorRearLLift",
+        "name": "左后玻璃升降器与电机",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearLLatch": {
+        "id": "doorRearLLatch",
+        "name": "左后门锁与锁扣",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.56,
+          1.16
+        ],
+        "position": [
+          0,
+          0.56,
+          1.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F070": {
+        "id": "F070",
+        "name": "左后门内饰与储物格 · 螺丝 1",
+        "parent": "doorRearLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.19,
+          0.13
+        ],
+        "position": [
+          0.069,
+          0.19,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F071": {
+        "id": "F071",
+        "name": "左后门内饰与储物格 · 螺丝 2",
+        "parent": "doorRearLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.19,
+          1.04
+        ],
+        "position": [
+          0.069,
+          0.19,
+          1.04
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F072": {
+        "id": "F072",
+        "name": "左后门内饰与储物格 · 螺丝 3",
+        "parent": "doorRearLTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.069,
+          0.62,
+          1.06
+        ],
+        "position": [
+          0.069,
+          0.62,
+          1.06
+        ],
+        "quaternion": [
+          0,
+          0,
+          -0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorR": {
+        "id": "doorR",
+        "name": "右前门壳与铰链总成",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.885,
+          0.25,
+          -0.3
+        ],
+        "position": [
+          0.885,
+          0.25,
+          -0.3
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": "door",
+        "hinge": [
+          0.885,
+          0.25,
+          -0.3
+        ]
+      },
+      "doorRTrim": {
+        "id": "doorRTrim",
+        "name": "右前门内饰与储物格",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRGlass": {
+        "id": "doorRGlass",
+        "name": "右前无框侧窗玻璃",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRLift": {
+        "id": "doorRLift",
+        "name": "右前玻璃升降器与电机",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRLatch": {
+        "id": "doorRLatch",
+        "name": "右前门锁与锁扣",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.56,
+          1.42
+        ],
+        "position": [
+          0,
+          0.56,
+          1.42
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F073": {
+        "id": "F073",
+        "name": "右前门内饰与储物格 · 螺丝 1",
+        "parent": "doorRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.19,
+          0.13
+        ],
+        "position": [
+          -0.069,
+          0.19,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F074": {
+        "id": "F074",
+        "name": "右前门内饰与储物格 · 螺丝 2",
+        "parent": "doorRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.19,
+          1.3
+        ],
+        "position": [
+          -0.069,
+          0.19,
+          1.3
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F075": {
+        "id": "F075",
+        "name": "右前门内饰与储物格 · 螺丝 3",
+        "parent": "doorRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.62,
+          1.3199999999999998
+        ],
+        "position": [
+          -0.069,
+          0.62,
+          1.3199999999999998
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearR": {
+        "id": "doorRearR",
+        "name": "右后门壳与铰链总成",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.885,
+          0.25,
+          1.28
+        ],
+        "position": [
+          0.885,
+          0.25,
+          1.28
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": "door",
+        "hinge": [
+          0.885,
+          0.25,
+          1.28
+        ]
+      },
+      "doorRearRTrim": {
+        "id": "doorRearRTrim",
+        "name": "右后门内饰与储物格",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearRGlass": {
+        "id": "doorRearRGlass",
+        "name": "右后无框侧窗玻璃",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearRLift": {
+        "id": "doorRearRLift",
+        "name": "右后玻璃升降器与电机",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearRLatch": {
+        "id": "doorRearRLatch",
+        "name": "右后门锁与锁扣",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.56,
+          1.16
+        ],
+        "position": [
+          0,
+          0.56,
+          1.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F076": {
+        "id": "F076",
+        "name": "右后门内饰与储物格 · 螺丝 1",
+        "parent": "doorRearRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.19,
+          0.13
+        ],
+        "position": [
+          -0.069,
+          0.19,
+          0.13
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F077": {
+        "id": "F077",
+        "name": "右后门内饰与储物格 · 螺丝 2",
+        "parent": "doorRearRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.19,
+          1.04
+        ],
+        "position": [
+          -0.069,
+          0.19,
+          1.04
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F078": {
+        "id": "F078",
+        "name": "右后门内饰与储物格 · 螺丝 3",
+        "parent": "doorRearRTrim",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.069,
+          0.62,
+          1.06
+        ],
+        "position": [
+          -0.069,
+          0.62,
+          1.06
+        ],
+        "quaternion": [
+          0,
+          0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatL": {
+        "id": "seatL",
+        "name": "主驾舒适座椅 / 坐垫底座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.46,
+          0.53,
+          0.79
+        ],
+        "position": [
+          -0.46,
+          0.53,
+          0.79
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatLBack": {
+        "id": "seatLBack",
+        "name": "主驾座椅靠背",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.37,
+          0.195
+        ],
+        "position": [
+          0,
+          0.37,
+          0.195
+        ],
+        "quaternion": [
+          0.059964006479444595,
+          0,
+          0,
+          0.9982005399352042
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatLHead": {
+        "id": "seatLHead",
+        "name": "主驾头枕与支撑杆",
+        "parent": "seatLBack",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.43,
+          0
+        ],
+        "position": [
+          0,
+          0.43,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatLfan": {
+        "id": "seatLfan",
+        "name": "主驾座椅通风模块",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.067,
+          0
+        ],
+        "position": [
+          0,
+          -0.067,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F079": {
+        "id": "F079",
+        "name": "主驾舒适座椅 / 坐垫底座 · 螺丝 1",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.14,
+          -0.241,
+          -0.22
+        ],
+        "position": [
+          -0.14,
+          -0.241,
+          -0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F080": {
+        "id": "F080",
+        "name": "主驾舒适座椅 / 坐垫底座 · 螺丝 2",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.14,
+          -0.241,
+          -0.22
+        ],
+        "position": [
+          0.14,
+          -0.241,
+          -0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F081": {
+        "id": "F081",
+        "name": "主驾舒适座椅 / 坐垫底座 · 螺丝 3",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.14,
+          -0.241,
+          0.22
+        ],
+        "position": [
+          -0.14,
+          -0.241,
+          0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F082": {
+        "id": "F082",
+        "name": "主驾舒适座椅 / 坐垫底座 · 螺丝 4",
+        "parent": "seatL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.14,
+          -0.241,
+          0.22
+        ],
+        "position": [
+          0.14,
+          -0.241,
+          0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beltFrontL": {
+        "id": "beltFrontL",
+        "name": "主驾三点式安全带",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatR": {
+        "id": "seatR",
+        "name": "副驾舒适座椅 / 坐垫底座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.46,
+          0.53,
+          0.79
+        ],
+        "position": [
+          0.46,
+          0.53,
+          0.79
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatRBack": {
+        "id": "seatRBack",
+        "name": "副驾座椅靠背",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.37,
+          0.195
+        ],
+        "position": [
+          0,
+          0.37,
+          0.195
+        ],
+        "quaternion": [
+          0.059964006479444595,
+          0,
+          0,
+          0.9982005399352042
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatRHead": {
+        "id": "seatRHead",
+        "name": "副驾头枕与支撑杆",
+        "parent": "seatRBack",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.43,
+          0
+        ],
+        "position": [
+          0,
+          0.43,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatRfan": {
+        "id": "seatRfan",
+        "name": "副驾座椅通风模块",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          -0.067,
+          0
+        ],
+        "position": [
+          0,
+          -0.067,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F083": {
+        "id": "F083",
+        "name": "副驾舒适座椅 / 坐垫底座 · 螺丝 1",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.14,
+          -0.241,
+          -0.22
+        ],
+        "position": [
+          -0.14,
+          -0.241,
+          -0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F084": {
+        "id": "F084",
+        "name": "副驾舒适座椅 / 坐垫底座 · 螺丝 2",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.14,
+          -0.241,
+          -0.22
+        ],
+        "position": [
+          0.14,
+          -0.241,
+          -0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F085": {
+        "id": "F085",
+        "name": "副驾舒适座椅 / 坐垫底座 · 螺丝 3",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.14,
+          -0.241,
+          0.22
+        ],
+        "position": [
+          -0.14,
+          -0.241,
+          0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F086": {
+        "id": "F086",
+        "name": "副驾舒适座椅 / 坐垫底座 · 螺丝 4",
+        "parent": "seatR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.14,
+          -0.241,
+          0.22
+        ],
+        "position": [
+          0.14,
+          -0.241,
+          0.22
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beltFrontR": {
+        "id": "beltFrontR",
+        "name": "副驾三点式安全带",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "seatRear": {
+        "id": "seatRear",
+        "name": "后排三人座椅坐垫与底座",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.54,
+          1.94
+        ],
+        "position": [
+          0,
+          0.54,
+          1.94
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearBackL": {
+        "id": "rearBackL",
+        "name": "后排左侧 / 中央分段靠背",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.245,
+          0.34,
+          0.205
+        ],
+        "position": [
+          -0.245,
+          0.34,
+          0.205
+        ],
+        "quaternion": [
+          0.0799146939691727,
+          0,
+          0,
+          0.9968017063026194
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearBackR": {
+        "id": "rearBackR",
+        "name": "后排右侧分段靠背",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.485,
+          0.34,
+          0.205
+        ],
+        "position": [
+          0.485,
+          0.34,
+          0.205
+        ],
+        "quaternion": [
+          0.0799146939691727,
+          0,
+          0,
+          0.9968017063026194
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearHead0": {
+        "id": "rearHead0",
+        "name": "后排左头枕",
+        "parent": "rearBackL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.235,
+          0.4,
+          0
+        ],
+        "position": [
+          -0.235,
+          0.4,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearHead1": {
+        "id": "rearHead1",
+        "name": "后排中头枕",
+        "parent": "rearBackL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.245,
+          0.4,
+          0
+        ],
+        "position": [
+          0.245,
+          0.4,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearHead2": {
+        "id": "rearHead2",
+        "name": "后排右头枕",
+        "parent": "rearBackR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.4,
+          0
+        ],
+        "position": [
+          0,
+          0.4,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearArmrest": {
+        "id": "rearArmrest",
+        "name": "后排中央扶手与杯架",
+        "parent": "rearBackL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.245,
+          -0.025,
+          -0.077
+        ],
+        "position": [
+          0.245,
+          -0.025,
+          -0.077
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F087": {
+        "id": "F087",
+        "name": "后排三人座椅坐垫与底座 · 螺丝 1",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.6,
+          -0.08,
+          -0.16
+        ],
+        "position": [
+          -0.6,
+          -0.08,
+          -0.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F088": {
+        "id": "F088",
+        "name": "后排三人座椅坐垫与底座 · 螺丝 2",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.6,
+          -0.08,
+          -0.16
+        ],
+        "position": [
+          0.6,
+          -0.08,
+          -0.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F089": {
+        "id": "F089",
+        "name": "后排三人座椅坐垫与底座 · 螺丝 3",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.6,
+          -0.08,
+          0.16
+        ],
+        "position": [
+          -0.6,
+          -0.08,
+          0.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "F090": {
+        "id": "F090",
+        "name": "后排三人座椅坐垫与底座 · 螺丝 4",
+        "parent": "seatRear",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.6,
+          -0.08,
+          0.16
+        ],
+        "position": [
+          0.6,
+          -0.08,
+          0.16
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "quarterL": {
+        "id": "quarterL",
+        "name": "左后舱轮罩与侧围内饰",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beltRearL": {
+        "id": "beltRearL",
+        "name": "左后排安全带",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "quarterR": {
+        "id": "quarterR",
+        "name": "右后舱轮罩与侧围内饰",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beltRearR": {
+        "id": "beltRearR",
+        "name": "右后排安全带",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "beltRearCenter": {
+        "id": "beltRearCenter",
+        "name": "后排中央安全带",
+        "parent": "rearBackL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "cargoFloor": {
+        "id": "cargoFloor",
+        "name": "后舱行李厢盖板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.32,
+          2.61
+        ],
+        "position": [
+          0,
+          0.32,
+          2.61
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearClosure": {
+        "id": "rearClosure",
+        "name": "尾门内饰与后舱闭合板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearGlass": {
+        "id": "rearGlass",
+        "name": "后风挡玻璃",
+        "parent": "rearClosure",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "consoleBase": {
+        "id": "consoleBase",
+        "name": "中央扶手台支座与后排风道",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "rearVent": {
+        "id": "rearVent",
+        "name": "后排双出风口",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.48,
+          0.98
+        ],
+        "position": [
+          0,
+          0.48,
+          0.98
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp0": {
+        "id": "sp0",
+        "name": "左前台高音",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.74,
+          1.136,
+          -0.23
+        ],
+        "position": [
+          -0.74,
+          1.136,
+          -0.23
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp1": {
+        "id": "sp1",
+        "name": "左前台中音",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.62,
+          1.166,
+          -0.18
+        ],
+        "position": [
+          -0.62,
+          1.166,
+          -0.18
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp2": {
+        "id": "sp2",
+        "name": "左前门低音",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.084,
+          0.25,
+          0.27
+        ],
+        "position": [
+          0.084,
+          0.25,
+          0.27
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp3": {
+        "id": "sp3",
+        "name": "左前门中高音",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.084,
+          0.56,
+          0.17
+        ],
+        "position": [
+          0.084,
+          0.56,
+          0.17
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp4": {
+        "id": "sp4",
+        "name": "左后门低音",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.084,
+          0.25,
+          0.27
+        ],
+        "position": [
+          0.084,
+          0.25,
+          0.27
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp5": {
+        "id": "sp5",
+        "name": "左后门中高音",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.084,
+          0.56,
+          0.17
+        ],
+        "position": [
+          0.084,
+          0.56,
+          0.17
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp6": {
+        "id": "sp6",
+        "name": "主驾头枕声道",
+        "parent": "seatLHead",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.095,
+          0.005,
+          -0.054
+        ],
+        "position": [
+          -0.095,
+          0.005,
+          -0.054
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp7": {
+        "id": "sp7",
+        "name": "主驾头枕声道",
+        "parent": "seatLHead",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.095,
+          0.005,
+          -0.054
+        ],
+        "position": [
+          0.095,
+          0.005,
+          -0.054
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp8": {
+        "id": "sp8",
+        "name": "左前天空声道",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.66,
+          1.541,
+          0.72
+        ],
+        "position": [
+          -0.66,
+          1.541,
+          0.72
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp9": {
+        "id": "sp9",
+        "name": "左后天空声道",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.66,
+          1.495,
+          1.94
+        ],
+        "position": [
+          -0.66,
+          1.495,
+          1.94
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp10": {
+        "id": "sp10",
+        "name": "左后舱环绕",
+        "parent": "quarterL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.664,
+          0.67,
+          2.4
+        ],
+        "position": [
+          -0.664,
+          0.67,
+          2.4
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp11": {
+        "id": "sp11",
+        "name": "左后舱环绕",
+        "parent": "quarterL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.664,
+          0.67,
+          2.7
+        ],
+        "position": [
+          -0.664,
+          0.67,
+          2.7
+        ],
+        "quaternion": [
+          0,
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp12": {
+        "id": "sp12",
+        "name": "右前台高音",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.74,
+          1.136,
+          -0.23
+        ],
+        "position": [
+          0.74,
+          1.136,
+          -0.23
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp13": {
+        "id": "sp13",
+        "name": "右前台中音",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.62,
+          1.166,
+          -0.18
+        ],
+        "position": [
+          0.62,
+          1.166,
+          -0.18
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp14": {
+        "id": "sp14",
+        "name": "右前门低音",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.084,
+          0.25,
+          0.27
+        ],
+        "position": [
+          -0.084,
+          0.25,
+          0.27
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp15": {
+        "id": "sp15",
+        "name": "右前门中高音",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.084,
+          0.56,
+          0.17
+        ],
+        "position": [
+          -0.084,
+          0.56,
+          0.17
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp16": {
+        "id": "sp16",
+        "name": "右后门低音",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.084,
+          0.25,
+          0.27
+        ],
+        "position": [
+          -0.084,
+          0.25,
+          0.27
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp17": {
+        "id": "sp17",
+        "name": "右后门中高音",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.084,
+          0.56,
+          0.17
+        ],
+        "position": [
+          -0.084,
+          0.56,
+          0.17
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp18": {
+        "id": "sp18",
+        "name": "副驾头枕声道",
+        "parent": "seatRHead",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.095,
+          0.005,
+          -0.054
+        ],
+        "position": [
+          -0.095,
+          0.005,
+          -0.054
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp19": {
+        "id": "sp19",
+        "name": "副驾头枕声道",
+        "parent": "seatRHead",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.095,
+          0.005,
+          -0.054
+        ],
+        "position": [
+          0.095,
+          0.005,
+          -0.054
+        ],
+        "quaternion": [
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp20": {
+        "id": "sp20",
+        "name": "右前天空声道",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.66,
+          1.541,
+          0.72
+        ],
+        "position": [
+          0.66,
+          1.541,
+          0.72
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp21": {
+        "id": "sp21",
+        "name": "右后天空声道",
+        "parent": "headliner",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.66,
+          1.495,
+          1.94
+        ],
+        "position": [
+          0.66,
+          1.495,
+          1.94
+        ],
+        "quaternion": [
+          0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp22": {
+        "id": "sp22",
+        "name": "右后舱环绕",
+        "parent": "quarterR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.664,
+          0.67,
+          2.4
+        ],
+        "position": [
+          0.664,
+          0.67,
+          2.4
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp23": {
+        "id": "sp23",
+        "name": "右后舱环绕",
+        "parent": "quarterR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.664,
+          0.67,
+          2.7
+        ],
+        "position": [
+          0.664,
+          0.67,
+          2.7
+        ],
+        "quaternion": [
+          0,
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "sp24": {
+        "id": "sp24",
+        "name": "仪表台中置声道",
+        "parent": "dash",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.182,
+          -0.17
+        ],
+        "position": [
+          0,
+          1.182,
+          -0.17
+        ],
+        "quaternion": [
+          -0.7071067811865475,
+          0,
+          0,
+          0.7071067811865476
+        ],
+        "exterior": false,
+        "motion": null,
+        "hinge": null
+      },
+      "bodyHood": {
+        "id": "bodyHood",
+        "name": "流线型前舱盖",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "fenderFrontL": {
+        "id": "fenderFrontL",
+        "name": "左前翼子板与轮拱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "doorLSkin": {
+        "id": "doorLSkin",
+        "name": "左前门外板曲面",
+        "parent": "doorL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearLSkin": {
+        "id": "doorRearLSkin",
+        "name": "左后门外板曲面",
+        "parent": "doorRearL",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "bodyBeltL": {
+        "id": "bodyBeltL",
+        "name": "左侧围与运动侧裙",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "fenderRearL": {
+        "id": "fenderRearL",
+        "name": "左后翼子板与溜背侧围",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarCoverL": {
+        "id": "pillarCoverL",
+        "name": "左侧流线型立柱与顶边饰条",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "mirrorExteriorL": {
+        "id": "mirrorExteriorL",
+        "name": "左外后视镜",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.89,
+          1.04,
+          -0.04
+        ],
+        "position": [
+          -0.89,
+          1.04,
+          -0.04
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "fenderFrontR": {
+        "id": "fenderFrontR",
+        "name": "右前翼子板与轮拱",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRSkin": {
+        "id": "doorRSkin",
+        "name": "右前门外板曲面",
+        "parent": "doorR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "doorRearRSkin": {
+        "id": "doorRearRSkin",
+        "name": "右后门外板曲面",
+        "parent": "doorRearR",
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "bodyBeltR": {
+        "id": "bodyBeltR",
+        "name": "右侧围与运动侧裙",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "fenderRearR": {
+        "id": "fenderRearR",
+        "name": "右后翼子板与溜背侧围",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "pillarCoverR": {
+        "id": "pillarCoverR",
+        "name": "右侧流线型立柱与顶边饰条",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "mirrorExteriorR": {
+        "id": "mirrorExteriorR",
+        "name": "右外后视镜",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.89,
+          1.04,
+          -0.04
+        ],
+        "position": [
+          0.89,
+          1.04,
+          -0.04
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "bumperFront": {
+        "id": "bumperFront",
+        "name": "圆润前包围与主动进气区",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "headlampL": {
+        "id": "headlampL",
+        "name": "左流线型 LED 前灯组",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "headlampR": {
+        "id": "headlampR",
+        "name": "右流线型 LED 前灯组",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "bumperRear": {
+        "id": "bumperRear",
+        "name": "一体式尾部与空气扩散器",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "taillamp": {
+        "id": "taillamp",
+        "name": "环绕式贯穿尾灯",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "spoiler": {
+        "id": "spoiler",
+        "name": "后顶导流翼与高位制动灯",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "roofHeaderSkin": {
+        "id": "roofHeaderSkin",
+        "name": "弧形风挡上缘与前顶饰板",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "roofSensor": {
+        "id": "roofSensor",
+        "name": "车顶感知模组外罩",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          1.66,
+          0.43
+        ],
+        "position": [
+          0,
+          1.66,
+          0.43
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "undertray": {
+        "id": "undertray",
+        "name": "底部护板与电池舱外轮廓",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0,
+          0.185,
+          0.64
+        ],
+        "position": [
+          0,
+          0.185,
+          0.64
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelFrontL": {
+        "id": "wheelFrontL",
+        "name": "左前轮胎与锻造轮毂",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.895,
+          0.42,
+          -0.92
+        ],
+        "position": [
+          -0.895,
+          0.42,
+          -0.92
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelRearL": {
+        "id": "wheelRearL",
+        "name": "左后轮胎与锻造轮毂",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          -0.895,
+          0.42,
+          2.08
+        ],
+        "position": [
+          -0.895,
+          0.42,
+          2.08
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelFrontR": {
+        "id": "wheelFrontR",
+        "name": "右前轮胎与锻造轮毂",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.895,
+          0.42,
+          -0.92
+        ],
+        "position": [
+          0.895,
+          0.42,
+          -0.92
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      },
+      "wheelRearR": {
+        "id": "wheelRearR",
+        "name": "右后轮胎与锻造轮毂",
+        "parent": null,
+        "amount": 0,
+        "visible": true,
+        "base": [
+          0.895,
+          0.42,
+          2.08
+        ],
+        "position": [
+          0.895,
+          0.42,
+          2.08
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "exterior": true,
+        "motion": null,
+        "hinge": null
+      }
+    },
+    "bounds": {
+      "pillarAL": {
+        "min": [
+          -0.8872391581535339,
+          1.0589181184768677,
+          -0.38718944787979126
+        ],
+        "max": [
+          -0.712760865688324,
+          1.6160818338394165,
+          0.35718944668769836
+        ]
+      },
+      "pillarAR": {
+        "min": [
+          0.712760865688324,
+          1.0589181184768677,
+          -0.38718944787979126
+        ],
+        "max": [
+          0.8872391581535339,
+          1.6160818338394165,
+          0.35718944668769836
+        ]
+      },
+      "seatL": {
+        "min": [
+          -0.7194999969005584,
+          0.2479999947547913,
+          0.5099999988079071
+        ],
+        "max": [
+          -0.2024999998137355,
+          0.622000000178814,
+          1.070000001192093
+        ]
+      },
+      "seatR": {
+        "min": [
+          0.2024999998137355,
+          0.2479999947547913,
+          0.5099999988079071
+        ],
+        "max": [
+          0.7194999969005584,
+          0.622000000178814,
+          1.070000001192093
+        ]
+      },
+      "seatRear": {
+        "min": [
+          -0.7415000200271606,
+          0.19750000119209293,
+          1.680000009536743
+        ],
+        "max": [
+          0.7415000200271606,
+          0.6360000008344651,
+          2.209999993443489
+        ]
+      },
+      "floor": {
+        "min": [
+          -0.8899999856948853,
+          0.13750000298023224,
+          -0.41999998688697815
+        ],
+        "max": [
+          0.8899999856948853,
+          0.24300000071525574,
+          2.879999876022339
+        ]
+      },
+      "headliner": {
+        "min": [
+          -0.7799991369247437,
+          1.468999981880188,
+          0.3375000059604645
+        ],
+        "max": [
+          0.7799991369247437,
+          1.5770045518875122,
+          2.2850000858306885
+        ]
+      },
+      "seatLHead": {
+        "min": [
+          -0.6000000005960464,
+          1.177268138871505,
+          0.9661336332303366
+        ],
+        "max": [
+          -0.31999999940395357,
+          1.4234432264713595,
+          1.106818865038134
+        ]
+      },
+      "seatRHead": {
+        "min": [
+          0.31999999940395357,
+          1.177268138871505,
+          0.9661336332303366
+        ],
+        "max": [
+          0.6000000005960464,
+          1.4234432264713595,
+          1.106818865038134
+        ]
+      }
+    }
+  }
+}

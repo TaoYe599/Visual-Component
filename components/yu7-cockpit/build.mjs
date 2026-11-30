@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const deps=path.resolve(root,'../../Skills/teardown/node_modules');
+const require=createRequire(path.join(deps,'package.json'));
+const {build}=require('esbuild');
+const result=await build({entryPoints:[path.join(root,'src/main.js')],bundle:true,format:'iife',minify:!process.argv.includes('--debug'),write:false,target:'es2022',nodePaths:[deps],legalComments:'none'});
+const css=fs.readFileSync(path.join(root,'src/style.css'),'utf8');
+const js=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+const license=fs.readFileSync(path.join(deps,'three/LICENSE'),'utf8');
+const html=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark light"><meta name="description" content="基于 Xiaomi YU7 的新能源智能座舱概念拆解实验室。Three.js 程序化几何，所有资源内嵌，可离线运行。"><title>YU7 · 智能座舱解构 | COCKPIT ATLAS</title><style>${css}</style></head><body><div id="app"></div><noscript>请启用 JavaScript 以查看交互座舱。</noscript><script>${js}</script><!-- Three.js and its addons, MIT license:\n${license}\nAll cockpit geometry and interface graphics are procedural. No external 3D assets. --></body></html>`;
+fs.writeFileSync(path.join(root,'yu7-cockpit.html'),html);
+console.log(`Built ${path.join(root,'yu7-cockpit.html')} (${(Buffer.byteLength(html)/1024).toFixed(0)} KiB)`);

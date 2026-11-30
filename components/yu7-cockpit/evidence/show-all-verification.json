@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "checks": [
+    "one click reveals every part including seats and windscreen",
+    "restores hidden parents/children, exits isolation and clears filtering",
+    "works during explosion animation",
+    "repeat clicks and keyboard activation keep all parts visible",
+    "count and button state synchronize with old context toggle",
+    "mobile button is discoverable without a drawer",
+    "white-model theme retains visible button",
+    "reset restores full cabin and correct count"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "desktopBounds": {
+    "minX": -0.5705979106486806,
+    "maxX": 0.6391942631054677,
+    "minY": -0.7454445583091707,
+    "maxY": 0.2337476277878503
+  },
+  "explodedBounds": {
+    "minX": -0.5415428207734269,
+    "maxX": 0.5345441818236178,
+    "minY": -0.7451854474189452,
+    "maxY": 0.2664496737425088
+  },
+  "mobileBounds": {
+    "minX": -0.7844763037413524,
+    "maxX": 0.6689434472956791,
+    "minY": -0.4804877947336346,
+    "maxY": 0.05989693084021076
+  }
+}

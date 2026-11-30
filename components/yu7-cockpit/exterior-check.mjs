@@ -1,0 +1,36 @@
+import {createRequire} from 'node:module';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import path from 'node:path';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const require=createRequire(path.resolve(root,'../../Skills/teardown/node_modules/package.json'));
+const {chromium}=require('playwright');
+const browser=await chromium.launch({executablePath:process.env.COCKPIT_BROWSER||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,timeout:15000,args:['--use-angle=d3d11','--ignore-gpu-blocklist','--enable-webgl']});
+const page=await browser.newPage({viewport:{width:1600,height:1000},deviceScaleFactor:1});
+const errors=[],requests=[],checks=[];page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
+const info=()=>page.evaluate(()=>SIM.inspect());
+const settle=()=>page.waitForTimeout(1300);
+const shot=async name=>{await page.waitForTimeout(1600);await page.screenshot({path:path.join(root,'evidence/'+name+'.png')})};
+const click=async selector=>{await page.locator(selector).click();await settle()};
+try{
+ await page.goto(pathToFileURL(path.join(root,'yu7-cockpit.html')).href);await page.waitForFunction(()=>window.SIM?.inspect().renderer,null,{timeout:15000});await settle();
+ const initial=await info();console.log('Loaded',initial.parts,'parts',initial.calls,'draws');assert.equal(initial.exterior,true);assert.equal(initial.visible,initial.parts);assert.equal(new Set(initial.items.map(p=>p.id)).size,initial.parts);
+ assert.equal(initial.items.filter(p=>/^wheel(Front|Rear)[LR]$/.test(p.id)).length,4);checks.push('offline complete car loads with four wheels and unique component identities');
+ const wheelBounds=await page.evaluate(()=>SIM.inspect().items.filter(p=>/^wheel(Front|Rear)[LR]$/.test(p.id)).map(p=>{const o=SIM.scene.getObjectByName(p.id);let bottom=Infinity;o.updateMatrixWorld(true);o.traverse(m=>{if(!m.isMesh)return;m.geometry.computeBoundingBox();const b=m.geometry.boundingBox;for(const x of[b.min.x,b.max.x])for(const y of[b.min.y,b.max.y])for(const z of[b.min.z,b.max.z])bottom=Math.min(bottom,SIM.camera.position.clone().set(x,y,z).applyMatrix4(m.matrixWorld).y)});return{id:p.id,bottom,center:p.base}}));
+ for(const p of wheelBounds)assert(Math.abs(p.bottom-.045)<.002,p.id+' misses ground');
+ for(const n of['L','R'])assert.equal(wheelBounds.find(p=>p.id==='wheelRear'+n).center[2]-wheelBounds.find(p=>p.id==='wheelFront'+n).center[2],3);checks.push('all four tires touch the same ground plane with a three-metre axle spacing');
+ await shot('30-exterior-front');await click('#frontView');await shot('31-exterior-profile');
+ await click('#homeView');await page.evaluate(()=>{const c=SIM.camera,ctrl=SIM.controls,d=c.position.distanceTo(ctrl.target);c.position.copy(ctrl.target).add(c.position.clone().set(-4,2.05,5.8).normalize().multiplyScalar(d));ctrl.update()});await shot('32-exterior-rear');
+ await click('#homeView');await click('#doorsBtn');assert.equal((await info()).doors,1);await shot('33-exterior-doors');
+ const mounted=await page.evaluate(()=>{let max=0;for(const p of SIM.inspect().items.filter(x=>x.id.endsWith('Skin')&&x.parent?.startsWith('door'))){const o=SIM.scene.getObjectByName(p.id);max=Math.max(max,o.position.length());if(o.parent.name!==p.parent)throw Error('Detached skin parent')}return max});assert.equal(mounted,0);checks.push('curved door skins remain on their original hinges while opening');
+ await click('#exteriorBtn');let state=await info();assert.equal(state.exterior,false);assert.equal(state.doors,1);assert.equal(state.roof,0);assert(state.items.filter(p=>p.exterior).every(p=>p.visible&&p.ghost));assert(state.items.find(p=>p.id==='seatRear').visible);await shot('34-interior-cutaway');checks.push('enter cabin preserves the complete body as transparent context');
+ await page.evaluate(()=>SIM.select('gateway'));await click('#detachBtn');assert.equal((await info()).items.find(p=>p.id==='gateway').amount,1);await click('#isolateBtn');state=await info();assert.equal(state.visible,state.parts);assert.deepEqual(state.items.filter(p=>!p.ghost).map(p=>p.id),['gateway']);
+ await click('#showAllBtn');state=await info();assert.equal(state.exterior,true);assert.equal(state.visible,state.parts);assert.equal(state.isolate,false);checks.push('original electronic component detachment, isolation and show-all still work');
+ await click('#resetBtn');state=await info();assert.equal(state.selected,'bodyHood');assert.equal(state.doors,0);assert.equal(state.roof,0);assert(state.items.every(p=>p.position.every((v,i)=>Math.abs(v-p.base[i])<1e-7)));checks.push('reset restores closed complete car without transform drift');
+ await click('#xrayBtn');assert(await page.evaluate(()=>{let passed=true;SIM.scene.getObjectByName('bodyHood').traverse(o=>{if(o.isMesh&&o.material.opacity!==.16)passed=false});return passed}));await click('#xrayBtn');checks.push('transparent-shell control includes the new exterior surfaces');
+ await click('[data-mode="explode"]');assert((await info()).items.every(p=>p.amount===1));await shot('35-exterior-exploded');checks.push('exterior and interior components both participate in exploded view');
+ await click('#resetBtn');await click('#themeBtn');await shot('36-exterior-white');assert.equal((await info()).theme,'light');checks.push('white-model theme retains complete vehicle silhouette');
+ await page.setViewportSize({width:390,height:844});await page.reload();await page.waitForFunction(()=>SIM.inspect().renderer);await settle();assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert(await page.locator('#exteriorBtn').isVisible());await shot('37-exterior-mobile');await click('#exteriorBtn');await shot('38-interior-mobile');checks.push('mobile vehicle and cabin switch works without overflow');
+ assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);fs.writeFileSync(path.join(root,'evidence/exterior-verification.json'),JSON.stringify({date:'2026-11-30',parts:initial.parts,fasteners:initial.fasteners,checks,errors,externalRequests:requests},null,2));console.log(JSON.stringify({checks,errors,requests},null,2));
+}catch(e){await page.screenshot({path:path.join(root,'evidence/exterior-failure.png')}).catch(()=>{});console.error('PAGE ERRORS',errors);throw e}finally{await browser.close()}

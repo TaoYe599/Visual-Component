@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "passed": [
+    "single HTML offline load",
+    "unique inventory / 25 speakers / 90 independent fasteners",
+    "search and select CAN gateway triggers detachment",
+    "single-part study retains transparent surroundings",
+    "visibility control hides and restores a selected part",
+    "reset restores exact original transforms",
+    "3D raycast click selects and animates a real mesh",
+    "OrbitControls drag and zoom change camera",
+    "global explosion reaches all parts and range is reversible",
+    "light white-model theme",
+    "logical network mode",
+    "full cabin context reveals seats and windscreen",
+    "individual threaded screw can be isolated and focused",
+    "automatic guided tour starts, pauses and completes all five steps",
+    "documentation dialog keyboard close",
+    "repeatable deterministic capture pose",
+    "PNG view export",
+    "narrow screen layout and inventory drawer",
+    "no browser runtime errors or external requests",
+    "fresh mobile load fits primary display",
+    "WebGL unavailable fallback retains readable inventory"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "parts": 264
+}

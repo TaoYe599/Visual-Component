@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "initialVisualFindings": [
+    "Dashboard loft triangle winding faced inward; reversed winding and re-inspected.",
+    "White-model lighting initially washed out; reduced exposure and adjusted material values.",
+    "Portrait camera initially used desktop framing; added aspect-dependent framing."
+  ],
+  "initialRuntimeFailure": {
+    "error": "TypeError: Cannot read properties of undefined (reading 'part')",
+    "stack": "runGuide -> loop (Chrome file://, debug build)",
+    "cause": "requestAnimationFrame timestamp can precede a click handler's performance.now(), producing tour step -1 on the first frame.",
+    "correction": "Clamp tour step to at least zero and verify the full five-step tour."
+  }
+}
